@@ -1,66 +1,61 @@
 {
-  "last_updated": "2026-11-28T03:38:40Z",
+  "last_updated": "2026-12-01T10:17:33Z",
   "regime": "MIXED",
   "regime_reasoning": "2 bullish vs 2 bearish \u2014 no clear regime; watch for confirmation.",
   "signals_bullish": [
-    "Net Liq expanding (+$88B / 4w)",
-    "HY OAS 377bps (Normal)"
+    "Net Liq expanding (+$89B / 4w)",
+    "HY OAS 368bps (Normal)"
   ],
   "signals_bearish": [
-    "F&G 25 (Extreme Fear)",
-    "SPY < 200DMA (-0.7%)"
+    "F&G 29 (Fear)",
+    "SPY < 200DMA (-0.1%)"
   ],
   "indicators": {
     "vix": {
-      "current": 23.81,
-      "sma_20d": 23.82,
+      "current": 21.25,
+      "sma_20d": 23.88,
       "regime": "Elevated",
       "description": "VIX measures 30-day implied volatility on S&P 500 options. Low VIX = complacency, high VIX = stress."
     },
     "fear_greed": {
-      "value": 24.9,
-      "regime": "Extreme Fear",
-      "rating_raw": "extreme fear",
-      "prev_close": 15.6,
-      "prev_week": 18.6,
-      "prev_month": 32.9,
-      "prev_year": 17.7,
+      "value": 28.8,
+      "regime": "Fear",
+      "rating_raw": "fear",
+      "prev_close": 29.1,
+      "prev_week": 11.0,
+      "prev_month": 26.3,
+      "prev_year": 22.1,
       "components": {
         "market_momentum": {
-          "score": 8.2,
+          "score": 10.6,
           "rating": "extreme fear"
         },
         "price_strength": {
-          "score": 28.8,
+          "score": 29.2,
           "rating": "fear"
         },
         "price_breadth": {
-          "score": 29.6,
+          "score": 38.0,
           "rating": "fear"
         },
         "put_call_options": {
-          "score": 19.0,
-          "rating": "extreme fear"
+          "score": 33.2,
+          "rating": "fear"
         },
         "volatility_vix": {
           "score": 50.0,
           "rating": "neutral"
         },
         "safe_haven_demand": {
-          "score": 19.4,
+          "score": 22.6,
           "rating": "extreme fear"
         },
         "junk_bond_demand": {
-          "score": 19.2,
+          "score": 19.8,
           "rating": "extreme fear"
         }
       },
       "history_30d": [
-        {
-          "date": "2026-10-20",
-          "score": 23.1,
-          "rating": "Extreme Fear"
-        },
         {
           "date": "2026-10-21",
           "score": 27.2,
@@ -205,24 +200,24 @@
           "date": "2026-11-28",
           "score": 24.9,
           "rating": "Extreme Fear"
+        },
+        {
+          "date": "2026-12-01",
+          "score": 28.8,
+          "rating": "Fear"
         }
       ],
-      "data_timestamp": "2026-11-27T23:59:59+00:00",
-      "last_updated": "2026-11-28T03:38:38Z",
+      "data_timestamp": "2026-12-01T09:59:31+00:00",
+      "last_updated": "2026-12-01T10:17:31Z",
       "source": "CNN production.dataviz.cnn.io",
       "description": "CNN Fear & Greed Index \u2014 composite of 7 sub-indicators (market momentum, price strength, breadth, put/call options, VIX, safe-haven demand, junk bond demand). 0=Extreme Fear, 100=Extreme Greed."
     },
     "put_call": {
-      "cnn_score": 19.0,
-      "cnn_rating": "extreme fear",
-      "zone": "Extreme Fear",
-      "interpretation": "Extreme Fear \u2014 heavy put buying / panic hedging. Contrarian BUY zone.",
+      "cnn_score": 33.2,
+      "cnn_rating": "fear",
+      "zone": "Fear",
+      "interpretation": "Fear \u2014 elevated put activity / defensive positioning.",
       "history_30d": [
-        {
-          "date": "2026-10-20",
-          "score": 15.4,
-          "rating": "Extreme Fear"
-        },
         {
           "date": "2026-10-21",
           "score": 14.6,
@@ -367,53 +362,58 @@
           "date": "2026-11-28",
           "score": 19.0,
           "rating": "Extreme Fear"
+        },
+        {
+          "date": "2026-12-01",
+          "score": 33.2,
+          "rating": "Fear"
         }
       ],
-      "data_timestamp": 1795803300000.0,
-      "last_updated": "2026-11-28T03:38:38Z",
+      "data_timestamp": 1796076877000.0,
+      "last_updated": "2026-12-01T10:17:31Z",
       "source": "CNN F&G sub-component (production.dataviz.cnn.io)",
       "note": "Higher score = more greedy/bullish positioning. CNN's normalized 0-100 version of the put/call ratio \u2014 INVERTED vs the raw CBOE ratio (where high = fear). For raw equity-only vs index breakdown, separate CBOE feed integration would be needed (not implemented).",
       "description": "Put/Call options positioning, CNN-normalized. <25 Extreme Fear / heavy put-buying (contrarian buy zone); >75 Extreme Greed / heavy call-buying (contrarian sell zone)."
     },
     "net_liquidity": {
-      "current": 5829.7,
-      "delta_4w": 88.1,
-      "delta_13w": 49.7,
+      "current": 5829.8,
+      "delta_4w": 88.9,
+      "delta_13w": 56.3,
       "direction": "expanding",
       "units": "$B",
       "description": "Net liquidity = Fed balance sheet \u2212 Treasury General Account \u2212 Reverse Repo. Risk assets follow the trend."
     },
     "dxy": {
-      "current": 104.01,
-      "sma_50d": 102.21,
+      "current": 104.13,
+      "sma_50d": 102.37,
       "regime": "Mildly tight",
       "description": "DXY = US Dollar Index. Rising DXY tightens global liquidity; rule of thumb: >105 things break, >110 historical crisis."
     },
     "credit_spread": {
-      "current_bps": 377.0,
-      "delta_4w_bps": 51.0,
+      "current_bps": 368.0,
+      "delta_4w_bps": 24.0,
       "regime": "Normal",
       "description": "ICE BofA US High Yield Option-Adjusted Spread (bps). The bond market's fear gauge \u2014 leads equity stress."
     },
     "credit_cycle": {
       "phase": "EXPANSION",
-      "reasoning": "spreads tight (377bps); banks neutral (SLOOS +2%); C&I loans expanding.",
+      "reasoning": "spreads tight (368bps); banks neutral (SLOOS +2%); C&I loans expanding.",
       "indicators": {
         "hy_oas": {
-          "current_bps": 377.0,
-          "delta_4w_bps": 51.0,
+          "current_bps": 368.0,
+          "delta_4w_bps": 24.0,
           "regime": "Normal",
           "source": "FRED BAMLH0A0HYM2 (ICE BofA US High Yield OAS)"
         },
         "ig_oas": {
-          "current_bps": 99.0,
-          "delta_4w_bps": 10.0,
+          "current_bps": 97.0,
+          "delta_4w_bps": 3.0,
           "regime": "Complacent",
           "source": "FRED BAMLC0A0CM (ICE BofA US Corporate IG OAS)"
         },
         "hy_ig_diff": {
-          "current_bps": 278.0,
-          "delta_4w_bps": 41.0,
+          "current_bps": 271.0,
+          "delta_4w_bps": 21.0,
           "trend": "widening",
           "source": "computed: HY OAS - IG OAS"
         },
@@ -440,14 +440,14 @@
           "source": "computed: FRED BCNSDODNS / GDP"
         }
       },
-      "last_updated": "2026-11-28T03:38:39Z",
+      "last_updated": "2026-12-01T10:17:32Z",
       "description": "Credit cycle composite \u2014 synthesized from HY OAS, IG OAS, HY-IG spread differential, SLOOS bank lending standards, C&I loan growth, and corporate-debt/GDP."
     },
     "spy_200dma": {
-      "price": 728.32,
-      "dma_200": 733.34,
+      "price": 732.92,
+      "dma_200": 733.6,
       "above_200dma": false,
-      "pct_from_200dma": -0.68,
+      "pct_from_200dma": -0.09,
       "description": "SPY 200-day moving average \u2014 the primary trend filter. Above = uptrend, below = downtrend."
     }
   }
