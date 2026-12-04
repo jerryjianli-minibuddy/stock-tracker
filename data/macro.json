@@ -1,31 +1,30 @@
 {
-  "last_updated": "2026-12-03T21:16:37Z",
+  "last_updated": "2026-12-04T10:51:57Z",
   "regime": "MIXED",
-  "regime_reasoning": "4 bullish vs 1 bearish \u2014 no clear regime; watch for confirmation.",
+  "regime_reasoning": "2 bullish vs 2 bearish \u2014 no clear regime; watch for confirmation.",
   "signals_bullish": [
-    "VIX 18.4 (Normal)",
-    "Net Liq expanding (+$38B / 4w)",
     "HY OAS 348bps (Normal)",
     "SPY > 200DMA (+0.7%)"
   ],
   "signals_bearish": [
-    "DXY 105.1 (Things break)"
+    "Net Liq contracting ($-17B / 4w)",
+    "DXY 105.3 (Things break)"
   ],
   "indicators": {
     "vix": {
-      "current": 18.38,
-      "sma_20d": 23.38,
-      "regime": "Normal",
+      "current": 20.48,
+      "sma_20d": 23.13,
+      "regime": "Elevated",
       "description": "VIX measures 30-day implied volatility on S&P 500 options. Low VIX = complacency, high VIX = stress."
     },
     "fear_greed": {
-      "value": 47.0,
+      "value": 47.1,
       "regime": "Neutral",
       "rating_raw": "neutral",
-      "prev_close": 32.4,
-      "prev_week": 21.3,
-      "prev_month": 23.5,
-      "prev_year": 24.8,
+      "prev_close": 47.1,
+      "prev_week": 29.5,
+      "prev_month": 34.2,
+      "prev_year": 36.0,
       "components": {
         "market_momentum": {
           "score": 13.0,
@@ -36,7 +35,7 @@
           "rating": "fear"
         },
         "price_breadth": {
-          "score": 52.4,
+          "score": 52.6,
           "rating": "neutral"
         },
         "put_call_options": {
@@ -52,16 +51,11 @@
           "rating": "extreme greed"
         },
         "junk_bond_demand": {
-          "score": 30.0,
+          "score": 30.8,
           "rating": "fear"
         }
       },
       "history_30d": [
-        {
-          "date": "2026-10-23",
-          "score": 19.8,
-          "rating": "Extreme Fear"
-        },
         {
           "date": "2026-10-24",
           "score": 21.0,
@@ -206,10 +200,15 @@
           "date": "2026-12-03",
           "score": 47.0,
           "rating": "Neutral"
+        },
+        {
+          "date": "2026-12-04",
+          "score": 47.1,
+          "rating": "Neutral"
         }
       ],
-      "data_timestamp": "2026-12-03T21:01:34+00:00",
-      "last_updated": "2026-12-03T21:16:36Z",
+      "data_timestamp": "2026-12-04T10:32:31+00:00",
+      "last_updated": "2026-12-04T10:51:56Z",
       "source": "CNN production.dataviz.cnn.io",
       "description": "CNN Fear & Greed Index \u2014 composite of 7 sub-indicators (market momentum, price strength, breadth, put/call options, VIX, safe-haven demand, junk bond demand). 0=Extreme Fear, 100=Extreme Greed."
     },
@@ -219,11 +218,6 @@
       "zone": "Greed",
       "interpretation": "Greed \u2014 call buying outpacing puts / bullish positioning.",
       "history_30d": [
-        {
-          "date": "2026-10-23",
-          "score": 18.2,
-          "rating": "Extreme Fear"
-        },
         {
           "date": "2026-10-24",
           "score": 21.2,
@@ -368,25 +362,30 @@
           "date": "2026-12-03",
           "score": 68.0,
           "rating": "Greed"
+        },
+        {
+          "date": "2026-12-04",
+          "score": 68.0,
+          "rating": "Greed"
         }
       ],
-      "data_timestamp": 1796331393000.0,
-      "last_updated": "2026-12-03T21:16:36Z",
+      "data_timestamp": 1796335061000.0,
+      "last_updated": "2026-12-04T10:51:56Z",
       "source": "CNN F&G sub-component (production.dataviz.cnn.io)",
       "note": "Higher score = more greedy/bullish positioning. CNN's normalized 0-100 version of the put/call ratio \u2014 INVERTED vs the raw CBOE ratio (where high = fear). For raw equity-only vs index breakdown, separate CBOE feed integration would be needed (not implemented).",
       "description": "Put/Call options positioning, CNN-normalized. <25 Extreme Fear / heavy put-buying (contrarian buy zone); >75 Extreme Greed / heavy call-buying (contrarian sell zone)."
     },
     "net_liquidity": {
-      "current": 5829.1,
-      "delta_4w": 38.2,
-      "delta_13w": 60.5,
-      "direction": "expanding",
+      "current": 5774.1,
+      "delta_4w": -16.7,
+      "delta_13w": 5.6,
+      "direction": "contracting",
       "units": "$B",
       "description": "Net liquidity = Fed balance sheet \u2212 Treasury General Account \u2212 Reverse Repo. Risk assets follow the trend."
     },
     "dxy": {
-      "current": 105.06,
-      "sma_50d": 102.54,
+      "current": 105.3,
+      "sma_50d": 102.62,
       "regime": "Things break",
       "description": "DXY = US Dollar Index. Rising DXY tightens global liquidity; rule of thumb: >105 things break, >110 historical crisis."
     },
@@ -441,14 +440,14 @@
           "source": "computed: FRED BCNSDODNS / GDP"
         }
       },
-      "last_updated": "2026-12-03T21:16:37Z",
+      "last_updated": "2026-12-04T10:51:57Z",
       "description": "Credit cycle composite \u2014 synthesized from HY OAS, IG OAS, HY-IG spread differential, SLOOS bank lending standards, C&I loan growth, and corporate-debt/GDP."
     },
     "spy_200dma": {
-      "price": 739.27,
+      "price": 739.18,
       "dma_200": 734.43,
       "above_200dma": true,
-      "pct_from_200dma": 0.66,
+      "pct_from_200dma": 0.65,
       "description": "SPY 200-day moving average \u2014 the primary trend filter. Above = uptrend, below = downtrend."
     }
   }
