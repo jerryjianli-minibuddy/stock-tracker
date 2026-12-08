@@ -100,8 +100,8 @@
       },
       "valuation_discipline": {
         "pass": true,
-        "evidence": "EV/S 9.1x \u00f7 forward growth 40% = 0.23 \u2014 passes hard gate <2.5",
-        "metric_value": 0.2271,
+        "evidence": "EV/S 8.6x \u00f7 forward growth 40% = 0.21 \u2014 passes hard gate <2.5",
+        "metric_value": 0.21387499999999998,
         "metric_label": "EV/S NTM \u00f7 3yr CAGR (PEG-equivalent)",
         "metric_threshold": "<2.5 hard gate"
       }
@@ -156,9 +156,9 @@
     "one_line_thesis": "",
     "five_pillars": {
       "moat": {
-        "pass": true,
-        "evidence": "Gross margin 83.4% passes \u226560% software",
-        "metric_value": 0.8343199716781843,
+        "pass": false,
+        "evidence": "Data missing \u2014 verify manually",
+        "metric_value": null,
         "metric_label": "Gross Margin",
         "metric_threshold": "\u226560% software"
       },
@@ -177,23 +177,23 @@
         "metric_threshold": "Founder CEO OR insider >5% OR explicit signal"
       },
       "capital_efficiency": {
-        "pass": true,
-        "evidence": "Rule of 40 = 151.5 (rev growth +95.9% + FCF margin 55.6%); passes \u226540 software",
-        "metric_value": 151.49361461399312,
+        "pass": false,
+        "evidence": "Rule of 40 inputs missing (rev growth or FCF margin) \u2014 verify manually",
+        "metric_value": null,
         "metric_label": "Rule of 40",
         "metric_threshold": "\u226540 software"
       },
       "valuation_discipline": {
         "pass": true,
-        "evidence": "EV/S 57.4x \u00f7 forward growth 30% = 1.91 \u2014 passes hard gate <2.5",
-        "metric_value": 1.9139333333333333,
+        "evidence": "EV/S 57.3x \u00f7 forward growth 30% = 1.91 \u2014 passes hard gate <2.5",
+        "metric_value": 1.9099666666666666,
         "metric_label": "EV/S NTM \u00f7 3yr CAGR (PEG-equivalent)",
         "metric_threshold": "<2.5 hard gate"
       }
     },
-    "pillars_passed": 5,
+    "pillars_passed": 3,
     "pillars_total": 5,
-    "pillar_eligibility": "CORE-eligible",
+    "pillar_eligibility": "PASS",
     "binding_constraint_thesis": "The binding constraint on enterprise AI deployment is data integration + ontology + audit (not the model), and Foundry/AIP is the only commercially-proven operating layer for the hardest data environments (DoD, intelligence community, regulated industries); LLM commoditization makes the operating layer MORE valuable, not less \u2014 chokepoint.",
     "forward_3yr_cagr_pct": 30,
     "forward_3yr_cagr_source": "Conservative mid-cycle consensus; report cited 50% near-term guide"
@@ -251,15 +251,15 @@
     "five_pillars": {
       "moat": {
         "pass": true,
-        "evidence": "Gross margin 53.1% below threshold \u226560% software; Bottleneck winner: Optical Interconnect Bandwidth",
-        "metric_value": 0.5313766290658197,
+        "evidence": "Bottleneck winner: Optical Interconnect Bandwidth",
+        "metric_value": null,
         "metric_label": "Gross Margin",
         "metric_threshold": "\u226560% software"
       },
       "tam": {
-        "pass": true,
-        "evidence": "Revenue growth YoY +36.5% passes \u226520% (TTM proxy \u2014 set forward_3yr_cagr_pct on the ticker for an explicit consensus number)",
-        "metric_value": 0.3654852699267235,
+        "pass": false,
+        "evidence": "Revenue growth missing \u2014 verify manually",
+        "metric_value": null,
         "metric_label": "3yr Revenue CAGR (proxy: YoY)",
         "metric_threshold": "\u226520%"
       },
@@ -271,23 +271,23 @@
         "metric_threshold": "Founder CEO OR insider >5% OR explicit signal"
       },
       "capital_efficiency": {
-        "pass": true,
-        "evidence": "Rule of 40 = 52.9 (rev growth +36.5% + FCF margin 16.4%); passes \u226540 software",
-        "metric_value": 52.90784665176879,
+        "pass": false,
+        "evidence": "Rule of 40 inputs missing (rev growth or FCF margin) \u2014 verify manually",
+        "metric_value": null,
         "metric_label": "Rule of 40",
         "metric_threshold": "\u226540 software"
       },
       "valuation_discipline": {
-        "pass": true,
-        "evidence": "EV/S 12.8x \u00f7 TTM proxy growth 37% = 0.35 \u2014 passes hard gate <2.5",
-        "metric_value": 0.35019195171849427,
+        "pass": false,
+        "evidence": "EV/S or positive growth missing \u2014 cannot compute PEG-equivalent; verify manually",
+        "metric_value": null,
         "metric_label": "EV/S NTM \u00f7 3yr CAGR (PEG-equivalent)",
         "metric_threshold": "<2.5 hard gate"
       }
     },
-    "pillars_passed": 5,
+    "pillars_passed": 2,
     "pillars_total": 5,
-    "pillar_eligibility": "CORE-eligible",
+    "pillar_eligibility": "PASS",
     "binding_constraint_thesis": null
   },
   {
@@ -344,15 +344,15 @@
     "five_pillars": {
       "moat": {
         "pass": true,
-        "evidence": "Gross margin 28.2% below threshold \u226560% software; Bottleneck winner: Optical Interconnect Bandwidth",
-        "metric_value": 0.2821861973135711,
+        "evidence": "Bottleneck winner: Optical Interconnect Bandwidth",
+        "metric_value": null,
         "metric_label": "Gross Margin",
         "metric_threshold": "\u226560% software"
       },
       "tam": {
-        "pass": true,
-        "evidence": "Revenue growth YoY +127.5% passes \u226520% (TTM proxy \u2014 set forward_3yr_cagr_pct on the ticker for an explicit consensus number)",
-        "metric_value": 1.2749304560397876,
+        "pass": false,
+        "evidence": "Revenue growth missing \u2014 verify manually",
+        "metric_value": null,
         "metric_label": "3yr Revenue CAGR (proxy: YoY)",
         "metric_threshold": "\u226520%"
       },
@@ -365,22 +365,22 @@
       },
       "capital_efficiency": {
         "pass": false,
-        "evidence": "Rule of 40 = 9.2 (rev growth +127.5% + FCF margin -118.3%); below threshold \u226540 software",
-        "metric_value": 9.191640296851645,
+        "evidence": "Rule of 40 inputs missing (rev growth or FCF margin) \u2014 verify manually",
+        "metric_value": null,
         "metric_label": "Rule of 40",
         "metric_threshold": "\u226540 software"
       },
       "valuation_discipline": {
-        "pass": true,
-        "evidence": "EV/S 4.4x \u00f7 TTM proxy growth 127% = 0.03 \u2014 passes hard gate <2.5",
-        "metric_value": 0.034715619028728224,
+        "pass": false,
+        "evidence": "EV/S or positive growth missing \u2014 cannot compute PEG-equivalent; verify manually",
+        "metric_value": null,
         "metric_label": "EV/S NTM \u00f7 3yr CAGR (PEG-equivalent)",
         "metric_threshold": "<2.5 hard gate"
       }
     },
-    "pillars_passed": 4,
+    "pillars_passed": 2,
     "pillars_total": 5,
-    "pillar_eligibility": "SWING-eligible",
+    "pillar_eligibility": "PASS",
     "binding_constraint_thesis": null
   },
   {
@@ -436,15 +436,15 @@
     "five_pillars": {
       "moat": {
         "pass": true,
-        "evidence": "Gross margin 43.0% passes \u226535% hardware; Bottleneck winner: Backside Power Delivery",
-        "metric_value": 0.42972203718282564,
+        "evidence": "Bottleneck winner: Backside Power Delivery",
+        "metric_value": null,
         "metric_label": "Gross Margin",
         "metric_threshold": "\u226535% hardware"
       },
       "tam": {
-        "pass": true,
-        "evidence": "Revenue growth YoY +20.9% passes \u226520% (TTM proxy \u2014 set forward_3yr_cagr_pct on the ticker for an explicit consensus number)",
-        "metric_value": 0.2094777704533802,
+        "pass": false,
+        "evidence": "Revenue growth missing \u2014 verify manually",
+        "metric_value": null,
         "metric_label": "3yr Revenue CAGR (proxy: YoY)",
         "metric_threshold": "\u226520%"
       },
@@ -456,23 +456,23 @@
         "metric_threshold": "Founder CEO OR insider >5% OR explicit signal"
       },
       "capital_efficiency": {
-        "pass": true,
-        "evidence": "Rule of 40 = 27.2 (rev growth +20.9% + FCF margin 6.3%); passes \u226525 hardware",
-        "metric_value": 27.2391015238273,
+        "pass": false,
+        "evidence": "Rule of 40 inputs missing (rev growth or FCF margin) \u2014 verify manually",
+        "metric_value": null,
         "metric_label": "Rule of 40",
         "metric_threshold": "\u226525 hardware"
       },
       "valuation_discipline": {
-        "pass": true,
-        "evidence": "EV/S 5.4x \u00f7 TTM proxy growth 21% = 0.26 \u2014 passes hard gate <2.5",
-        "metric_value": 0.25807034265734263,
+        "pass": false,
+        "evidence": "EV/S or positive growth missing \u2014 cannot compute PEG-equivalent; verify manually",
+        "metric_value": null,
         "metric_label": "EV/S NTM \u00f7 3yr CAGR (PEG-equivalent)",
         "metric_threshold": "<2.5 hard gate"
       }
     },
-    "pillars_passed": 4,
+    "pillars_passed": 1,
     "pillars_total": 5,
-    "pillar_eligibility": "SWING-eligible",
+    "pillar_eligibility": "PASS",
     "binding_constraint_thesis": null
   },
   {
@@ -518,16 +518,16 @@
     "one_line_thesis": "",
     "five_pillars": {
       "moat": {
-        "pass": true,
-        "evidence": "Gross margin 64.8% passes \u226560% software",
-        "metric_value": 0.6480608061972557,
+        "pass": false,
+        "evidence": "Data missing \u2014 verify manually",
+        "metric_value": null,
         "metric_label": "Gross Margin",
         "metric_threshold": "\u226560% software"
       },
       "tam": {
-        "pass": true,
-        "evidence": "Revenue growth YoY +23.1% passes \u226520% (TTM proxy \u2014 set forward_3yr_cagr_pct on the ticker for an explicit consensus number)",
-        "metric_value": 0.2313872282364769,
+        "pass": false,
+        "evidence": "Revenue growth missing \u2014 verify manually",
+        "metric_value": null,
         "metric_label": "3yr Revenue CAGR (proxy: YoY)",
         "metric_threshold": "\u226520%"
       },
@@ -540,22 +540,22 @@
       },
       "capital_efficiency": {
         "pass": false,
-        "evidence": "Rule of 40 = 13.2 (rev growth +23.1% + FCF margin -10.0%); below threshold \u226540 software",
-        "metric_value": 13.159129753749811,
+        "evidence": "Rule of 40 inputs missing (rev growth or FCF margin) \u2014 verify manually",
+        "metric_value": null,
         "metric_label": "Rule of 40",
         "metric_threshold": "\u226540 software"
       },
       "valuation_discipline": {
-        "pass": true,
-        "evidence": "EV/S 8.2x \u00f7 TTM proxy growth 23% = 0.35 \u2014 passes hard gate <2.5",
-        "metric_value": 0.35226663382084805,
+        "pass": false,
+        "evidence": "EV/S or positive growth missing \u2014 cannot compute PEG-equivalent; verify manually",
+        "metric_value": null,
         "metric_label": "EV/S NTM \u00f7 3yr CAGR (PEG-equivalent)",
         "metric_threshold": "<2.5 hard gate"
       }
     },
-    "pillars_passed": 4,
+    "pillars_passed": 1,
     "pillars_total": 5,
-    "pillar_eligibility": "SWING-eligible",
+    "pillar_eligibility": "PASS",
     "binding_constraint_thesis": null
   },
   {
@@ -601,15 +601,15 @@
     "five_pillars": {
       "moat": {
         "pass": false,
-        "evidence": "Gross margin 19.6% below threshold \u226535% hardware",
-        "metric_value": 0.19589246238322755,
+        "evidence": "Data missing \u2014 verify manually",
+        "metric_value": null,
         "metric_label": "Gross Margin",
         "metric_threshold": "\u226535% hardware"
       },
       "tam": {
         "pass": false,
-        "evidence": "Revenue growth YoY -0.2% below threshold \u226520% (TTM proxy \u2014 set forward_3yr_cagr_pct on the ticker for an explicit consensus number)",
-        "metric_value": -0.0017440825769709913,
+        "evidence": "Revenue growth missing \u2014 verify manually",
+        "metric_value": null,
         "metric_label": "3yr Revenue CAGR (proxy: YoY)",
         "metric_threshold": "\u226520%"
       },
@@ -622,8 +622,8 @@
       },
       "capital_efficiency": {
         "pass": false,
-        "evidence": "Rule of 40 = 3.0 (rev growth -0.2% + FCF margin 3.2%); below threshold \u226525 hardware",
-        "metric_value": 3.007980456204985,
+        "evidence": "Rule of 40 inputs missing (rev growth or FCF margin) \u2014 verify manually",
+        "metric_value": null,
         "metric_label": "Rule of 40",
         "metric_threshold": "\u226525 hardware"
       },
@@ -656,16 +656,16 @@
     "binding_constraint_thesis": null,
     "five_pillars": {
       "moat": {
-        "pass": true,
-        "evidence": "Gross margin 86.8% passes \u226535% hardware",
-        "metric_value": 0.8675616367626178,
+        "pass": false,
+        "evidence": "Data missing \u2014 verify manually",
+        "metric_value": null,
         "metric_label": "Gross Margin",
         "metric_threshold": "\u226535% hardware"
       },
       "tam": {
-        "pass": true,
-        "evidence": "Revenue growth YoY +379.3% passes \u226520% (TTM proxy \u2014 set forward_3yr_cagr_pct on the ticker for an explicit consensus number)",
-        "metric_value": 3.792664604507291,
+        "pass": false,
+        "evidence": "Revenue growth missing \u2014 verify manually",
+        "metric_value": null,
         "metric_label": "3yr Revenue CAGR (proxy: YoY)",
         "metric_threshold": "\u226520%"
       },
@@ -677,23 +677,23 @@
         "metric_threshold": "Founder CEO OR insider >5% OR explicit signal"
       },
       "capital_efficiency": {
-        "pass": true,
-        "evidence": "Rule of 40 = 423.5 (rev growth +379.3% + FCF margin 44.3%); passes \u226525 hardware",
-        "metric_value": 423.5369656185107,
+        "pass": false,
+        "evidence": "Rule of 40 inputs missing (rev growth or FCF margin) \u2014 verify manually",
+        "metric_value": null,
         "metric_label": "Rule of 40",
         "metric_threshold": "\u226525 hardware"
       },
       "valuation_discipline": {
-        "pass": true,
-        "evidence": "EV/S 5.9x \u00f7 TTM proxy growth 379% = 0.02 \u2014 passes hard gate <2.5",
-        "metric_value": 0.015527341893088503,
+        "pass": false,
+        "evidence": "EV/S or positive growth missing \u2014 cannot compute PEG-equivalent; verify manually",
+        "metric_value": null,
         "metric_label": "EV/S NTM \u00f7 3yr CAGR (PEG-equivalent)",
         "metric_threshold": "<2.5 hard gate"
       }
     },
-    "pillars_passed": 4,
+    "pillars_passed": 0,
     "pillars_total": 5,
-    "pillar_eligibility": "SWING-eligible"
+    "pillar_eligibility": "PASS"
   },
   {
     "ticker": "NOK",
@@ -712,15 +712,15 @@
     "five_pillars": {
       "moat": {
         "pass": false,
-        "evidence": "Gross margin 42.2% below threshold \u226560% software",
-        "metric_value": 0.4220023282887078,
+        "evidence": "Data missing \u2014 verify manually",
+        "metric_value": null,
         "metric_label": "Gross Margin",
         "metric_threshold": "\u226560% software"
       },
       "tam": {
         "pass": false,
-        "evidence": "Revenue growth YoY +9.7% below threshold \u226520% (TTM proxy \u2014 set forward_3yr_cagr_pct on the ticker for an explicit consensus number)",
-        "metric_value": 0.09659574468085107,
+        "evidence": "Revenue growth missing \u2014 verify manually",
+        "metric_value": null,
         "metric_label": "3yr Revenue CAGR (proxy: YoY)",
         "metric_threshold": "\u226520%"
       },
@@ -733,20 +733,20 @@
       },
       "capital_efficiency": {
         "pass": false,
-        "evidence": "Rule of 40 = 9.7 (rev growth +9.7% + FCF margin 0.0%); below threshold \u226540 software",
-        "metric_value": 9.697947449862204,
+        "evidence": "Rule of 40 inputs missing (rev growth or FCF margin) \u2014 verify manually",
+        "metric_value": null,
         "metric_label": "Rule of 40",
         "metric_threshold": "\u226540 software"
       },
       "valuation_discipline": {
-        "pass": true,
-        "evidence": "EV/S 2.1x \u00f7 TTM proxy growth 10% = 0.21 \u2014 passes hard gate <2.5",
-        "metric_value": 0.2149162995594714,
+        "pass": false,
+        "evidence": "EV/S or positive growth missing \u2014 cannot compute PEG-equivalent; verify manually",
+        "metric_value": null,
         "metric_label": "EV/S NTM \u00f7 3yr CAGR (PEG-equivalent)",
         "metric_threshold": "<2.5 hard gate"
       }
     },
-    "pillars_passed": 1,
+    "pillars_passed": 0,
     "pillars_total": 5,
     "pillar_eligibility": "PASS"
   },
@@ -766,16 +766,16 @@
     "binding_constraint_thesis": null,
     "five_pillars": {
       "moat": {
-        "pass": true,
-        "evidence": "Gross margin 62.4% passes \u226535% hardware",
-        "metric_value": 0.6241509433962265,
+        "pass": false,
+        "evidence": "Data missing \u2014 verify manually",
+        "metric_value": null,
         "metric_label": "Gross Margin",
         "metric_threshold": "\u226535% hardware"
       },
       "tam": {
-        "pass": true,
-        "evidence": "Revenue growth YoY +161.4% passes \u226520% (TTM proxy \u2014 set forward_3yr_cagr_pct on the ticker for an explicit consensus number)",
-        "metric_value": 1.6138809182209468,
+        "pass": false,
+        "evidence": "Revenue growth missing \u2014 verify manually",
+        "metric_value": null,
         "metric_label": "3yr Revenue CAGR (proxy: YoY)",
         "metric_threshold": "\u226520%"
       },
@@ -787,22 +787,22 @@
         "metric_threshold": "Founder CEO OR insider >5% OR explicit signal"
       },
       "capital_efficiency": {
-        "pass": true,
-        "evidence": "Rule of 40 = 36.1 (rev growth +161.4% + FCF margin -125.3%); passes \u226525 hardware",
-        "metric_value": 36.06586496036735,
+        "pass": false,
+        "evidence": "Rule of 40 inputs missing (rev growth or FCF margin) \u2014 verify manually",
+        "metric_value": null,
         "metric_label": "Rule of 40",
         "metric_threshold": "\u226525 hardware"
       },
       "valuation_discipline": {
-        "pass": true,
-        "evidence": "EV/S 54.4x \u00f7 TTM proxy growth 161% = 0.34 \u2014 passes hard gate <2.5",
-        "metric_value": 0.33689598399822207,
+        "pass": false,
+        "evidence": "EV/S or positive growth missing \u2014 cannot compute PEG-equivalent; verify manually",
+        "metric_value": null,
         "metric_label": "EV/S NTM \u00f7 3yr CAGR (PEG-equivalent)",
         "metric_threshold": "<2.5 hard gate"
       }
     },
-    "pillars_passed": 4,
+    "pillars_passed": 0,
     "pillars_total": 5,
-    "pillar_eligibility": "SWING-eligible"
+    "pillar_eligibility": "PASS"
   }
 ]
