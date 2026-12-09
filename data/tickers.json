@@ -100,8 +100,8 @@
       },
       "valuation_discipline": {
         "pass": true,
-        "evidence": "EV/S 8.6x \u00f7 forward growth 40% = 0.21 \u2014 passes hard gate <2.5",
-        "metric_value": 0.21387499999999998,
+        "evidence": "EV/S 8.5x \u00f7 forward growth 40% = 0.21 \u2014 passes hard gate <2.5",
+        "metric_value": 0.212175,
         "metric_label": "EV/S NTM \u00f7 3yr CAGR (PEG-equivalent)",
         "metric_threshold": "<2.5 hard gate"
       }
@@ -185,8 +185,8 @@
       },
       "valuation_discipline": {
         "pass": true,
-        "evidence": "EV/S 57.3x \u00f7 forward growth 30% = 1.91 \u2014 passes hard gate <2.5",
-        "metric_value": 1.9099666666666666,
+        "evidence": "EV/S 59.6x \u00f7 forward growth 30% = 1.99 \u2014 passes hard gate <2.5",
+        "metric_value": 1.9855666666666667,
         "metric_label": "EV/S NTM \u00f7 3yr CAGR (PEG-equivalent)",
         "metric_threshold": "<2.5 hard gate"
       }
