@@ -1,4 +1,27 @@
 {
-  "note": "Robinhood alert ids for the swing ladder, keyed SYMBOL:side:tier. Maintained by the scheduled ladder-alert sync task \u2014 do not hand-edit.",
-  "alerts": {}
+  "note": "Robinhood alert ids for the swing ladder, keyed SYMBOL:side:tier. Maintained by the scheduled 'Swing ladder alert sync' task \u2014 do not hand-edit. Only alerts listed here are ever changed by the sync.",
+  "last_sync": "2026-12-21T07:26:05Z",
+  "alerts": {
+    "NVDA:buy:1": {
+      "alert_id": "d366e28b-6e36-433c-b24a-f845d4e8a20b",
+      "symbol": "NVDA",
+      "condition_type": "price_below",
+      "threshold": "122.55",
+      "enabled": true
+    },
+    "NVDA:buy:2": {
+      "alert_id": "8727cd3c-c5d9-4b26-baa7-3f8fa90107c4",
+      "symbol": "NVDA",
+      "condition_type": "price_below",
+      "threshold": "116.30",
+      "enabled": true
+    },
+    "NVDA:buy:3": {
+      "alert_id": "b29bffee-e9cb-4225-9935-afda8c2bb5e5",
+      "symbol": "NVDA",
+      "condition_type": "price_below",
+      "threshold": "108.50",
+      "enabled": true
+    }
+  }
 }
