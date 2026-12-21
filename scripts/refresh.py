@@ -68,6 +68,8 @@ SNAPSHOT_FIELDS = [
     "dma_50",
     "dma_150",
     "dma_200",
+    "wma_200",
+    "pct_vs_200wma",
     "high_52w",
     "low_52w",
     "volume_avg_30d",
@@ -239,7 +241,10 @@ def _fetch_one(sym: str, spy_6mo_return: Optional[float], spy_hist=None) -> dict
         label=f"{sym} 1y history",
     )
     hist_6mo = _safe(lambda: t.history(period="6mo", auto_adjust=False))
+    hist_5y_wk = _safe(lambda: t.history(period="5y", interval="1wk", auto_adjust=False))
     q_income = _safe(lambda: t.quarterly_income_stmt)
+    if q_income is None or getattr(q_income, "empty", True):
+        log.warning("[%s] quarterly income statement empty — rev/EPS/gross/op margin will be null", sym)
     q_cash = _safe(lambda: t.quarterly_cashflow)
 
     snap: dict[str, Any] = {k: None for k in SNAPSHOT_FIELDS}
@@ -322,7 +327,13 @@ def _fetch_one(sym: str, spy_6mo_return: Optional[float], spy_hist=None) -> dict
         lambda: float(hist_1y["Volume"].tail(30).mean())
     )
 
-    limits = _safe(lambda: _compute_limits(hist_1y))
+    # 200-week moving average — needs ≥200 completed weekly closes (~4 years);
+    # null for younger listings (IPO'd < 4 years ago).
+    snap["wma_200"] = _safe(lambda: _wma_200(hist_5y_wk))
+    if snap["wma_200"] and snap["price"] is not None:
+        snap["pct_vs_200wma"] = (snap["price"] - snap["wma_200"]) / snap["wma_200"]
+
+    limits = _safe(lambda: _compute_limits(hist_1y, wma_200=snap["wma_200"]))
     if limits:
         snap.update(limits)
 
@@ -347,11 +358,21 @@ LIMIT_MIN_GAP_ATR = 0.5     # level must sit at least this far from price
 LIMIT_OFFSET_ATR = 0.25     # buy just under support / sell just under resistance
 
 
-def _compute_limits(hist) -> Optional[dict]:
+def _wma_200(hist_wk) -> Optional[float]:
+    if hist_wk is None or hist_wk.empty:
+        return None
+    closes = hist_wk["Close"].dropna()
+    if len(closes) < 200:
+        return None
+    v = float(closes.rolling(200).mean().iloc[-1])
+    return v if v == v else None
+
+
+def _compute_limits(hist, wma_200: Optional[float] = None) -> Optional[dict]:
     """Buy limit = just under the nearest real support below price.
     Sell limit = just under the nearest real resistance above price.
 
-    Levels: 50/200-day averages, swing lows/highs (5-bar pivots, last ~6
+    Levels: 50/200-day averages, the 200-week average, swing lows/highs (5-bar pivots, last ~6
     months) and the 52-week low/high. A level only counts if it sits at least
     0.5 ATR away from price (closer than that is noise, not a level). The
     order goes 0.25 ATR beyond support (catches the flush) or 0.25 ATR in front
@@ -377,6 +398,9 @@ def _compute_limits(hist) -> Optional[dict]:
             ma = float(close.rolling(n).mean().iloc[-1])
             supports.append((ma, f"{n}-day avg"))
             resistances.append((ma, f"{n}-day avg"))
+    if wma_200:
+        supports.append((wma_200, "200-week avg"))
+        resistances.append((wma_200, "200-week avg"))
     w = LIMIT_PIVOT_WINDOW
     recent = hist.tail(LIMIT_LOOKBACK)
     rh, rl = recent["High"].tolist(), recent["Low"].tolist()

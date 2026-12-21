@@ -758,6 +758,43 @@
       "common_pitfalls": "A 6-month window can be dominated by a single event (earnings beat/miss, M&A). For trend status use Mansfield; for recent narrative use RS proxy."
     },
     {
+      "id": "wma-200",
+      "category": "Relative Strength & Trend",
+      "term": "200-Week Moving Average (200WMA)",
+      "short_definition": "The average weekly close over the last 200 weeks (~4 years). For a fundamentally strong company, a pullback to this line has historically been a rare, high-value buy zone.",
+      "formula": "vs 200WMA = (price \u2212 200WMA) \u00f7 200WMA. Zones: below \u22125% \u00b7 at \u22125% to +10% \u00b7 above +10% to +30% \u00b7 extended > +30%. \u2605 = at zone AND 4/5+ pillars.",
+      "what_it_measures": "Where price sits against its full-cycle average. The 200-day average is a one-year trend; the 200-week average spans a whole business cycle, so it moves slowly and long-term holders defend it. Great growth companies usually trade 30\u2013100%+ above it and only touch it in broad sell-offs or temporary scares \u2014 that is when long-horizon buyers step in. It needs 200 completed weekly closes, so companies listed less than ~4 years ago show '\u2014'.",
+      "interpretation_scale": [
+        {
+          "range": "Below \u22125%",
+          "label": "Under the line",
+          "color": "red",
+          "meaning": "Full-cycle trend broken. Wait for a weekly close back above the 200WMA before buying \u2014 a weekly close, not an intraday touch."
+        },
+        {
+          "range": "\u22125% to +10%",
+          "label": "At the 200WMA (buy zone)",
+          "color": "green",
+          "meaning": "Rare zone for a strong company. With \u2605 (4/5+ pillars) this is the setup to ladder into."
+        },
+        {
+          "range": "+10% to +30%",
+          "label": "Above",
+          "color": "lime",
+          "meaning": "Healthy uptrend; the 200WMA is the next deep support, not an entry yet."
+        },
+        {
+          "range": "Over +30%",
+          "label": "Extended",
+          "color": "gray",
+          "meaning": "Normal for leaders in a bull run \u2014 no 200WMA entry here; use the daily buy limit or wait."
+        }
+      ],
+      "how_to_use": "Filter the watchlist with Eligibility \u2192 '\u2605 Strong + at 200-week avg'. Ladder 2\u20133 equal tiers between +5% and \u22125% of the line. Exit per Confusion + Levels: a weekly close below the line (or the wave low) minus 1 weekly ATR. Still run the 2.5R check \u2014 the target is the first real resistance overhead.",
+      "origin": "Weekly-chart levels as used by The Long Investor (@TheLongInvest), alongside the 50-week average and Fibonacci pullbacks.",
+      "common_pitfalls": "A cheap chart on a broken business is a trap \u2014 the line only works when the fundamentals still pass. Cyclicals (memory, semis) can cut through the 200WMA in a down-cycle and stay below for a year. The '4/5 pillars' gate is automatic; check that the fundamentals data loaded (Rev YoY / Gross not blank) before trusting a \u2605."
+    },
+    {
       "id": "vix",
       "category": "Macro",
       "term": "VIX",

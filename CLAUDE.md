@@ -396,6 +396,7 @@ Sort state is persisted **per tab** in `localStorage` under `stock-tracker.tabSo
 Sortable columns (the `SORTABLE_COLS` table in `docs/app.js`):
 - **Numeric** (sort by value): `price`, `market_cap`, `buy_limit`, `sell_limit`, `pe_forward`, `ps_ratio`, `ev_to_sales`, `ev_to_ebitda`, `rev_growth_yoy`, `eps_growth_yoy`, `gross_margin`, `pct_from_high`, `mansfield_rs`, `rs_proxy`
 - **Boolean** (yes/no): `above_200dma`
+- **Numeric, added Dec 2026**: `pct_vs_200wma`
 - **Categorical** (Strong < Watch < unrated < Pass): `rating`
 
 Non-sortable: `#`, `Ticker`, `Company`, `Sector`, `vs SPY 52w`, `Ratio Trend`. Nulls always sort to the bottom regardless of direction.
@@ -469,6 +470,10 @@ Rule of thumb: **plain stock metrics → sort only; framework concepts and macro
 ### Buy / Sell limit columns
 
 `refresh.py::_compute_limits()` writes `atr_14`, `buy_limit`, `buy_limit_basis`, `sell_limit`, `sell_limit_basis` into each snapshot from the 1y OHLC history. Rule: buy = nearest support ≥ 0.5 ATR below price − 0.25 ATR; sell = nearest resistance ≥ 0.5 ATR above price − 0.25 ATR. Levels are the 50/200-day averages, 5-bar swing lows/highs over the last 120 sessions, and the 52w low/high. Fallbacks: buy = price − 1 ATR ("no support below"), sell = price + 2 ATR ("blue sky"). The `*_basis` strings are hover tooltips and are excluded from `history.json`. Columns sit between Mkt Cap and Fwd P/E; glossary entry `buy-sell-limits`. If the rule changes, update the docstring, the glossary entry and this section together.
+
+### 200-week moving average (vs 200WMA column)
+
+`refresh.py` fetches 5y of weekly bars and writes `wma_200` (null if < 200 weekly closes) and `pct_vs_200wma`. The 200WMA is also a support/resistance candidate in `_compute_limits`. Dashboard column **vs 200WMA** sits right after Above 200DMA, with a ⓘ glossary link (`wma-200`). Zones in `wmaZone()` (`docs/app.js`): below < −5%, at −5%…+10%, above +10%…+30%, extended > +30%. **★ = at zone AND `pillars_passed` ≥ 4** (`isWmaBuy`); the Eligibility filter option `wma_buy` shows only those. Change zones in `wmaZone`, the glossary entry and this section together.
 
 ### Credit cycle + per-company leverage
 

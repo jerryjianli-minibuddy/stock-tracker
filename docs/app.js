@@ -29,6 +29,7 @@ const SORTABLE_COLS = {
   mansfield_rs:    "num",
   rs_proxy:        "num",
   above_200dma:    "bool",
+  pct_vs_200wma:   "num",
   rating:          "rating",
   pillars_passed:  "num",
   net_debt_to_ebitda: "num",
@@ -340,6 +341,7 @@ function passesEligibilityFilter(row) {
     case "core":         return passed >= 5;
     case "swing_plus":   return passed >= 4;
     case "has_binding":  return !!row.binding_constraint_thesis;
+    case "wma_buy":      return isWmaBuy(row);
     case "all":
     default:             return true;
   }
@@ -471,6 +473,10 @@ function renderWatchlist() {
     <th class="num ${sortCls("mansfield_rs")}" data-sort="mansfield_rs">
       <span class="th-label">Mansfield</span><button type="button" class="header-info" data-glossary="mansfield-rs" aria-label="Mansfield RS definition" title="Definition">ⓘ</button>
     </th>`;
+  const wmaTh = `
+    <th class="num ${sortCls("pct_vs_200wma")}" data-sort="pct_vs_200wma">
+      <span class="th-label">vs 200WMA</span><button type="button" class="header-info" data-glossary="wma-200" aria-label="200-week moving average definition" title="Definition">ⓘ</button>
+    </th>`;
   const sectorCol = showSector
     ? `<th class="sector-col">Sector</th>`
     : "";
@@ -493,6 +499,7 @@ function renderWatchlist() {
           ${th("gross_margin",   "Gross",         "num")}
           ${th("pct_from_high",  "% From High",   "num")}
           ${th("above_200dma",   "Above 200DMA",  "")}
+          ${wmaTh}
           ${th("rs_proxy",       "RS",            "num")}
           ${th("ps_ratio",       "P/S",           "num")}
           ${th("ev_to_sales",    "EV/S",          "num")}
@@ -561,7 +568,7 @@ function renderTickerRow(r, rankInfo, sectorSize, showSector) {
   const sectorCell = showSector
     ? `<td class="sector-col">${escapeText(r.sector || "")}</td>`
     : "";
-  const colspan = showSector ? 24 : 23;
+  const colspan = showSector ? 25 : 24;
   return `
     <tr class="data-row ${exp ? "expanded" : ""}" data-ticker="${escapeAttr(r.ticker)}">
       <td class="rank-cell ${rankClass}" title="${escapeAttr(tooltip)}">${rank}</td>
@@ -578,6 +585,7 @@ function renderTickerRow(r, rankInfo, sectorSize, showSector) {
       <td class="num">${fmtPct(r.gross_margin)}</td>
       <td class="num ${pctFromHighClass(r.pct_from_high)}">${fmtPct(r.pct_from_high)}</td>
       <td class="dma-col ${above200Class(r.above_200dma)}">${above200Text(r.above_200dma)}</td>
+      ${wmaCell(r)}
       <td class="num">${fmtPct(r.rs_proxy, true)}</td>
       <td class="num">${fmtX(r.ps_ratio)}</td>
       <td class="num">${fmtX(r.ev_to_sales)}</td>
@@ -591,6 +599,30 @@ function renderTickerRow(r, rankInfo, sectorSize, showSector) {
     </tr>
     ${exp ? `<tr class="detail-row"><td colspan="${colspan}">${renderTickerDetail(r)}</td></tr>` : ""}
   `;
+}
+
+// 200-week moving average zones (glossary "wma-200"). "At" = 5% below to 10%
+// above the 200WMA. ★ = at the 200WMA AND fundamentally strong (4/5+ pillars).
+const WMA_AT_LOW = -0.05, WMA_AT_HIGH = 0.10, WMA_EXTENDED = 0.30;
+function wmaZone(pct) {
+  if (pct == null) return "none";
+  if (pct < WMA_AT_LOW) return "below";
+  if (pct <= WMA_AT_HIGH) return "at";
+  if (pct <= WMA_EXTENDED) return "above";
+  return "extended";
+}
+function isWmaBuy(r) {
+  return wmaZone(r.pct_vs_200wma) === "at" && (r.pillars_passed ?? 0) >= 4;
+}
+function wmaCell(r) {
+  const zone = wmaZone(r.pct_vs_200wma);
+  if (zone === "none") {
+    return `<td class="num wma-cell wma-none" title="Needs 4+ years of weekly history">—</td>`;
+  }
+  const label = { below: "Below 200WMA — wait for a weekly close back above", at: "At the 200WMA buy zone", above: "Above 200WMA", extended: "Extended — far above 200WMA" }[zone];
+  const star = isWmaBuy(r) ? `<span class="wma-star" title="Fundamentally strong (4/5+ pillars) and at the 200WMA">★</span>` : "";
+  const tip = `200-week avg ${fmtPrice(r.wma_200)} · ${label}`;
+  return `<td class="num wma-cell wma-${zone}" title="${escapeAttr(tip)}">${star}${fmtPct(r.pct_vs_200wma, true)}<span class="limit-dist">${fmtPrice(r.wma_200)}</span></td>`;
 }
 
 // Buy / Sell limit cell — price plus distance from the current price, with
