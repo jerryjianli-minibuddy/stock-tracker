@@ -80,6 +80,11 @@ SNAPSHOT_FIELDS = [
     "buy_limit_basis",
     "sell_limit",
     "sell_limit_basis",
+    "buy_ladder",
+    "sell_ladder",
+    "ladder_stop",
+    "ladder_avg_buy",
+    "ladder_rr",
     # Mansfield Relative Strength vs SPY
     "ratio_vs_spy",
     "ratio_sma_52w",
@@ -90,7 +95,7 @@ SNAPSHOT_FIELDS = [
 ]
 
 # Fields excluded from per-day history rows (history.json) — keeps history light.
-HISTORY_EXCLUDED_FIELDS = {"ratio_history_90d", "buy_limit_basis", "sell_limit_basis"}
+HISTORY_EXCLUDED_FIELDS = {"ratio_history_90d", "buy_limit_basis", "sell_limit_basis", "buy_ladder", "sell_ladder"}
 
 log = logging.getLogger("refresh")
 console = Console()
@@ -356,6 +361,8 @@ LIMIT_PIVOT_WINDOW = 5      # bars each side for a swing high/low
 LIMIT_LOOKBACK = 120        # sessions scanned for swing pivots (~6 months)
 LIMIT_MIN_GAP_ATR = 0.5     # level must sit at least this far from price
 LIMIT_OFFSET_ATR = 0.25     # buy just under support / sell just under resistance
+LADDER_TIERS = 3            # buy tiers below / sell tiers above
+LADDER_MIN_RR = 2.5         # first sell tier vs ladder average must clear this
 
 
 def _wma_200(hist_wk) -> Optional[float]:
@@ -369,15 +376,23 @@ def _wma_200(hist_wk) -> Optional[float]:
 
 
 def _compute_limits(hist, wma_200: Optional[float] = None) -> Optional[dict]:
-    """Buy limit = just under the nearest real support below price.
-    Sell limit = just under the nearest real resistance above price.
+    """Three-tier buy-low / sell-high ladder.
+
+    Buy tiers = just under the 3 nearest support zones below price.
+    Sell tiers = just under the 3 nearest resistance zones above price.
+    Levels within ½ ATR of each other merge into one zone (more levels =
+    stronger zone); each tier sits ¼ ATR under the zone's lowest level.
+    Stop = lowest buy tier − 1 ATR. R:R = (sell tier 1 − average buy) ÷
+    (average buy − stop); LADDER_MIN_RR (2.5) is the trade gate.
+    buy_limit / sell_limit = tier 1 of each ladder.
 
     Levels: 50/200-day averages, the 200-week average, swing lows/highs (5-bar pivots, last ~6
     months) and the 52-week low/high. A level only counts if it sits at least
     0.5 ATR away from price (closer than that is noise, not a level). The
     order goes 0.25 ATR beyond support (catches the flush) or 0.25 ATR in front
-    of resistance (fills before sellers stack). Fallbacks when nothing
-    qualifies: buy 1 ATR under price, sell 2 ATR over price (blue sky).
+    of resistance (fills before sellers stack). Fallbacks when there are fewer
+    than 3 zones: buy tiers step down 1 ATR (first one 1 ATR under price),
+    sell tiers step up 1.5 ATR (first one 2 ATR over price — blue sky).
     """
     if hist is None or len(hist) < 30:
         return None
@@ -414,30 +429,61 @@ def _compute_limits(hist, wma_200: Optional[float] = None) -> Optional[dict]:
 
     gap = LIMIT_MIN_GAP_ATR * atr
     off = LIMIT_OFFSET_ATR * atr
-    below = [lv for lv in supports if lv[0] <= price - gap]
-    above = [lv for lv in resistances if lv[0] >= price + gap]
 
-    if below:
-        lvl, name = max(below, key=lambda x: x[0])
-        buy = lvl - off
-        buy_basis = f"{name} ${lvl:.2f} − ¼ ATR"
-    else:
-        buy = price - atr
-        buy_basis = "no support below — 1 ATR pullback"
-    if above:
-        lvl, name = min(above, key=lambda x: x[0])
-        sell = lvl - off
-        sell_basis = f"{name} ${lvl:.2f} − ¼ ATR"
-    else:
-        sell = price + 2 * atr
-        sell_basis = "blue sky — 2 ATR over price"
+    def clusters(levels, descending):
+        """Group levels that sit within ½ ATR of each other into one zone.
+        Returns [(zone_low, names)] nearest-to-price first."""
+        out = []
+        for lvl, name in sorted(levels, key=lambda x: x[0], reverse=descending):
+            if out and abs(lvl - out[-1]["anchor"]) <= gap:
+                out[-1]["levels"].append((lvl, name))
+            else:
+                out.append({"anchor": lvl, "levels": [(lvl, name)]})
+        res = []
+        for c in out:
+            low = min(l for l, _ in c["levels"])
+            names = sorted({n for _, n in c["levels"]})
+            res.append((low, names))
+        return res
+
+    sup_zones = clusters([lv for lv in supports if lv[0] <= price - gap], True)
+    res_zones = clusters([lv for lv in resistances if lv[0] >= price + gap], False)
+
+    def tier(zone, side):
+        low, names = zone
+        label = " + ".join(names)
+        strength = f" ({len(names)} levels)" if len(names) > 1 else ""
+        return {"price": round(max(low - off, 0.01), 2),
+                "basis": f"{label} ${low:.2f}{strength} − ¼ ATR"}
+
+    buys = [tier(z, "buy") for z in sup_zones[:LADDER_TIERS]]
+    while len(buys) < LADDER_TIERS:
+        prev = buys[-1]["price"] if buys else price
+        buys.append({"price": round(max(prev - atr, 0.01), 2),
+                     "basis": ("no support below — " if not buys else "") + "1 ATR step"})
+    sells = [tier(z, "sell") for z in res_zones[:LADDER_TIERS]]
+    while len(sells) < LADDER_TIERS:
+        prev = sells[-1]["price"] if sells else None
+        p_ = price + 2 * atr if prev is None else prev + 1.5 * atr
+        sells.append({"price": round(p_, 2),
+                      "basis": "blue sky — 2 ATR over price" if prev is None else "1.5 ATR step"})
+
+    stop = round(max(buys[-1]["price"] - atr, 0.01), 2)
+    avg_buy = sum(b["price"] for b in buys) / len(buys)
+    risk = avg_buy - stop
+    rr = (sells[0]["price"] - avg_buy) / risk if risk > 0 else None
 
     return {
         "atr_14": round(atr, 4),
-        "buy_limit": round(max(buy, 0.01), 2),
-        "buy_limit_basis": buy_basis,
-        "sell_limit": round(sell, 2),
-        "sell_limit_basis": sell_basis,
+        "buy_limit": buys[0]["price"],
+        "buy_limit_basis": buys[0]["basis"],
+        "sell_limit": sells[0]["price"],
+        "sell_limit_basis": sells[0]["basis"],
+        "buy_ladder": buys,
+        "sell_ladder": sells,
+        "ladder_stop": stop,
+        "ladder_avg_buy": round(avg_buy, 2),
+        "ladder_rr": round(rr, 2) if rr is not None else None,
     }
 
 

@@ -394,7 +394,7 @@ If you tweak the formula:
 Sort state is persisted **per tab** in `localStorage` under `stock-tracker.tabSorts` as `{ [tabKey]: {col, dir} }`. Switching tabs restores that tab's sort; the AI Infra tab can be sorted by Mansfield desc while the All tab stays on rank-default.
 
 Sortable columns (the `SORTABLE_COLS` table in `docs/app.js`):
-- **Numeric** (sort by value): `price`, `market_cap`, `buy_limit`, `sell_limit`, `pe_forward`, `ps_ratio`, `ev_to_sales`, `ev_to_ebitda`, `rev_growth_yoy`, `eps_growth_yoy`, `gross_margin`, `pct_from_high`, `mansfield_rs`, `rs_proxy`
+- **Numeric** (sort by value): `price`, `market_cap`, `buy_limit`, `sell_limit`, `ladder_rr`, `pe_forward`, `ps_ratio`, `ev_to_sales`, `ev_to_ebitda`, `rev_growth_yoy`, `eps_growth_yoy`, `gross_margin`, `pct_from_high`, `mansfield_rs`, `rs_proxy`
 - **Boolean** (yes/no): `above_200dma`
 - **Numeric, added Dec 2026**: `pct_vs_200wma`
 - **Categorical** (Strong < Watch < unrated < Pass): `rating`
@@ -469,7 +469,13 @@ Rule of thumb: **plain stock metrics → sort only; framework concepts and macro
 
 ### Buy / Sell limit columns
 
-`refresh.py::_compute_limits()` writes `atr_14`, `buy_limit`, `buy_limit_basis`, `sell_limit`, `sell_limit_basis` into each snapshot from the 1y OHLC history. Rule: buy = nearest support ≥ 0.5 ATR below price − 0.25 ATR; sell = nearest resistance ≥ 0.5 ATR above price − 0.25 ATR. Levels are the 50/200-day averages, 5-bar swing lows/highs over the last 120 sessions, and the 52w low/high. Fallbacks: buy = price − 1 ATR ("no support below"), sell = price + 2 ATR ("blue sky"). The `*_basis` strings are hover tooltips and are excluded from `history.json`. Columns sit between Mkt Cap and Fwd P/E; glossary entry `buy-sell-limits`. If the rule changes, update the docstring, the glossary entry and this section together.
+`refresh.py::_compute_limits()` writes `atr_14`, `buy_limit`, `buy_limit_basis`, `sell_limit`, `sell_limit_basis` into each snapshot from the 1y OHLC history. Rule: buy/sell limit = tier 1 of the swing ladder (below) — ¼ ATR under the nearest support / resistance zone at least 0.5 ATR from price. Levels are the 50/200-day averages, 5-bar swing lows/highs over the last 120 sessions, and the 52w low/high. Fallbacks: buy = price − 1 ATR ("no support below"), sell = price + 2 ATR ("blue sky"). The `*_basis` strings are hover tooltips and are excluded from `history.json`. Columns sit between Mkt Cap and Fwd P/E; glossary entry `buy-sell-limits`. If the rule changes, update the docstring, the glossary entry and this section together.
+
+### Swing ladder + Robinhood alerts
+
+`_compute_limits()` also writes `buy_ladder` / `sell_ladder` (3 tiers each, `{price, basis}`), `ladder_stop`, `ladder_avg_buy`, `ladder_rr`. Levels within ½ ATR merge into one zone; each tier sits ¼ ATR under the zone's lowest level. Stop = buy tier 3 − 1 ATR; R:R = (sell 1 − avg buy) ÷ (avg buy − stop); gate 2.5R. `buy_limit`/`sell_limit` = tier 1. Dashboard: **Ladder R:R** column after Sell Limit (🔔 = buy alerts on), full ladder table in the expanded row. Glossary `swing-ladder`.
+
+**Alerts:** `scripts/alert_plan.py` (step 4 of both refresh workflows) writes `data/alert_plan.json`: `buy_alerts` for names with `pillars_passed` ≥ 4 AND `ladder_rr` ≥ 2.5, and `sell_candidates` for every name. A weekday scheduled Claude task ("Swing ladder alert sync") reconciles Robinhood price alerts with the plan — creates or moves alerts, pauses ones no longer in the plan (never deletes), turns sell alerts on only for tickers held in the Robinhood MCP account ••••5014 — and records alert ids in `data/ladder_alerts.json` (keyed `SYMBOL:side:tier`). Never touch alerts that aren't in that registry: the user has many manual Robinhood alerts.
 
 ### 200-week moving average (vs 200WMA column)
 

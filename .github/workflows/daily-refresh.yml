@@ -60,6 +60,12 @@ jobs:
       - name: Recompute pillar scores
         run: uv run python scripts/synthesize_pillars.py
 
+      # 4. alert_plan.py — swing-ladder price alerts (3 buy tiers for names
+      #    with 4/5+ pillars AND ladder R:R ≥ 2.5; sell tiers for all names).
+      #    A scheduled Claude task syncs these into Robinhood price alerts.
+      - name: Build swing-ladder alert plan
+        run: uv run python scripts/alert_plan.py
+
       - name: Commit updated data (if any)
         run: |
           git config user.name  "github-actions[bot]"

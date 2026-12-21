@@ -1234,7 +1234,7 @@
       "category": "Portfolio & Framework Concepts",
       "term": "Buy Limit / Sell Limit",
       "short_definition": "Suggested limit-order prices: buy just under the nearest real support below price, sell just under the nearest real resistance above price.",
-      "formula": "Buy = nearest support \u2265 0.5 ATR below price \u2212 0.25 ATR; Sell = nearest resistance \u2265 0.5 ATR above price \u2212 0.25 ATR. Levels: 50/200-day averages, 5-bar swing lows/highs over the last ~120 sessions, 52-week low/high. ATR = 14-day average true range.",
+      "formula": "Buy limit = tier 1 of the swing ladder: \u00bc ATR under the nearest support zone \u2265 0.5 ATR below price. Sell limit = \u00bc ATR under the nearest resistance zone \u2265 0.5 ATR above price. Levels within \u00bd ATR of each other merge into one zone. Levels: 50/200-day averages, 200-week average, 5-bar swing lows/highs over the last ~120 sessions, 52-week low/high. ATR = 14-day average true range.",
       "what_it_measures": "Where a patient order is most likely to get a good fill. Support is a price where buyers stepped in before (a swing low, a rising average); resistance is where sellers did (a swing high, a falling average, the 52-week high). The buy sits a quarter-ATR under support to catch the flush that runs stops; the sell sits a quarter-ATR in front of resistance so it fills before the sellers stacked at the level. A level closer than half an ATR to price is ignored \u2014 that is daily noise, not a level.",
       "interpretation_scale": [
         {
@@ -1269,6 +1269,42 @@
       ],
       "how_to_use": "Treat these as starting levels, not orders. Before placing, set a stop (\u22651 ATR under the buy \u2014 tighter gets shaken out) and confirm (sell \u2212 buy) \u00f7 (buy \u2212 stop) \u2265 2.5. Levels recompute every daily refresh, so re-check before an order sits for days. Hover a cell to see which level it came from.",
       "common_pitfalls": "Mechanical levels don't know about earnings dates, gaps, or news. A buy under a broken support in a downtrend (Above 200DMA = No) can keep falling \u2014 pair with the trend columns."
+    },
+    {
+      "id": "swing-ladder",
+      "category": "Portfolio & Framework Concepts",
+      "term": "Swing Ladder & Ladder R:R",
+      "short_definition": "A buy-low / sell-high plan: equal shares at 3 buy tiers under the nearest support zones, sold in thirds at 3 tiers under the nearest resistance zones, with one stop under the whole ladder.",
+      "formula": "Buy tiers 1\u20133 = \u00bc ATR under the 3 nearest support zones. Sell tiers 1\u20133 = \u00bc ATR under the 3 nearest resistance zones (missing tiers: 1 ATR steps down / 1.5 ATR steps up). Stop = buy tier 3 \u2212 1 ATR. Avg buy = mean of the 3 buy tiers. Ladder R:R = (sell tier 1 \u2212 avg buy) \u00f7 (avg buy \u2212 stop).",
+      "what_it_measures": "Whether the trade is worth taking before you take it. Laddering buys across three supports means you only get a full position if price really comes down, and your average cost ends up below the first fill. Selling a third at each resistance banks gains into strength. The R:R uses the FIRST sell tier as the target \u2014 the nearest real resistance, not the dream target \u2014 so it is the conservative number.",
+      "interpretation_scale": [
+        {
+          "range": "3.0R or more",
+          "label": "Strong setup",
+          "color": "green",
+          "meaning": "Plenty of room above the average cost versus the stop."
+        },
+        {
+          "range": "2.5R \u2013 3.0R",
+          "label": "Passes the gate",
+          "color": "lime",
+          "meaning": "Meets the 2.5R minimum. With 4/5+ pillars this name gets Robinhood buy alerts (\ud83d\udd14)."
+        },
+        {
+          "range": "1.5R \u2013 2.5R",
+          "label": "Fails \u2014 wait",
+          "color": "yellow",
+          "meaning": "Not enough reward for the risk at today's levels. A deeper pullback usually improves it."
+        },
+        {
+          "range": "Under 1.5R",
+          "label": "No trade",
+          "color": "red",
+          "meaning": "Resistance is too close or support too far. Skip."
+        }
+      ],
+      "how_to_use": "\ud83d\udd14 in the Ladder R:R column = buy alerts are live in Robinhood at each buy tier. When one fires, open the dashboard, confirm the ladder still passes, and buy that tier. Once you hold the stock, sell alerts at the three sell tiers are added by the daily sync. Exit everything on a close below the stop.",
+      "common_pitfalls": "Levels recompute every day: after tier 1 fills, a broken support becomes resistance and today's numbers shift \u2014 judge the position against the plan you entered with, not just today's row. Earnings gaps jump straight through tiers and stops."
     },
     {
       "id": "five-pillars",

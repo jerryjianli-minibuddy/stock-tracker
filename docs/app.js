@@ -18,6 +18,7 @@ const SORTABLE_COLS = {
   market_cap:      "num",
   buy_limit:       "num",
   sell_limit:      "num",
+  ladder_rr:       "num",
   pe_forward:      "num",
   ps_ratio:        "num",
   ev_to_sales:     "num",
@@ -473,6 +474,10 @@ function renderWatchlist() {
     <th class="num ${sortCls("mansfield_rs")}" data-sort="mansfield_rs">
       <span class="th-label">Mansfield</span><button type="button" class="header-info" data-glossary="mansfield-rs" aria-label="Mansfield RS definition" title="Definition">ⓘ</button>
     </th>`;
+  const rrTh = `
+    <th class="num ${sortCls("ladder_rr")}" data-sort="ladder_rr">
+      <span class="th-label">Ladder R:R</span><button type="button" class="header-info" data-glossary="swing-ladder" aria-label="Swing ladder definition" title="Definition">ⓘ</button>
+    </th>`;
   const wmaTh = `
     <th class="num ${sortCls("pct_vs_200wma")}" data-sort="pct_vs_200wma">
       <span class="th-label">vs 200WMA</span><button type="button" class="header-info" data-glossary="wma-200" aria-label="200-week moving average definition" title="Definition">ⓘ</button>
@@ -493,6 +498,7 @@ function renderWatchlist() {
           ${th("market_cap",     "Mkt Cap",       "num")}
           ${th("buy_limit",      "Buy Limit",     "num")}
           ${th("sell_limit",     "Sell Limit",    "num")}
+          ${rrTh}
           ${th("pe_forward",     "Fwd P/E",       "num")}
           ${th("rev_growth_yoy", "Rev YoY",       "num")}
           ${th("eps_growth_yoy", "EPS YoY",       "num")}
@@ -568,7 +574,7 @@ function renderTickerRow(r, rankInfo, sectorSize, showSector) {
   const sectorCell = showSector
     ? `<td class="sector-col">${escapeText(r.sector || "")}</td>`
     : "";
-  const colspan = showSector ? 25 : 24;
+  const colspan = showSector ? 26 : 25;
   return `
     <tr class="data-row ${exp ? "expanded" : ""}" data-ticker="${escapeAttr(r.ticker)}">
       <td class="rank-cell ${rankClass}" title="${escapeAttr(tooltip)}">${rank}</td>
@@ -579,6 +585,7 @@ function renderTickerRow(r, rankInfo, sectorSize, showSector) {
       <td class="num">${fmtCap(r.market_cap)}</td>
       ${limitCell(r.buy_limit, r.price, r.buy_limit_basis, "buy")}
       ${limitCell(r.sell_limit, r.price, r.sell_limit_basis, "sell")}
+      ${rrCell(r)}
       <td class="num">${fmtPE(r.pe_forward)}</td>
       <td class="num rev-col ${revGrowthClass(r.rev_growth_yoy)}">${fmtPct(r.rev_growth_yoy, true)}</td>
       <td class="num">${fmtPct(r.eps_growth_yoy, true)}</td>
@@ -623,6 +630,41 @@ function wmaCell(r) {
   const star = isWmaBuy(r) ? `<span class="wma-star" title="Fundamentally strong (4/5+ pillars) and at the 200WMA">★</span>` : "";
   const tip = `200-week avg ${fmtPrice(r.wma_200)} · ${label}`;
   return `<td class="num wma-cell wma-${zone}" title="${escapeAttr(tip)}">${star}${fmtPct(r.pct_vs_200wma, true)}<span class="limit-dist">${fmtPrice(r.wma_200)}</span></td>`;
+}
+
+// Swing ladder (glossary "swing-ladder"): 3 buy tiers under support zones,
+// 3 sell tiers under resistance zones, stop 1 ATR under the last buy tier.
+// R:R = (sell tier 1 − avg buy) ÷ (avg buy − stop). ≥ 2.5 passes the gate;
+// a pass on a 4/5+ pillar name gets Robinhood buy alerts (data/alert_plan.json).
+const LADDER_MIN_RR = 2.5;
+function ladderAlertOn(r) {
+  return (r.ladder_rr ?? 0) >= LADDER_MIN_RR && (r.pillars_passed ?? 0) >= 4;
+}
+function rrCell(r) {
+  if (r.ladder_rr == null) return `<td class="num rr-cell">—</td>`;
+  const pass = r.ladder_rr >= LADDER_MIN_RR;
+  const bell = ladderAlertOn(r) ? `<span class="rr-bell" title="Buy alerts on in Robinhood">🔔</span>` : "";
+  const tip = `Avg buy ${fmtPrice(r.ladder_avg_buy)} · stop ${fmtPrice(r.ladder_stop)} · first sell ${fmtPrice(r.sell_limit)} — ${pass ? "passes" : "fails"} the 2.5R gate`;
+  return `<td class="num rr-cell ${pass ? "rr-pass" : "rr-fail"}" title="${escapeAttr(tip)}">${bell}${r.ladder_rr.toFixed(1)}R</td>`;
+}
+function renderLadderSection(r) {
+  const buys = Array.isArray(r.buy_ladder) ? r.buy_ladder : [];
+  const sells = Array.isArray(r.sell_ladder) ? r.sell_ladder : [];
+  if (!buys.length && !sells.length) return "";
+  const pct = (p) => (r.price ? `${((p - r.price) / r.price * 100).toFixed(1)}%` : "");
+  const row = (side, i, t) => `<tr class="ladder-${side}"><td>${side === "buy" ? "Buy" : "Sell"} ${i + 1}</td><td class="num">${fmtPrice(t.price)}</td><td class="num muted">${pct(t.price)}</td><td class="muted">${escapeText(t.basis || "")}</td></tr>`;
+  const pass = (r.ladder_rr ?? 0) >= LADDER_MIN_RR;
+  return `
+    <div class="detail-section ladder-section">
+      <div class="detail-section-label">Swing ladder <span class="header-info" data-glossary="swing-ladder" role="button" tabindex="0">ⓘ</span></div>
+      <table class="ladder-table"><tbody>
+        ${sells.slice().reverse().map((t, j) => row("sell", sells.length - 1 - j, t)).join("")}
+        <tr class="ladder-now"><td>Now</td><td class="num">${fmtPrice(r.price)}</td><td></td><td></td></tr>
+        ${buys.map((t, i) => row("buy", i, t)).join("")}
+        <tr class="ladder-stop"><td>Stop</td><td class="num">${fmtPrice(r.ladder_stop)}</td><td class="num muted">${r.ladder_stop ? pct(r.ladder_stop) : ""}</td><td class="muted">1 ATR under the last buy tier</td></tr>
+      </tbody></table>
+      <div class="small ${pass ? "rr-pass" : "rr-fail"}">Equal shares at each buy tier → avg ${fmtPrice(r.ladder_avg_buy)}. Reward to sell 1 vs risk to stop: <b>${r.ladder_rr != null ? r.ladder_rr.toFixed(2) + "R" : "—"}</b> — ${pass ? "passes" : "fails"} the 2.5R gate${ladderAlertOn(r) ? " · 🔔 buy alerts on" : ""}.</div>
+    </div>`;
 }
 
 // Buy / Sell limit cell — price plus distance from the current price, with
@@ -714,6 +756,7 @@ function renderTickerDetail(r) {
         ${fields.length === 0
           ? `<div class="muted small">No notes yet — edit data/tickers.json or run /ingest on a research report.</div>`
           : fields.map(([k, v]) => `<div class="field"><span class="field-label">${escapeText(k)}:</span>${escapeText(v)}</div>`).join("")}
+        ${renderLadderSection(r)}
         ${bnSection}
         ${reportSection}
         ${rsSection}

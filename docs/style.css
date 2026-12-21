@@ -906,3 +906,17 @@ code { font-family: var(--font-mono); font-size: 0.85em; background: var(--bg-el
   /* On phones the popover should fill more of the viewport for readability */
   #glossary-modal .modal-card { width: 96vw; max-height: 92vh; }
 }
+
+/* Swing ladder */
+.rr-cell { font-family: var(--font-mono); font-variant-numeric: tabular-nums; white-space: nowrap; cursor: help; }
+.rr-pass { color: var(--green); }
+.rr-fail { color: var(--text-muted); }
+.rr-cell.rr-pass { background: var(--green-bg); font-weight: 600; }
+.rr-bell { margin-right: 0.25rem; font-size: 0.8em; }
+.ladder-table { border-collapse: collapse; font-size: 0.8rem; margin: 0.25rem 0 0.4rem; }
+.ladder-table td { padding: 0.15rem 0.6rem 0.15rem 0; border: none; }
+.ladder-table td.num { font-family: var(--font-mono); text-align: right; }
+.ladder-table .ladder-buy td:first-child { color: var(--green); }
+.ladder-table .ladder-sell td:first-child { color: var(--red); }
+.ladder-table .ladder-now td { font-weight: 600; border-top: 1px dashed var(--border, #333); border-bottom: 1px dashed var(--border, #333); }
+.ladder-table .ladder-stop td:first-child { color: var(--orange, #f0883e); }
