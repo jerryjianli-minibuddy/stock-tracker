@@ -1,0 +1,4 @@
+{
+  "note": "Robinhood alert ids for the swing ladder, keyed SYMBOL:side:tier. Maintained by the scheduled ladder-alert sync task \u2014 do not hand-edit.",
+  "alerts": {}
+}

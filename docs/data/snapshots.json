@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21T05:36:44Z",
+  "last_updated": "2026-12-21T07:04:23Z",
   "data": {
     "NVDA": {
       "price": 141.22000122070312,
@@ -34,10 +34,41 @@
       "volume_avg_30d": 353473963.3333333,
       "rs_proxy": -0.3147346777668596,
       "atr_14": 7.8043,
-      "buy_limit": 124.56,
-      "buy_limit_basis": "200-week avg $126.51 \u2212 \u00bc ATR",
+      "buy_limit": 122.55,
+      "buy_limit_basis": "200-week avg + swing low $124.50 (2 levels) \u2212 \u00bc ATR",
       "sell_limit": 169.55,
-      "sell_limit_basis": "swing high $171.50 \u2212 \u00bc ATR",
+      "sell_limit_basis": "50-day avg + swing high $171.50 (2 levels) \u2212 \u00bc ATR",
+      "buy_ladder": [
+        {
+          "price": 122.55,
+          "basis": "200-week avg + swing low $124.50 (2 levels) \u2212 \u00bc ATR"
+        },
+        {
+          "price": 116.3,
+          "basis": "52w low $118.25 \u2212 \u00bc ATR"
+        },
+        {
+          "price": 108.5,
+          "basis": "1 ATR step"
+        }
+      ],
+      "sell_ladder": [
+        {
+          "price": 169.55,
+          "basis": "50-day avg + swing high $171.50 (2 levels) \u2212 \u00bc ATR"
+        },
+        {
+          "price": 196.98,
+          "basis": "200-day avg $198.93 \u2212 \u00bc ATR"
+        },
+        {
+          "price": 212.44,
+          "basis": "swing high $214.39 \u2212 \u00bc ATR"
+        }
+      ],
+      "ladder_stop": 100.7,
+      "ladder_avg_buy": 115.78,
+      "ladder_rr": 3.56,
       "ratio_vs_spy": 0.194146,
       "ratio_sma_52w": 0.269967,
       "mansfield_rs": -28.09,
@@ -135,7 +166,7 @@
         0.191576,
         0.194146
       ],
-      "fetched_at": "2026-12-21T05:36:27Z"
+      "fetched_at": "2026-12-21T07:04:10Z"
     },
     "PLTR": {
       "price": 204.25999450683594,
@@ -170,10 +201,41 @@
       "volume_avg_30d": 20312840.0,
       "rs_proxy": 0.7177267309231842,
       "atr_14": 8.5335,
-      "buy_limit": 182.32,
-      "buy_limit_basis": "swing low $184.45 \u2212 \u00bc ATR",
+      "buy_limit": 178.42,
+      "buy_limit_basis": "50-day avg + swing low $180.56 (2 levels) \u2212 \u00bc ATR",
       "sell_limit": 210.81,
-      "sell_limit_basis": "swing high $212.94 \u2212 \u00bc ATR",
+      "sell_limit_basis": "52w high + swing high $212.94 (2 levels) \u2212 \u00bc ATR",
+      "buy_ladder": [
+        {
+          "price": 178.42,
+          "basis": "50-day avg + swing low $180.56 (2 levels) \u2212 \u00bc ATR"
+        },
+        {
+          "price": 170.98,
+          "basis": "swing low $173.11 \u2212 \u00bc ATR"
+        },
+        {
+          "price": 162.42,
+          "basis": "swing low $164.55 \u2212 \u00bc ATR"
+        }
+      ],
+      "sell_ladder": [
+        {
+          "price": 210.81,
+          "basis": "52w high + swing high $212.94 (2 levels) \u2212 \u00bc ATR"
+        },
+        {
+          "price": 223.61,
+          "basis": "1.5 ATR step"
+        },
+        {
+          "price": 236.41,
+          "basis": "1.5 ATR step"
+        }
+      ],
+      "ladder_stop": 153.89,
+      "ladder_avg_buy": 170.61,
+      "ladder_rr": 2.4,
       "ratio_vs_spy": 0.280812,
       "ratio_sma_52w": 0.217773,
       "mansfield_rs": 28.95,
@@ -271,7 +333,7 @@
         0.270879,
         0.280812
       ],
-      "fetched_at": "2026-12-21T05:36:28Z"
+      "fetched_at": "2026-12-21T07:04:12Z"
     },
     "MRVL": {
       "price": 175.1999969482422,
@@ -310,6 +372,37 @@
       "buy_limit_basis": "swing low $162.90 \u2212 \u00bc ATR",
       "sell_limit": 192.66,
       "sell_limit_basis": "200-day avg $195.36 \u2212 \u00bc ATR",
+      "buy_ladder": [
+        {
+          "price": 160.2,
+          "basis": "swing low $162.90 \u2212 \u00bc ATR"
+        },
+        {
+          "price": 136.27,
+          "basis": "swing low $138.97 \u2212 \u00bc ATR"
+        },
+        {
+          "price": 129.84,
+          "basis": "swing low $132.54 \u2212 \u00bc ATR"
+        }
+      ],
+      "sell_ladder": [
+        {
+          "price": 192.66,
+          "basis": "200-day avg $195.36 \u2212 \u00bc ATR"
+        },
+        {
+          "price": 239.18,
+          "basis": "swing high $241.88 \u2212 \u00bc ATR"
+        },
+        {
+          "price": 250.96,
+          "basis": "swing high $253.66 \u2212 \u00bc ATR"
+        }
+      ],
+      "ladder_stop": 119.05,
+      "ladder_avg_buy": 142.1,
+      "ladder_rr": 2.19,
       "ratio_vs_spy": 0.240861,
       "ratio_sma_52w": 0.233578,
       "mansfield_rs": 3.12,
@@ -407,7 +500,7 @@
         0.245696,
         0.240861
       ],
-      "fetched_at": "2026-12-21T05:36:30Z"
+      "fetched_at": "2026-12-21T07:04:13Z"
     },
     "AAOI": {
       "price": 35.400001525878906,
@@ -446,6 +539,37 @@
       "buy_limit_basis": "swing low $32.60 \u2212 \u00bc ATR",
       "sell_limit": 36.85,
       "sell_limit_basis": "200-week avg $37.75 \u2212 \u00bc ATR",
+      "buy_ladder": [
+        {
+          "price": 31.7,
+          "basis": "swing low $32.60 \u2212 \u00bc ATR"
+        },
+        {
+          "price": 28.43,
+          "basis": "52w low $29.33 \u2212 \u00bc ATR"
+        },
+        {
+          "price": 24.84,
+          "basis": "1 ATR step"
+        }
+      ],
+      "sell_ladder": [
+        {
+          "price": 36.85,
+          "basis": "200-week avg $37.75 \u2212 \u00bc ATR"
+        },
+        {
+          "price": 45.06,
+          "basis": "swing high $45.96 \u2212 \u00bc ATR"
+        },
+        {
+          "price": 54.32,
+          "basis": "50-day avg $55.22 \u2212 \u00bc ATR"
+        }
+      ],
+      "ladder_stop": 21.25,
+      "ladder_avg_buy": 28.32,
+      "ladder_rr": 1.21,
       "ratio_vs_spy": 0.048667,
       "ratio_sma_52w": 0.135861,
       "mansfield_rs": -64.18,
@@ -543,7 +667,7 @@
         0.051784,
         0.048667
       ],
-      "fetched_at": "2026-12-21T05:36:32Z"
+      "fetched_at": "2026-12-21T07:04:14Z"
     },
     "INTC": {
       "price": 58.79999923706055,
@@ -582,6 +706,37 @@
       "buy_limit_basis": "swing low $51.51 \u2212 \u00bc ATR",
       "sell_limit": 63.03,
       "sell_limit_basis": "swing high $63.92 \u2212 \u00bc ATR",
+      "buy_ladder": [
+        {
+          "price": 50.62,
+          "basis": "swing low $51.51 \u2212 \u00bc ATR"
+        },
+        {
+          "price": 48.27,
+          "basis": "swing low $49.16 \u2212 \u00bc ATR"
+        },
+        {
+          "price": 42.25,
+          "basis": "200-week avg $43.13 \u2212 \u00bc ATR"
+        }
+      ],
+      "sell_ladder": [
+        {
+          "price": 63.03,
+          "basis": "swing high $63.92 \u2212 \u00bc ATR"
+        },
+        {
+          "price": 67.52,
+          "basis": "50-day avg $68.40 \u2212 \u00bc ATR"
+        },
+        {
+          "price": 87.68,
+          "basis": "200-day avg $88.57 \u2212 \u00bc ATR"
+        }
+      ],
+      "ladder_stop": 38.7,
+      "ladder_avg_buy": 47.05,
+      "ladder_rr": 1.91,
       "ratio_vs_spy": 0.080837,
       "ratio_sma_52w": 0.10832,
       "mansfield_rs": -25.37,
@@ -679,7 +834,7 @@
         0.081472,
         0.080837
       ],
-      "fetched_at": "2026-12-21T05:36:33Z"
+      "fetched_at": "2026-12-21T07:04:15Z"
     },
     "TEM": {
       "price": 67.70999908447266,
@@ -718,6 +873,37 @@
       "buy_limit_basis": "swing low $65.07 \u2212 \u00bc ATR",
       "sell_limit": 71.87,
       "sell_limit_basis": "swing high $72.96 \u2212 \u00bc ATR",
+      "buy_ladder": [
+        {
+          "price": 63.98,
+          "basis": "swing low $65.07 \u2212 \u00bc ATR"
+        },
+        {
+          "price": 60.42,
+          "basis": "swing low $61.51 \u2212 \u00bc ATR"
+        },
+        {
+          "price": 56.63,
+          "basis": "200-day avg + swing low $57.72 (2 levels) \u2212 \u00bc ATR"
+        }
+      ],
+      "sell_ladder": [
+        {
+          "price": 71.87,
+          "basis": "swing high $72.96 \u2212 \u00bc ATR"
+        },
+        {
+          "price": 84.66,
+          "basis": "swing high $85.75 \u2212 \u00bc ATR"
+        },
+        {
+          "price": 88.0,
+          "basis": "52w high + swing high $89.09 (2 levels) \u2212 \u00bc ATR"
+        }
+      ],
+      "ladder_stop": 52.27,
+      "ladder_avg_buy": 60.34,
+      "ladder_rr": 1.43,
       "ratio_vs_spy": 0.093086,
       "ratio_sma_52w": 0.080613,
       "mansfield_rs": 15.47,
@@ -815,7 +1001,7 @@
         0.091484,
         0.093086
       ],
-      "fetched_at": "2026-12-21T05:36:35Z"
+      "fetched_at": "2026-12-21T07:04:16Z"
     },
     "TSLA": {
       "price": 393.3299865722656,
@@ -850,10 +1036,41 @@
       "volume_avg_30d": 34817676.666666664,
       "rs_proxy": -0.020496629343328493,
       "atr_14": 18.0721,
-      "buy_limit": 377.09,
-      "buy_limit_basis": "50-day avg $381.61 \u2212 \u00bc ATR",
+      "buy_limit": 374.56,
+      "buy_limit_basis": "200-day avg + 50-day avg $379.07 (2 levels) \u2212 \u00bc ATR",
       "sell_limit": 399.88,
       "sell_limit_basis": "swing high $404.40 \u2212 \u00bc ATR",
+      "buy_ladder": [
+        {
+          "price": 374.56,
+          "basis": "200-day avg + 50-day avg $379.07 (2 levels) \u2212 \u00bc ATR"
+        },
+        {
+          "price": 341.36,
+          "basis": "swing low $345.88 \u2212 \u00bc ATR"
+        },
+        {
+          "price": 333.63,
+          "basis": "swing low $338.15 \u2212 \u00bc ATR"
+        }
+      ],
+      "sell_ladder": [
+        {
+          "price": 399.88,
+          "basis": "swing high $404.40 \u2212 \u00bc ATR"
+        },
+        {
+          "price": 409.71,
+          "basis": "swing high $414.23 \u2212 \u00bc ATR"
+        },
+        {
+          "price": 425.98,
+          "basis": "swing high $430.50 \u2212 \u00bc ATR"
+        }
+      ],
+      "ladder_stop": 315.56,
+      "ladder_avg_buy": 349.85,
+      "ladder_rr": 1.46,
       "ratio_vs_spy": 0.540742,
       "ratio_sma_52w": 0.538706,
       "mansfield_rs": 0.38,
@@ -951,7 +1168,7 @@
         0.522888,
         0.540742
       ],
-      "fetched_at": "2026-12-21T05:36:37Z"
+      "fetched_at": "2026-12-21T07:04:18Z"
     },
     "MU": {
       "price": 806.3699951171875,
@@ -990,6 +1207,37 @@
       "buy_limit_basis": "swing low $737.88 \u2212 \u00bc ATR",
       "sell_limit": 974.67,
       "sell_limit_basis": "swing high $990.00 \u2212 \u00bc ATR",
+      "buy_ladder": [
+        {
+          "price": 722.55,
+          "basis": "swing low $737.88 \u2212 \u00bc ATR"
+        },
+        {
+          "price": 634.67,
+          "basis": "swing low $650.00 \u2212 \u00bc ATR"
+        },
+        {
+          "price": 532.8,
+          "basis": "swing low $548.13 \u2212 \u00bc ATR"
+        }
+      ],
+      "sell_ladder": [
+        {
+          "price": 974.67,
+          "basis": "swing high $990.00 \u2212 \u00bc ATR"
+        },
+        {
+          "price": 1020.8,
+          "basis": "swing high $1036.13 \u2212 \u00bc ATR"
+        },
+        {
+          "price": 1093.39,
+          "basis": "swing high $1108.72 \u2212 \u00bc ATR"
+        }
+      ],
+      "ladder_stop": 471.5,
+      "ladder_avg_buy": 630.01,
+      "ladder_rr": 2.17,
       "ratio_vs_spy": 1.10858,
       "ratio_sma_52w": 0.970123,
       "mansfield_rs": 14.27,
@@ -1087,7 +1335,7 @@
         1.195609,
         1.10858
       ],
-      "fetched_at": "2026-12-21T05:36:38Z"
+      "fetched_at": "2026-12-21T07:04:19Z"
     },
     "NOK": {
       "price": 8.350000381469727,
@@ -1126,6 +1374,37 @@
       "buy_limit_basis": "swing low $7.78 \u2212 \u00bc ATR",
       "sell_limit": 9.31,
       "sell_limit_basis": "swing high $9.39 \u2212 \u00bc ATR",
+      "buy_ladder": [
+        {
+          "price": 7.7,
+          "basis": "swing low $7.78 \u2212 \u00bc ATR"
+        },
+        {
+          "price": 7.28,
+          "basis": "swing low $7.36 \u2212 \u00bc ATR"
+        },
+        {
+          "price": 6.73,
+          "basis": "swing low $6.81 \u2212 \u00bc ATR"
+        }
+      ],
+      "sell_ladder": [
+        {
+          "price": 9.31,
+          "basis": "swing high $9.39 \u2212 \u00bc ATR"
+        },
+        {
+          "price": 10.09,
+          "basis": "swing high $10.17 \u2212 \u00bc ATR"
+        },
+        {
+          "price": 10.35,
+          "basis": "200-day avg $10.43 \u2212 \u00bc ATR"
+        }
+      ],
+      "ladder_stop": 6.41,
+      "ladder_avg_buy": 7.24,
+      "ladder_rr": 2.51,
       "ratio_vs_spy": 0.011479,
       "ratio_sma_52w": 0.013323,
       "mansfield_rs": -13.83,
@@ -1223,7 +1502,7 @@
         0.011333,
         0.011479
       ],
-      "fetched_at": "2026-12-21T05:36:40Z"
+      "fetched_at": "2026-12-21T07:04:20Z"
     },
     "SPCX": {
       "price": 154.0,
@@ -1258,10 +1537,41 @@
       "volume_avg_30d": 110849690.0,
       "rs_proxy": 0.004557051453625665,
       "atr_14": 6.3857,
-      "buy_limit": 143.76,
-      "buy_limit_basis": "swing low $145.36 \u2212 \u00bc ATR",
+      "buy_limit": 141.27,
+      "buy_limit_basis": "swing low $142.87 \u2212 \u00bc ATR",
       "sell_limit": 156.53,
       "sell_limit_basis": "swing high $158.13 \u2212 \u00bc ATR",
+      "buy_ladder": [
+        {
+          "price": 141.27,
+          "basis": "swing low $142.87 \u2212 \u00bc ATR"
+        },
+        {
+          "price": 139.06,
+          "basis": "50-day avg + swing low $140.66 (2 levels) \u2212 \u00bc ATR"
+        },
+        {
+          "price": 128.79,
+          "basis": "swing low $130.39 \u2212 \u00bc ATR"
+        }
+      ],
+      "sell_ladder": [
+        {
+          "price": 156.53,
+          "basis": "swing high $158.13 \u2212 \u00bc ATR"
+        },
+        {
+          "price": 164.58,
+          "basis": "swing high $166.18 \u2212 \u00bc ATR"
+        },
+        {
+          "price": 174.82,
+          "basis": "swing high $176.42 \u2212 \u00bc ATR"
+        }
+      ],
+      "ladder_stop": 122.4,
+      "ladder_avg_buy": 136.37,
+      "ladder_rr": 1.44,
       "ratio_vs_spy": 0.211716,
       "ratio_sma_52w": 0.191322,
       "mansfield_rs": 10.66,
@@ -1359,7 +1669,7 @@
         0.211934,
         0.211716
       ],
-      "fetched_at": "2026-12-21T05:36:42Z"
+      "fetched_at": "2026-12-21T07:04:22Z"
     },
     "GOOGL": {
       "price": 282.489990234375,
@@ -1397,7 +1707,38 @@
       "buy_limit": 274.8,
       "buy_limit_basis": "swing low $276.92 \u2212 \u00bc ATR",
       "sell_limit": 295.37,
-      "sell_limit_basis": "50-day avg $297.49 \u2212 \u00bc ATR",
+      "sell_limit_basis": "50-day avg + swing high $297.49 (2 levels) \u2212 \u00bc ATR",
+      "buy_ladder": [
+        {
+          "price": 274.8,
+          "basis": "swing low $276.92 \u2212 \u00bc ATR"
+        },
+        {
+          "price": 256.88,
+          "basis": "52w low + swing low $259.00 (2 levels) \u2212 \u00bc ATR"
+        },
+        {
+          "price": 206.96,
+          "basis": "200-week avg $209.09 \u2212 \u00bc ATR"
+        }
+      ],
+      "sell_ladder": [
+        {
+          "price": 295.37,
+          "basis": "50-day avg + swing high $297.49 (2 levels) \u2212 \u00bc ATR"
+        },
+        {
+          "price": 302.85,
+          "basis": "swing high $304.97 \u2212 \u00bc ATR"
+        },
+        {
+          "price": 332.06,
+          "basis": "200-day avg $334.19 \u2212 \u00bc ATR"
+        }
+      ],
+      "ladder_stop": 198.46,
+      "ladder_avg_buy": 246.21,
+      "ladder_rr": 1.03,
       "ratio_vs_spy": 0.388361,
       "ratio_sma_52w": 0.45625,
       "mansfield_rs": -14.88,
@@ -1495,7 +1836,7 @@
         0.389243,
         0.388361
       ],
-      "fetched_at": "2026-12-21T05:36:44Z"
+      "fetched_at": "2026-12-21T07:04:23Z"
     }
   }
 }
