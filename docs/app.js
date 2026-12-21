@@ -651,7 +651,7 @@ function renderLadderSection(r) {
   const buys = Array.isArray(r.buy_ladder) ? r.buy_ladder : [];
   const sells = Array.isArray(r.sell_ladder) ? r.sell_ladder : [];
   if (!buys.length && !sells.length) return "";
-  const pct = (p) => (r.price ? `${((p - r.price) / r.price * 100).toFixed(1)}%` : "");
+  const pct = (p) => (r.price ? fmtPct((p - r.price) / r.price, true) : "");
   const row = (side, i, t) => `<tr class="ladder-${side}"><td>${side === "buy" ? "Buy" : "Sell"} ${i + 1}</td><td class="num">${fmtPrice(t.price)}</td><td class="num muted">${pct(t.price)}</td><td class="muted">${escapeText(t.basis || "")}</td></tr>`;
   const pass = (r.ladder_rr ?? 0) >= LADDER_MIN_RR;
   return `
