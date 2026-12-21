@@ -394,7 +394,7 @@ If you tweak the formula:
 Sort state is persisted **per tab** in `localStorage` under `stock-tracker.tabSorts` as `{ [tabKey]: {col, dir} }`. Switching tabs restores that tab's sort; the AI Infra tab can be sorted by Mansfield desc while the All tab stays on rank-default.
 
 Sortable columns (the `SORTABLE_COLS` table in `docs/app.js`):
-- **Numeric** (sort by value): `price`, `market_cap`, `pe_forward`, `ps_ratio`, `ev_to_sales`, `ev_to_ebitda`, `rev_growth_yoy`, `eps_growth_yoy`, `gross_margin`, `pct_from_high`, `mansfield_rs`, `rs_proxy`
+- **Numeric** (sort by value): `price`, `market_cap`, `buy_limit`, `sell_limit`, `pe_forward`, `ps_ratio`, `ev_to_sales`, `ev_to_ebitda`, `rev_growth_yoy`, `eps_growth_yoy`, `gross_margin`, `pct_from_high`, `mansfield_rs`, `rs_proxy`
 - **Boolean** (yes/no): `above_200dma`
 - **Categorical** (Strong < Watch < unrated < Pass): `rating`
 
@@ -465,6 +465,10 @@ Plain stock metrics are self-explanatory; the watchlist table is for *sorting an
 | Glossary tab | n/a — that's the reference itself | |
 
 Rule of thumb: **plain stock metrics → sort only; framework concepts and macro indicators → glossary clickable.** When adding a new term, decide which side of that line it falls on.
+
+### Buy / Sell limit columns
+
+`refresh.py::_compute_limits()` writes `atr_14`, `buy_limit`, `buy_limit_basis`, `sell_limit`, `sell_limit_basis` into each snapshot from the 1y OHLC history. Rule: buy = nearest support ≥ 0.5 ATR below price − 0.25 ATR; sell = nearest resistance ≥ 0.5 ATR above price − 0.25 ATR. Levels are the 50/200-day averages, 5-bar swing lows/highs over the last 120 sessions, and the 52w low/high. Fallbacks: buy = price − 1 ATR ("no support below"), sell = price + 2 ATR ("blue sky"). The `*_basis` strings are hover tooltips and are excluded from `history.json`. Columns sit between Mkt Cap and Fwd P/E; glossary entry `buy-sell-limits`. If the rule changes, update the docstring, the glossary entry and this section together.
 
 ### Credit cycle + per-company leverage
 

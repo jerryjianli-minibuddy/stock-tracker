@@ -247,6 +247,10 @@ tr.data-row.flash-target td { animation: flash 1.2s ease-out 1; }
 /* Mansfield RS cell — gradient by magnitude (capped at ±30 for color
    saturation; numeric value uncapped so AAOI's +204 still renders). */
 .mansfield-cell { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+.limit-cell { font-family: var(--font-mono); font-variant-numeric: tabular-nums; white-space: nowrap; cursor: help; }
+.limit-cell.limit-buy  { color: var(--green); }
+.limit-cell.limit-sell { color: var(--red); }
+.limit-cell .limit-dist { display: block; font-size: 0.7rem; color: var(--text-muted); }
 .mansfield-1 { background: rgba(52, 211, 153, 0.05); }
 .mansfield-2 { background: rgba(52, 211, 153, 0.12); color: var(--green); }
 .mansfield-3 { background: rgba(52, 211, 153, 0.22); color: var(--green); font-weight: 600; }

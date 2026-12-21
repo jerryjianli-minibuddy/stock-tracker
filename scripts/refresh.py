@@ -72,6 +72,12 @@ SNAPSHOT_FIELDS = [
     "low_52w",
     "volume_avg_30d",
     "rs_proxy",
+    # Swing limit levels (support/resistance, ATR-offset)
+    "atr_14",
+    "buy_limit",
+    "buy_limit_basis",
+    "sell_limit",
+    "sell_limit_basis",
     # Mansfield Relative Strength vs SPY
     "ratio_vs_spy",
     "ratio_sma_52w",
@@ -82,7 +88,7 @@ SNAPSHOT_FIELDS = [
 ]
 
 # Fields excluded from per-day history rows (history.json) — keeps history light.
-HISTORY_EXCLUDED_FIELDS = {"ratio_history_90d"}
+HISTORY_EXCLUDED_FIELDS = {"ratio_history_90d", "buy_limit_basis", "sell_limit_basis"}
 
 log = logging.getLogger("refresh")
 console = Console()
@@ -316,6 +322,10 @@ def _fetch_one(sym: str, spy_6mo_return: Optional[float], spy_hist=None) -> dict
         lambda: float(hist_1y["Volume"].tail(30).mean())
     )
 
+    limits = _safe(lambda: _compute_limits(hist_1y))
+    if limits:
+        snap.update(limits)
+
     stock_6mo = _safe(lambda: _period_return(hist_6mo))
     if stock_6mo is not None and spy_6mo_return is not None:
         snap["rs_proxy"] = stock_6mo - spy_6mo_return
@@ -327,6 +337,84 @@ def _fetch_one(sym: str, spy_6mo_return: Optional[float], spy_hist=None) -> dict
 
     snap["fetched_at"] = _utc_now_iso()
     return snap
+
+
+# ---------- buy / sell limits ----------
+
+LIMIT_PIVOT_WINDOW = 5      # bars each side for a swing high/low
+LIMIT_LOOKBACK = 120        # sessions scanned for swing pivots (~6 months)
+LIMIT_MIN_GAP_ATR = 0.5     # level must sit at least this far from price
+LIMIT_OFFSET_ATR = 0.25     # buy just under support / sell just under resistance
+
+
+def _compute_limits(hist) -> Optional[dict]:
+    """Buy limit = just under the nearest real support below price.
+    Sell limit = just under the nearest real resistance above price.
+
+    Levels: 50/200-day averages, swing lows/highs (5-bar pivots, last ~6
+    months) and the 52-week low/high. A level only counts if it sits at least
+    0.5 ATR away from price (closer than that is noise, not a level). The
+    order goes 0.25 ATR beyond support (catches the flush) or 0.25 ATR in front
+    of resistance (fills before sellers stack). Fallbacks when nothing
+    qualifies: buy 1 ATR under price, sell 2 ATR over price (blue sky).
+    """
+    if hist is None or len(hist) < 30:
+        return None
+    high, low, close = hist["High"], hist["Low"], hist["Close"]
+    price = float(close.iloc[-1])
+    prev_close = close.shift(1)
+    tr = (high - low).combine((high - prev_close).abs(), max).combine(
+        (low - prev_close).abs(), max
+    )
+    atr = float(tr.tail(14).mean())
+    if not atr or atr != atr:  # zero / NaN guard
+        return None
+
+    supports: list[tuple[float, str]] = []
+    resistances: list[tuple[float, str]] = []
+    for n in (50, 200):
+        if len(close) >= n:
+            ma = float(close.rolling(n).mean().iloc[-1])
+            supports.append((ma, f"{n}-day avg"))
+            resistances.append((ma, f"{n}-day avg"))
+    w = LIMIT_PIVOT_WINDOW
+    recent = hist.tail(LIMIT_LOOKBACK)
+    rh, rl = recent["High"].tolist(), recent["Low"].tolist()
+    for i in range(w, len(recent) - w):
+        if rl[i] == min(rl[i - w:i + w + 1]):
+            supports.append((float(rl[i]), "swing low"))
+        if rh[i] == max(rh[i - w:i + w + 1]):
+            resistances.append((float(rh[i]), "swing high"))
+    supports.append((float(low.min()), "52w low"))
+    resistances.append((float(high.max()), "52w high"))
+
+    gap = LIMIT_MIN_GAP_ATR * atr
+    off = LIMIT_OFFSET_ATR * atr
+    below = [lv for lv in supports if lv[0] <= price - gap]
+    above = [lv for lv in resistances if lv[0] >= price + gap]
+
+    if below:
+        lvl, name = max(below, key=lambda x: x[0])
+        buy = lvl - off
+        buy_basis = f"{name} ${lvl:.2f} − ¼ ATR"
+    else:
+        buy = price - atr
+        buy_basis = "no support below — 1 ATR pullback"
+    if above:
+        lvl, name = min(above, key=lambda x: x[0])
+        sell = lvl - off
+        sell_basis = f"{name} ${lvl:.2f} − ¼ ATR"
+    else:
+        sell = price + 2 * atr
+        sell_basis = "blue sky — 2 ATR over price"
+
+    return {
+        "atr_14": round(atr, 4),
+        "buy_limit": round(max(buy, 0.01), 2),
+        "buy_limit_basis": buy_basis,
+        "sell_limit": round(sell, 2),
+        "sell_limit_basis": sell_basis,
+    }
 
 
 def _fetch_spy_history():

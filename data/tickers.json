@@ -804,5 +804,20 @@
     "pillars_passed": 0,
     "pillars_total": 5,
     "pillar_eligibility": "PASS"
+  },
+  {
+    "ticker": "GOOGL",
+    "company": "Alphabet",
+    "sector": "Software",
+    "thesis": "",
+    "one_line_thesis": "",
+    "bottlenecks_addressed": [],
+    "report_refs": [],
+    "catalyst": "",
+    "risks": [],
+    "rating": "Watch",
+    "notes": "",
+    "date_added": "2026-12-20",
+    "binding_constraint_thesis": null
   }
 ]

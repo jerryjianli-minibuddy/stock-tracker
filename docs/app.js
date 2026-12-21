@@ -16,6 +16,8 @@ const STORAGE_KEYS = {
 const SORTABLE_COLS = {
   price:           "num",
   market_cap:      "num",
+  buy_limit:       "num",
+  sell_limit:      "num",
   pe_forward:      "num",
   ps_ratio:        "num",
   ev_to_sales:     "num",
@@ -483,6 +485,8 @@ function renderWatchlist() {
           ${sectorCol}
           ${th("price",          "Price",         "num")}
           ${th("market_cap",     "Mkt Cap",       "num")}
+          ${th("buy_limit",      "Buy Limit",     "num")}
+          ${th("sell_limit",     "Sell Limit",    "num")}
           ${th("pe_forward",     "Fwd P/E",       "num")}
           ${th("rev_growth_yoy", "Rev YoY",       "num")}
           ${th("eps_growth_yoy", "EPS YoY",       "num")}
@@ -557,7 +561,7 @@ function renderTickerRow(r, rankInfo, sectorSize, showSector) {
   const sectorCell = showSector
     ? `<td class="sector-col">${escapeText(r.sector || "")}</td>`
     : "";
-  const colspan = showSector ? 22 : 21;
+  const colspan = showSector ? 24 : 23;
   return `
     <tr class="data-row ${exp ? "expanded" : ""}" data-ticker="${escapeAttr(r.ticker)}">
       <td class="rank-cell ${rankClass}" title="${escapeAttr(tooltip)}">${rank}</td>
@@ -566,6 +570,8 @@ function renderTickerRow(r, rankInfo, sectorSize, showSector) {
       ${sectorCell}
       <td class="num price-col">${fmtPrice(r.price)}</td>
       <td class="num">${fmtCap(r.market_cap)}</td>
+      ${limitCell(r.buy_limit, r.price, r.buy_limit_basis, "buy")}
+      ${limitCell(r.sell_limit, r.price, r.sell_limit_basis, "sell")}
       <td class="num">${fmtPE(r.pe_forward)}</td>
       <td class="num rev-col ${revGrowthClass(r.rev_growth_yoy)}">${fmtPct(r.rev_growth_yoy, true)}</td>
       <td class="num">${fmtPct(r.eps_growth_yoy, true)}</td>
@@ -585,6 +591,16 @@ function renderTickerRow(r, rankInfo, sectorSize, showSector) {
     </tr>
     ${exp ? `<tr class="detail-row"><td colspan="${colspan}">${renderTickerDetail(r)}</td></tr>` : ""}
   `;
+}
+
+// Buy / Sell limit cell — price plus distance from the current price, with
+// the level it came from in the hover tooltip (see glossary "buy-sell-limits").
+function limitCell(limit, price, basis, side) {
+  if (limit == null) return `<td class="num limit-cell">—</td>`;
+  const dist = price ? (limit - price) / price : null;
+  const distTxt = dist == null ? "" : `<span class="limit-dist">${dist >= 0 ? "+" : ""}${(dist * 100).toFixed(1)}%</span>`;
+  const tip = `${side === "buy" ? "Buy" : "Sell"} limit ${fmtPrice(limit)} — ${basis || ""}`;
+  return `<td class="num limit-cell limit-${side}" title="${escapeAttr(tip)}">${fmtPrice(limit)}${distTxt}</td>`;
 }
 
 // Small info icon HTML appended to glossary-clickable elements. Single source

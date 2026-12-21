@@ -1193,6 +1193,47 @@
       "common_pitfalls": "Layers blur \u2014 NVDA is Control in AI compute but Expansion in optical networking. Be specific about which sub-theme you're classifying."
     },
     {
+      "id": "buy-sell-limits",
+      "category": "Portfolio & Framework Concepts",
+      "term": "Buy Limit / Sell Limit",
+      "short_definition": "Suggested limit-order prices: buy just under the nearest real support below price, sell just under the nearest real resistance above price.",
+      "formula": "Buy = nearest support \u2265 0.5 ATR below price \u2212 0.25 ATR; Sell = nearest resistance \u2265 0.5 ATR above price \u2212 0.25 ATR. Levels: 50/200-day averages, 5-bar swing lows/highs over the last ~120 sessions, 52-week low/high. ATR = 14-day average true range.",
+      "what_it_measures": "Where a patient order is most likely to get a good fill. Support is a price where buyers stepped in before (a swing low, a rising average); resistance is where sellers did (a swing high, a falling average, the 52-week high). The buy sits a quarter-ATR under support to catch the flush that runs stops; the sell sits a quarter-ATR in front of resistance so it fills before the sellers stacked at the level. A level closer than half an ATR to price is ignored \u2014 that is daily noise, not a level.",
+      "interpretation_scale": [
+        {
+          "range": "Buy within ~3% of price",
+          "label": "Near support",
+          "color": "green",
+          "meaning": "Pullback entry is close \u2014 check the 2.5R rule before placing."
+        },
+        {
+          "range": "Buy 3\u201310% below",
+          "label": "Normal pullback",
+          "color": "lime"
+        },
+        {
+          "range": "Buy >10% below",
+          "label": "Far from support",
+          "color": "yellow",
+          "meaning": "Price is extended or support is thin; patience or skip."
+        },
+        {
+          "range": "Basis says 'no support below'",
+          "label": "Falling knife",
+          "color": "orange",
+          "meaning": "Price is under every level \u2014 fallback of 1 ATR is a guess, not support."
+        },
+        {
+          "range": "Basis says 'blue sky'",
+          "label": "No overhead supply",
+          "color": "gray",
+          "meaning": "At new highs \u2014 sell target is 2 ATR, trail instead of capping."
+        }
+      ],
+      "how_to_use": "Treat these as starting levels, not orders. Before placing, set a stop (\u22651 ATR under the buy \u2014 tighter gets shaken out) and confirm (sell \u2212 buy) \u00f7 (buy \u2212 stop) \u2265 2.5. Levels recompute every daily refresh, so re-check before an order sits for days. Hover a cell to see which level it came from.",
+      "common_pitfalls": "Mechanical levels don't know about earnings dates, gaps, or news. A buy under a broken support in a downtrend (Above 200DMA = No) can keep falling \u2014 pair with the trend columns."
+    },
+    {
       "id": "five-pillars",
       "category": "5-Pillar Framework",
       "term": "5-Pillar Framework",
