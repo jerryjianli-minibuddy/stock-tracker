@@ -1,6 +1,6 @@
 {
-  "note": "Robinhood alert ids for the swing ladder, keyed SYMBOL:side:tier. Maintained by the scheduled 'Swing ladder alert sync' task \u2014 do not hand-edit. Only alerts listed here are ever changed by the sync.",
-  "last_sync": "2026-12-21T07:26:05Z",
+  "note": "Robinhood alert ids for the swing ladder, keyed SYMBOL:side:tier. Maintained by the scheduled 'Swing ladder alert sync' task — do not hand-edit. Only alerts listed here are ever changed by the sync.",
+  "last_sync": "2026-12-21T22:40:45Z",
   "alerts": {
     "NVDA:buy:1": {
       "alert_id": "d366e28b-6e36-433c-b24a-f845d4e8a20b",
