@@ -94,14 +94,14 @@
       "capital_efficiency": {
         "pass": true,
         "evidence": "Rule of 40 = 138.3 (rev growth +103.2% + FCF margin 35.1%); passes \u226540 software",
-        "metric_value": 138.3168443566982,
+        "metric_value": 138.3168456148487,
         "metric_label": "Rule of 40",
         "metric_threshold": "\u226540 software"
       },
       "valuation_discipline": {
         "pass": true,
         "evidence": "EV/S 9.3x \u00f7 forward growth 40% = 0.23 \u2014 passes hard gate <2.5",
-        "metric_value": 0.231575,
+        "metric_value": 0.231925,
         "metric_label": "EV/S NTM \u00f7 3yr CAGR (PEG-equivalent)",
         "metric_threshold": "<2.5 hard gate"
       }
@@ -179,14 +179,14 @@
       "capital_efficiency": {
         "pass": true,
         "evidence": "Rule of 40 = 151.5 (rev growth +95.9% + FCF margin 55.6%); passes \u226540 software",
-        "metric_value": 151.49361404274225,
+        "metric_value": 151.49361620248695,
         "metric_label": "Rule of 40",
         "metric_threshold": "\u226540 software"
       },
       "valuation_discipline": {
         "pass": true,
-        "evidence": "EV/S 66.1x \u00f7 forward growth 30% = 2.20 \u2014 passes hard gate <2.5",
-        "metric_value": 2.2042,
+        "evidence": "EV/S 67.0x \u00f7 forward growth 30% = 2.23 \u2014 passes hard gate <2.5",
+        "metric_value": 2.2348333333333334,
         "metric_label": "EV/S NTM \u00f7 3yr CAGR (PEG-equivalent)",
         "metric_threshold": "<2.5 hard gate"
       }
@@ -273,14 +273,14 @@
       "capital_efficiency": {
         "pass": true,
         "evidence": "Rule of 40 = 68.5 (rev growth +52.1% + FCF margin 16.4%); passes \u226540 software",
-        "metric_value": 68.45380004739201,
+        "metric_value": 68.45380021674494,
         "metric_label": "Rule of 40",
         "metric_threshold": "\u226540 software"
       },
       "valuation_discipline": {
         "pass": true,
         "evidence": "EV/S 14.7x \u00f7 TTM proxy growth 52% = 0.28 \u2014 passes hard gate <2.5",
-        "metric_value": 0.28296663736467104,
+        "metric_value": 0.2824867400758767,
         "metric_label": "EV/S NTM \u00f7 3yr CAGR (PEG-equivalent)",
         "metric_threshold": "<2.5 hard gate"
       }
@@ -366,14 +366,14 @@
       "capital_efficiency": {
         "pass": false,
         "evidence": "Rule of 40 = 9.2 (rev growth +127.5% + FCF margin -118.3%); below threshold \u226540 software",
-        "metric_value": 9.19164473100804,
+        "metric_value": 9.191648070200785,
         "metric_label": "Rule of 40",
         "metric_threshold": "\u226540 software"
       },
       "valuation_discipline": {
         "pass": true,
-        "evidence": "EV/S 4.0x \u00f7 TTM proxy growth 127% = 0.03 \u2014 passes hard gate <2.5",
-        "metric_value": 0.031052674137988033,
+        "evidence": "EV/S 3.8x \u00f7 TTM proxy growth 127% = 0.03 \u2014 passes hard gate <2.5",
+        "metric_value": 0.030095759198651196,
         "metric_label": "EV/S NTM \u00f7 3yr CAGR (PEG-equivalent)",
         "metric_threshold": "<2.5 hard gate"
       }
@@ -458,14 +458,14 @@
       "capital_efficiency": {
         "pass": true,
         "evidence": "Rule of 40 = 27.2 (rev growth +20.9% + FCF margin 6.3%); passes \u226525 hardware",
-        "metric_value": 27.2391015916606,
+        "metric_value": 27.2391016235785,
         "metric_label": "Rule of 40",
         "metric_threshold": "\u226525 hardware"
       },
       "valuation_discipline": {
         "pass": true,
-        "evidence": "EV/S 5.4x \u00f7 TTM proxy growth 21% = 0.26 \u2014 passes hard gate <2.5",
-        "metric_value": 0.2592637867132867,
+        "evidence": "EV/S 5.5x \u00f7 TTM proxy growth 21% = 0.26 \u2014 passes hard gate <2.5",
+        "metric_value": 0.26098234615384613,
         "metric_label": "EV/S NTM \u00f7 3yr CAGR (PEG-equivalent)",
         "metric_threshold": "<2.5 hard gate"
       }
@@ -541,14 +541,14 @@
       "capital_efficiency": {
         "pass": false,
         "evidence": "Rule of 40 = 13.2 (rev growth +23.1% + FCF margin -10.0%); below threshold \u226540 software",
-        "metric_value": 13.159129496254643,
+        "metric_value": 13.159129177654476,
         "metric_label": "Rule of 40",
         "metric_threshold": "\u226540 software"
       },
       "valuation_discipline": {
         "pass": true,
-        "evidence": "EV/S 8.7x \u00f7 TTM proxy growth 23% = 0.38 \u2014 passes hard gate <2.5",
-        "metric_value": 0.3763820529929782,
+        "evidence": "EV/S 9.1x \u00f7 TTM proxy growth 23% = 0.39 \u2014 passes hard gate <2.5",
+        "metric_value": 0.3947063141560305,
         "metric_label": "EV/S NTM \u00f7 3yr CAGR (PEG-equivalent)",
         "metric_threshold": "<2.5 hard gate"
       }
@@ -623,7 +623,7 @@
       "capital_efficiency": {
         "pass": false,
         "evidence": "Rule of 40 = 3.0 (rev growth -0.2% + FCF margin 3.2%); below threshold \u226525 hardware",
-        "metric_value": 3.0079805609381762,
+        "metric_value": 3.007980588277124,
         "metric_label": "Rule of 40",
         "metric_threshold": "\u226525 hardware"
       },
@@ -679,14 +679,14 @@
       "capital_efficiency": {
         "pass": true,
         "evidence": "Rule of 40 = 398.5 (rev growth +366.3% + FCF margin 32.2%); passes \u226525 hardware",
-        "metric_value": 398.4608387882842,
+        "metric_value": 398.4608423307729,
         "metric_label": "Rule of 40",
         "metric_threshold": "\u226525 hardware"
       },
       "valuation_discipline": {
         "pass": true,
         "evidence": "EV/S 4.6x \u00f7 TTM proxy growth 366% = 0.01 \u2014 passes hard gate <2.5",
-        "metric_value": 0.012545444266559935,
+        "metric_value": 0.012436234740844505,
         "metric_label": "EV/S NTM \u00f7 3yr CAGR (PEG-equivalent)",
         "metric_threshold": "<2.5 hard gate"
       }
@@ -734,14 +734,14 @@
       "capital_efficiency": {
         "pass": false,
         "evidence": "Rule of 40 = 9.7 (rev growth +9.7% + FCF margin 0.0%); below threshold \u226540 software",
-        "metric_value": 9.697947449749565,
+        "metric_value": 9.697947452226575,
         "metric_label": "Rule of 40",
         "metric_threshold": "\u226540 software"
       },
       "valuation_discipline": {
         "pass": true,
         "evidence": "EV/S 2.2x \u00f7 TTM proxy growth 10% = 0.23 \u2014 passes hard gate <2.5",
-        "metric_value": 0.2270286343612335,
+        "metric_value": 0.22754625550660793,
         "metric_label": "EV/S NTM \u00f7 3yr CAGR (PEG-equivalent)",
         "metric_threshold": "<2.5 hard gate"
       }
@@ -789,14 +789,14 @@
       "capital_efficiency": {
         "pass": true,
         "evidence": "Rule of 40 = 36.1 (rev growth +161.4% + FCF margin -125.3%); passes \u226525 hardware",
-        "metric_value": 36.065869421256735,
+        "metric_value": 36.06586964161234,
         "metric_label": "Rule of 40",
         "metric_threshold": "\u226525 hardware"
       },
       "valuation_discipline": {
         "pass": true,
-        "evidence": "EV/S 63.7x \u00f7 TTM proxy growth 161% = 0.39 \u2014 passes hard gate <2.5",
-        "metric_value": 0.3946449783309257,
+        "evidence": "EV/S 62.7x \u00f7 TTM proxy growth 161% = 0.39 \u2014 passes hard gate <2.5",
+        "metric_value": 0.38878952772530284,
         "metric_label": "EV/S NTM \u00f7 3yr CAGR (PEG-equivalent)",
         "metric_threshold": "<2.5 hard gate"
       }
@@ -844,14 +844,14 @@
       "capital_efficiency": {
         "pass": false,
         "evidence": "Rule of 40 = 28.8 (rev growth +24.7% + FCF margin 4.2%); below threshold \u226540 software",
-        "metric_value": 28.844345603779765,
+        "metric_value": 28.844345817211092,
         "metric_label": "Rule of 40",
         "metric_threshold": "\u226540 software"
       },
       "valuation_discipline": {
         "pass": true,
-        "evidence": "EV/S 7.2x \u00f7 TTM proxy growth 25% = 0.29 \u2014 passes hard gate <2.5",
-        "metric_value": 0.29071926677499904,
+        "evidence": "EV/S 7.4x \u00f7 TTM proxy growth 25% = 0.30 \u2014 passes hard gate <2.5",
+        "metric_value": 0.29883198525623245,
         "metric_label": "EV/S NTM \u00f7 3yr CAGR (PEG-equivalent)",
         "metric_threshold": "<2.5 hard gate"
       }
