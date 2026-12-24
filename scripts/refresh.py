@@ -199,7 +199,7 @@ def _write_snapshots(snaps: dict[str, dict]) -> None:
         "data": snaps,
     }
     SNAPSHOTS_PATH.write_text(
-        json.dumps(payload, indent=2) + "\n", encoding="utf-8"
+        json.dumps(_json_safe(payload), indent=2, allow_nan=False) + "\n", encoding="utf-8"
     )
 
 
@@ -223,7 +223,7 @@ def _append_history(snaps: dict[str, dict], history: dict[str, list[dict]]) -> N
         history[sym] = rows[-HISTORY_MAX:]
 
     HISTORY_PATH.write_text(
-        json.dumps(history, indent=2) + "\n", encoding="utf-8"
+        json.dumps(_json_safe(history), indent=2, allow_nan=False) + "\n", encoding="utf-8"
     )
 
 
@@ -241,12 +241,12 @@ def _utc_now_iso() -> str:
 def _fetch_one(sym: str, spy_6mo_return: Optional[float], spy_hist=None) -> dict:
     t = yf.Ticker(sym)
     info = _safe(lambda: t.info) or {}
-    hist_1y = _with_retry(
+    hist_1y = _clean_hist(_with_retry(
         lambda: t.history(period="1y", auto_adjust=False),
         label=f"{sym} 1y history",
-    )
-    hist_6mo = _safe(lambda: t.history(period="6mo", auto_adjust=False))
-    hist_5y_wk = _safe(lambda: t.history(period="5y", interval="1wk", auto_adjust=False))
+    ))
+    hist_6mo = _clean_hist(_safe(lambda: t.history(period="6mo", auto_adjust=False)))
+    hist_5y_wk = _clean_hist(_safe(lambda: t.history(period="5y", interval="1wk", auto_adjust=False)))
     q_income = _safe(lambda: t.quarterly_income_stmt)
     if q_income is None or getattr(q_income, "empty", True):
         log.warning("[%s] quarterly income statement empty — rev/EPS/gross/op margin will be null", sym)
@@ -490,7 +490,7 @@ def _compute_limits(hist, wma_200: Optional[float] = None) -> Optional[dict]:
 def _fetch_spy_history():
     """Fetch SPY 1-year daily history once per run; cached implicitly via main()."""
     try:
-        return yf.Ticker(SPY_TICKER).history(period="1y", auto_adjust=False)
+        return _clean_hist(yf.Ticker(SPY_TICKER).history(period="1y", auto_adjust=False))
     except Exception as e:  # noqa: BLE001
         log.warning("SPY benchmark fetch failed: %s", e)
         return None
@@ -596,6 +596,30 @@ def _print_summary(
 
 
 # ---------- helpers ----------
+
+def _clean_hist(df):
+    """Drop bars with no closing price.
+
+    When the refresh runs in the evening, Yahoo can append a bar for the
+    current/next session whose Close is NaN. Every "latest bar" metric
+    (price, 50/150/200-day averages, the swing ladder) reads iloc[-1], so one
+    blank trailing bar blanked them all on Dec 23-24 2026.
+    """
+    if df is None or getattr(df, "empty", True) or "Close" not in df:
+        return df
+    return df[df["Close"].notna()]
+
+
+def _json_safe(v: Any) -> Any:
+    """Recursively turn NaN/inf floats into None so the output is valid JSON."""
+    if isinstance(v, float) and (math.isnan(v) or math.isinf(v)):
+        return None
+    if isinstance(v, dict):
+        return {k: _json_safe(x) for k, x in v.items()}
+    if isinstance(v, list):
+        return [_json_safe(x) for x in v]
+    return v
+
 
 def _safe(func: Callable[[], Any]) -> Any:
     try:

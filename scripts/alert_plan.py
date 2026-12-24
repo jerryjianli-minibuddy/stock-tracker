@@ -12,6 +12,7 @@ Sell alerts — listed for every ticker as `sell_candidates`; the sync task only
 from __future__ import annotations
 
 import json
+import math
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -31,6 +32,12 @@ def build_plan() -> dict:
         buy_ladder, sell_ladder = s.get("buy_ladder"), s.get("sell_ladder")
         if not buy_ladder or not sell_ladder:
             skipped.append({"ticker": sym, "reason": "no ladder data"})
+            continue
+        if s.get("price") is None or not all(
+            isinstance(t_.get("price"), (int, float)) and math.isfinite(t_["price"])
+            for t_ in buy_ladder + sell_ladder
+        ):
+            skipped.append({"ticker": sym, "reason": "no price data"})
             continue
         pillars = t.get("pillars_passed") or 0
         rr = s.get("ladder_rr")
@@ -57,6 +64,7 @@ def build_plan() -> dict:
     return {
         "generated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "rules": {"min_pillars": MIN_PILLARS, "min_rr": MIN_RR},
+        "ticker_count": len(tickers),
         "buy_alerts": buys,
         "sell_candidates": sells,
         "skipped_for_buy": skipped,
@@ -65,6 +73,12 @@ def build_plan() -> dict:
 
 def main() -> None:
     plan = build_plan()
+    no_price = [x["ticker"] for x in plan["skipped_for_buy"] if x["reason"] == "no price data"]
+    # Flag a broken refresh so the alert sync leaves Robinhood alone instead of
+    # pausing every buy alert because the prices came back blank.
+    plan["data_ok"] = len(no_price) * 2 <= plan["ticker_count"]
+    if no_price:
+        print(f"WARNING: no price data for {', '.join(no_price)}")
     text = json.dumps(plan, indent=2) + "\n"
     for p in ("data/alert_plan.json", "docs/data/alert_plan.json"):
         (ROOT / p).write_text(text)
