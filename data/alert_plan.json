@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T23:03:32Z",
+  "generated_at": "2026-12-25T01:59:49Z",
   "rules": {
     "min_pillars": 4,
     "min_rr": 2.5
@@ -10,73 +10,37 @@
       "key": "NVDA:buy:1",
       "symbol": "NVDA",
       "condition_type": "price_below",
-      "threshold": "122.74",
+      "threshold": "122.55",
       "basis": "200-week avg + swing low $124.50 (2 levels) \u2212 \u00bc ATR",
-      "price": 141.8300018310547,
+      "price": 140.80999755859375,
       "pillars": 5,
-      "rr": 3.55,
-      "avg_buy": 116.22,
-      "stop": 102.37
+      "rr": 3.39,
+      "avg_buy": 115.78,
+      "stop": 100.7
     },
     {
       "key": "NVDA:buy:2",
       "symbol": "NVDA",
       "condition_type": "price_below",
-      "threshold": "116.49",
+      "threshold": "116.30",
       "basis": "52w low + swing low $118.25 (2 levels) \u2212 \u00bc ATR",
-      "price": 141.8300018310547,
+      "price": 140.80999755859375,
       "pillars": 5,
-      "rr": 3.55,
-      "avg_buy": 116.22,
-      "stop": 102.37
+      "rr": 3.39,
+      "avg_buy": 115.78,
+      "stop": 100.7
     },
     {
       "key": "NVDA:buy:3",
       "symbol": "NVDA",
       "condition_type": "price_below",
-      "threshold": "109.43",
+      "threshold": "108.50",
       "basis": "1 ATR step",
-      "price": 141.8300018310547,
+      "price": 140.80999755859375,
       "pillars": 5,
-      "rr": 3.55,
-      "avg_buy": 116.22,
-      "stop": 102.37
-    },
-    {
-      "key": "PLTR:buy:1",
-      "symbol": "PLTR",
-      "condition_type": "price_below",
-      "threshold": "178.63",
-      "basis": "50-day avg + swing low $180.58 (2 levels) \u2212 \u00bc ATR",
-      "price": 208.16000366210938,
-      "pillars": 5,
-      "rr": 2.51,
-      "avg_buy": 170.8,
-      "stop": 154.81
-    },
-    {
-      "key": "PLTR:buy:2",
-      "symbol": "PLTR",
-      "condition_type": "price_below",
-      "threshold": "171.16",
-      "basis": "swing low $173.11 \u2212 \u00bc ATR",
-      "price": 208.16000366210938,
-      "pillars": 5,
-      "rr": 2.51,
-      "avg_buy": 170.8,
-      "stop": 154.81
-    },
-    {
-      "key": "PLTR:buy:3",
-      "symbol": "PLTR",
-      "condition_type": "price_below",
-      "threshold": "162.60",
-      "basis": "swing low $164.55 \u2212 \u00bc ATR",
-      "price": 208.16000366210938,
-      "pillars": 5,
-      "rr": 2.51,
-      "avg_buy": 170.8,
-      "stop": 154.81
+      "rr": 3.39,
+      "avg_buy": 115.78,
+      "stop": 100.7
     }
   ],
   "sell_candidates": [
@@ -84,289 +48,289 @@
       "key": "NVDA:sell:1",
       "symbol": "NVDA",
       "condition_type": "price_above",
-      "threshold": "165.45",
-      "basis": "50-day avg $167.21 \u2212 \u00bc ATR",
-      "price": 141.8300018310547,
+      "threshold": "166.85",
+      "basis": "50-day avg + swing high $168.80 (2 levels) \u2212 \u00bc ATR",
+      "price": 140.80999755859375,
       "pillars": 5,
-      "rr": 3.55,
-      "avg_buy": 116.22,
-      "stop": 102.37
+      "rr": 3.39,
+      "avg_buy": 115.78,
+      "stop": 100.7
     },
     {
       "key": "NVDA:sell:2",
       "symbol": "NVDA",
       "condition_type": "price_above",
-      "threshold": "169.74",
-      "basis": "swing high $171.50 \u2212 \u00bc ATR",
-      "price": 141.8300018310547,
+      "threshold": "196.34",
+      "basis": "200-day avg $198.29 \u2212 \u00bc ATR",
+      "price": 140.80999755859375,
       "pillars": 5,
-      "rr": 3.55,
-      "avg_buy": 116.22,
-      "stop": 102.37
+      "rr": 3.39,
+      "avg_buy": 115.78,
+      "stop": 100.7
     },
     {
       "key": "NVDA:sell:3",
       "symbol": "NVDA",
       "condition_type": "price_above",
-      "threshold": "196.30",
-      "basis": "200-day avg $198.07 \u2212 \u00bc ATR",
-      "price": 141.8300018310547,
+      "threshold": "212.44",
+      "basis": "swing high $214.39 \u2212 \u00bc ATR",
+      "price": 140.80999755859375,
       "pillars": 5,
-      "rr": 3.55,
-      "avg_buy": 116.22,
-      "stop": 102.37
+      "rr": 3.39,
+      "avg_buy": 115.78,
+      "stop": 100.7
     },
     {
       "key": "PLTR:sell:1",
       "symbol": "PLTR",
       "condition_type": "price_above",
-      "threshold": "210.99",
+      "threshold": "210.90",
       "basis": "52w high + swing high $212.94 (2 levels) \u2212 \u00bc ATR",
-      "price": 208.16000366210938,
+      "price": 207.8300018310547,
       "pillars": 5,
-      "rr": 2.51,
-      "avg_buy": 170.8,
-      "stop": 154.81
+      "rr": 2.47,
+      "avg_buy": 170.66,
+      "stop": 154.36
     },
     {
       "key": "PLTR:sell:2",
       "symbol": "PLTR",
       "condition_type": "price_above",
-      "threshold": "222.68",
+      "threshold": "223.12",
       "basis": "1.5 ATR step",
-      "price": 208.16000366210938,
+      "price": 207.8300018310547,
       "pillars": 5,
-      "rr": 2.51,
-      "avg_buy": 170.8,
-      "stop": 154.81
+      "rr": 2.47,
+      "avg_buy": 170.66,
+      "stop": 154.36
     },
     {
       "key": "PLTR:sell:3",
       "symbol": "PLTR",
       "condition_type": "price_above",
-      "threshold": "234.37",
+      "threshold": "235.34",
       "basis": "1.5 ATR step",
-      "price": 208.16000366210938,
+      "price": 207.8300018310547,
       "pillars": 5,
-      "rr": 2.51,
-      "avg_buy": 170.8,
-      "stop": 154.81
+      "rr": 2.47,
+      "avg_buy": 170.66,
+      "stop": 154.36
     },
     {
       "key": "MRVL:sell:1",
       "symbol": "MRVL",
       "condition_type": "price_above",
-      "threshold": "163.27",
-      "basis": "swing high $165.76 \u2212 \u00bc ATR",
-      "price": 160.61000061035156,
+      "threshold": "170.83",
+      "basis": "50-day avg + swing high $173.47 (2 levels) \u2212 \u00bc ATR",
+      "price": 164.5800018310547,
       "pillars": 5,
-      "rr": 1.64,
-      "avg_buy": 127.28,
-      "stop": 105.34
+      "rr": 1.94,
+      "avg_buy": 127.13,
+      "stop": 104.59
     },
     {
       "key": "MRVL:sell:2",
       "symbol": "MRVL",
       "condition_type": "price_above",
-      "threshold": "169.28",
-      "basis": "50-day avg + swing high $171.78 (2 levels) \u2212 \u00bc ATR",
-      "price": 160.61000061035156,
+      "threshold": "193.84",
+      "basis": "200-day avg $196.49 \u2212 \u00bc ATR",
+      "price": 164.5800018310547,
       "pillars": 5,
-      "rr": 1.64,
-      "avg_buy": 127.28,
-      "stop": 105.34
+      "rr": 1.94,
+      "avg_buy": 127.13,
+      "stop": 104.59
     },
     {
       "key": "MRVL:sell:3",
       "symbol": "MRVL",
       "condition_type": "price_above",
-      "threshold": "174.43",
-      "basis": "swing high $176.92 \u2212 \u00bc ATR",
-      "price": 160.61000061035156,
+      "threshold": "239.24",
+      "basis": "swing high $241.88 \u2212 \u00bc ATR",
+      "price": 164.5800018310547,
       "pillars": 5,
-      "rr": 1.64,
-      "avg_buy": 127.28,
-      "stop": 105.34
+      "rr": 1.94,
+      "avg_buy": 127.13,
+      "stop": 104.59
     },
     {
       "key": "AAOI:sell:1",
       "symbol": "AAOI",
       "condition_type": "price_above",
-      "threshold": "37.14",
+      "threshold": "37.06",
       "basis": "200-week avg $37.90 \u2212 \u00bc ATR",
-      "price": 32.189998626708984,
+      "price": 32.34000015258789,
       "pillars": 4,
-      "rr": 1.8,
-      "avg_buy": 26.29,
-      "stop": 20.25
+      "rr": 1.67,
+      "avg_buy": 25.87,
+      "stop": 19.17
     },
     {
       "key": "AAOI:sell:2",
       "symbol": "AAOI",
       "condition_type": "price_above",
-      "threshold": "45.21",
+      "threshold": "45.12",
       "basis": "swing high $45.96 \u2212 \u00bc ATR",
-      "price": 32.189998626708984,
+      "price": 32.34000015258789,
       "pillars": 4,
-      "rr": 1.8,
-      "avg_buy": 26.29,
-      "stop": 20.25
+      "rr": 1.67,
+      "avg_buy": 25.87,
+      "stop": 19.17
     },
     {
       "key": "AAOI:sell:3",
       "symbol": "AAOI",
       "condition_type": "price_above",
-      "threshold": "49.19",
-      "basis": "50-day avg $49.94 \u2212 \u00bc ATR",
-      "price": 32.189998626708984,
+      "threshold": "50.18",
+      "basis": "50-day avg $51.02 \u2212 \u00bc ATR",
+      "price": 32.34000015258789,
       "pillars": 4,
-      "rr": 1.8,
-      "avg_buy": 26.29,
-      "stop": 20.25
+      "rr": 1.67,
+      "avg_buy": 25.87,
+      "stop": 19.17
     },
     {
       "key": "INTC:sell:1",
       "symbol": "INTC",
       "condition_type": "price_above",
-      "threshold": "63.12",
-      "basis": "50-day avg + swing high $63.92 (2 levels) \u2212 \u00bc ATR",
-      "price": 57.06999969482422,
+      "threshold": "63.05",
+      "basis": "swing high $63.92 \u2212 \u00bc ATR",
+      "price": 58.0,
       "pillars": 4,
-      "rr": 2.05,
-      "avg_buy": 47.11,
-      "stop": 39.29
+      "rr": 1.98,
+      "avg_buy": 47.04,
+      "stop": 38.97
     },
     {
       "key": "INTC:sell:2",
       "symbol": "INTC",
       "condition_type": "price_above",
-      "threshold": "88.01",
-      "basis": "200-day avg $88.81 \u2212 \u00bc ATR",
-      "price": 57.06999969482422,
+      "threshold": "64.84",
+      "basis": "50-day avg $65.71 \u2212 \u00bc ATR",
+      "price": 58.0,
       "pillars": 4,
-      "rr": 2.05,
-      "avg_buy": 47.11,
-      "stop": 39.29
+      "rr": 1.98,
+      "avg_buy": 47.04,
+      "stop": 38.97
     },
     {
       "key": "INTC:sell:3",
       "symbol": "INTC",
       "condition_type": "price_above",
-      "threshold": "94.88",
-      "basis": "swing high $95.68 \u2212 \u00bc ATR",
-      "price": 57.06999969482422,
+      "threshold": "87.90",
+      "basis": "200-day avg $88.76 \u2212 \u00bc ATR",
+      "price": 58.0,
       "pillars": 4,
-      "rr": 2.05,
-      "avg_buy": 47.11,
-      "stop": 39.29
+      "rr": 1.98,
+      "avg_buy": 47.04,
+      "stop": 38.97
     },
     {
       "key": "TEM:sell:1",
       "symbol": "TEM",
       "condition_type": "price_above",
-      "threshold": "71.95",
+      "threshold": "71.92",
       "basis": "swing high $72.96 \u2212 \u00bc ATR",
-      "price": 66.56999969482422,
+      "price": 67.18000030517578,
       "pillars": 4,
-      "rr": 1.84,
-      "avg_buy": 56.4,
-      "stop": 47.94
+      "rr": 1.47,
+      "avg_buy": 60.39,
+      "stop": 52.53
     },
     {
       "key": "TEM:sell:2",
       "symbol": "TEM",
       "condition_type": "price_above",
-      "threshold": "84.74",
+      "threshold": "84.71",
       "basis": "swing high $85.75 \u2212 \u00bc ATR",
-      "price": 66.56999969482422,
+      "price": 67.18000030517578,
       "pillars": 4,
-      "rr": 1.84,
-      "avg_buy": 56.4,
-      "stop": 47.94
+      "rr": 1.47,
+      "avg_buy": 60.39,
+      "stop": 52.53
     },
     {
       "key": "TEM:sell:3",
       "symbol": "TEM",
       "condition_type": "price_above",
-      "threshold": "88.08",
+      "threshold": "88.05",
       "basis": "52w high + swing high $89.09 (2 levels) \u2212 \u00bc ATR",
-      "price": 66.56999969482422,
+      "price": 67.18000030517578,
       "pillars": 4,
-      "rr": 1.84,
-      "avg_buy": 56.4,
-      "stop": 47.94
+      "rr": 1.47,
+      "avg_buy": 60.39,
+      "stop": 52.53
     },
     {
       "key": "TSLA:sell:1",
       "symbol": "TSLA",
       "condition_type": "price_above",
-      "threshold": "400.10",
+      "threshold": "399.92",
       "basis": "swing high $404.40 \u2212 \u00bc ATR",
-      "price": 393.5199890136719,
+      "price": 394.0199890136719,
       "pillars": 1,
-      "rr": 1.5,
-      "avg_buy": 350.02,
-      "stop": 316.65
+      "rr": 1.47,
+      "avg_buy": 349.86,
+      "stop": 315.76
     },
     {
       "key": "TSLA:sell:2",
       "symbol": "TSLA",
       "condition_type": "price_above",
-      "threshold": "409.93",
+      "threshold": "409.75",
       "basis": "swing high $414.23 \u2212 \u00bc ATR",
-      "price": 393.5199890136719,
+      "price": 394.0199890136719,
       "pillars": 1,
-      "rr": 1.5,
-      "avg_buy": 350.02,
-      "stop": 316.65
+      "rr": 1.47,
+      "avg_buy": 349.86,
+      "stop": 315.76
     },
     {
       "key": "TSLA:sell:3",
       "symbol": "TSLA",
       "condition_type": "price_above",
-      "threshold": "426.20",
+      "threshold": "426.02",
       "basis": "swing high $430.50 \u2212 \u00bc ATR",
-      "price": 393.5199890136719,
+      "price": 394.0199890136719,
       "pillars": 1,
-      "rr": 1.5,
-      "avg_buy": 350.02,
-      "stop": 316.65
+      "rr": 1.47,
+      "avg_buy": 349.86,
+      "stop": 315.76
     },
     {
       "key": "MU:sell:1",
       "symbol": "MU",
       "condition_type": "price_above",
-      "threshold": "796.14",
-      "basis": "200-day avg $810.04 \u2212 \u00bc ATR",
-      "price": 760.1900024414062,
+      "threshold": "793.94",
+      "basis": "200-day avg $808.33 \u2212 \u00bc ATR",
+      "price": 771.030029296875,
       "pillars": 3,
-      "rr": 1.16,
-      "avg_buy": 473.99,
-      "stop": 196.06
+      "rr": 1.05,
+      "avg_buy": 630.95,
+      "stop": 476.17
     },
     {
       "key": "MU:sell:2",
       "symbol": "MU",
       "condition_type": "price_above",
-      "threshold": "863.10",
-      "basis": "swing high $877.00 \u2212 \u00bc ATR",
-      "price": 760.1900024414062,
+      "threshold": "975.61",
+      "basis": "swing high $990.00 \u2212 \u00bc ATR",
+      "price": 771.030029296875,
       "pillars": 3,
-      "rr": 1.16,
-      "avg_buy": 473.99,
-      "stop": 196.06
+      "rr": 1.05,
+      "avg_buy": 630.95,
+      "stop": 476.17
     },
     {
       "key": "MU:sell:3",
       "symbol": "MU",
       "condition_type": "price_above",
-      "threshold": "976.10",
-      "basis": "swing high $990.00 \u2212 \u00bc ATR",
-      "price": 760.1900024414062,
+      "threshold": "1021.74",
+      "basis": "swing high $1036.13 \u2212 \u00bc ATR",
+      "price": 771.030029296875,
       "pillars": 3,
-      "rr": 1.16,
-      "avg_buy": 473.99,
-      "stop": 196.06
+      "rr": 1.05,
+      "avg_buy": 630.95,
+      "stop": 476.17
     },
     {
       "key": "NOK:sell:1",
@@ -374,11 +338,11 @@
       "condition_type": "price_above",
       "threshold": "9.32",
       "basis": "swing high $9.39 \u2212 \u00bc ATR",
-      "price": 8.279999732971191,
+      "price": 8.289999961853027,
       "pillars": 1,
-      "rr": 2.47,
-      "avg_buy": 7.68,
-      "stop": 7.02
+      "rr": 2.57,
+      "avg_buy": 7.25,
+      "stop": 6.44
     },
     {
       "key": "NOK:sell:2",
@@ -386,113 +350,117 @@
       "condition_type": "price_above",
       "threshold": "10.10",
       "basis": "swing high $10.17 \u2212 \u00bc ATR",
-      "price": 8.279999732971191,
+      "price": 8.289999961853027,
       "pillars": 1,
-      "rr": 2.47,
-      "avg_buy": 7.68,
-      "stop": 7.02
+      "rr": 2.57,
+      "avg_buy": 7.25,
+      "stop": 6.44
     },
     {
       "key": "NOK:sell:3",
       "symbol": "NOK",
       "condition_type": "price_above",
-      "threshold": "10.37",
+      "threshold": "10.36",
       "basis": "200-day avg $10.43 \u2212 \u00bc ATR",
-      "price": 8.279999732971191,
+      "price": 8.289999961853027,
       "pillars": 1,
-      "rr": 2.47,
-      "avg_buy": 7.68,
-      "stop": 7.02
+      "rr": 2.57,
+      "avg_buy": 7.25,
+      "stop": 6.44
     },
     {
       "key": "SPCX:sell:1",
       "symbol": "SPCX",
       "condition_type": "price_above",
-      "threshold": "164.51",
+      "threshold": "164.41",
       "basis": "swing high $166.18 \u2212 \u00bc ATR",
-      "price": 155.14999389648438,
+      "price": 154.91000366210938,
       "pillars": 4,
-      "rr": 1.98,
-      "avg_buy": 136.3,
-      "stop": 122.04
+      "rr": 1.73,
+      "avg_buy": 135.03,
+      "stop": 118.02
     },
     {
       "key": "SPCX:sell:2",
       "symbol": "SPCX",
       "condition_type": "price_above",
-      "threshold": "174.75",
+      "threshold": "174.65",
       "basis": "swing high $176.42 \u2212 \u00bc ATR",
-      "price": 155.14999389648438,
+      "price": 154.91000366210938,
       "pillars": 4,
-      "rr": 1.98,
-      "avg_buy": 136.3,
-      "stop": 122.04
+      "rr": 1.73,
+      "avg_buy": 135.03,
+      "stop": 118.02
     },
     {
       "key": "SPCX:sell:3",
       "symbol": "SPCX",
       "condition_type": "price_above",
-      "threshold": "223.97",
+      "threshold": "223.87",
       "basis": "52w high $225.64 \u2212 \u00bc ATR",
-      "price": 155.14999389648438,
+      "price": 154.91000366210938,
       "pillars": 4,
-      "rr": 1.98,
-      "avg_buy": 136.3,
-      "stop": 122.04
+      "rr": 1.73,
+      "avg_buy": 135.03,
+      "stop": 118.02
     },
     {
       "key": "GOOGL:sell:1",
       "symbol": "GOOGL",
       "condition_type": "price_above",
-      "threshold": "299.66",
-      "basis": "swing high $301.68 \u2212 \u00bc ATR",
-      "price": 292.9100036621094,
+      "threshold": "291.57",
+      "basis": "50-day avg $293.72 \u2212 \u00bc ATR",
+      "price": 289.4200134277344,
       "pillars": 2,
-      "rr": 1.14,
-      "avg_buy": 246.65,
-      "stop": 199.99
+      "rr": 0.96,
+      "avg_buy": 246.53,
+      "stop": 199.37
     },
     {
       "key": "GOOGL:sell:2",
       "symbol": "GOOGL",
       "condition_type": "price_above",
-      "threshold": "331.87",
-      "basis": "200-day avg $333.90 \u2212 \u00bc ATR",
-      "price": 292.9100036621094,
+      "threshold": "299.53",
+      "basis": "swing high $301.68 \u2212 \u00bc ATR",
+      "price": 289.4200134277344,
       "pillars": 2,
-      "rr": 1.14,
-      "avg_buy": 246.65,
-      "stop": 199.99
+      "rr": 0.96,
+      "avg_buy": 246.53,
+      "stop": 199.37
     },
     {
       "key": "GOOGL:sell:3",
       "symbol": "GOOGL",
       "condition_type": "price_above",
-      "threshold": "349.58",
-      "basis": "swing high $351.60 \u2212 \u00bc ATR",
-      "price": 292.9100036621094,
+      "threshold": "331.83",
+      "basis": "200-day avg $333.98 \u2212 \u00bc ATR",
+      "price": 289.4200134277344,
       "pillars": 2,
-      "rr": 1.14,
-      "avg_buy": 246.65,
-      "stop": 199.99
+      "rr": 0.96,
+      "avg_buy": 246.53,
+      "stop": 199.37
     }
   ],
   "skipped_for_buy": [
     {
+      "ticker": "PLTR",
+      "reason": "R:R 2.47 < 2.5"
+    },
+    {
       "ticker": "MRVL",
-      "reason": "R:R 1.64 < 2.5"
+      "reason": "R:R 1.94 < 2.5"
     },
     {
       "ticker": "AAOI",
-      "reason": "R:R 1.8 < 2.5"
+      "reason": "R:R 1.67 < 2.5"
     },
     {
       "ticker": "INTC",
-      "reason": "R:R 2.05 < 2.5"
+      "reason": "R:R 1.98 < 2.5"
     },
     {
       "ticker": "TEM",
-      "reason": "R:R 1.84 < 2.5"
+      "reason": "R:R 1.47 < 2.5"
     },
     {
       "ticker": "TSLA",
@@ -508,7 +476,7 @@
     },
     {
       "ticker": "SPCX",
-      "reason": "R:R 1.98 < 2.5"
+      "reason": "R:R 1.73 < 2.5"
     },
     {
       "ticker": "GOOGL",
