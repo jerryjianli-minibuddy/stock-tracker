@@ -1,26 +1,26 @@
 {
-  "note": "Robinhood alert ids for the swing ladder, keyed SYMBOL:side:tier. Maintained by the scheduled 'Swing ladder alert sync' task \u2014 do not hand-edit. Only alerts listed here are ever changed by the sync.",
-  "last_sync": "2026-12-28T22:41:09Z",
+  "note": "Robinhood alert ids for the swing ladder, keyed SYMBOL:side:tier. Maintained by the scheduled 'Swing ladder alert sync' task — do not hand-edit. Only alerts listed here are ever changed by the sync.",
+  "last_sync": "2026-12-29T22:40:57Z",
   "alerts": {
     "NVDA:buy:1": {
       "alert_id": "d366e28b-6e36-433c-b24a-f845d4e8a20b",
       "symbol": "NVDA",
       "condition_type": "price_below",
-      "threshold": "122.74",
+      "threshold": "122.87",
       "enabled": true
     },
     "NVDA:buy:2": {
       "alert_id": "8727cd3c-c5d9-4b26-baa7-3f8fa90107c4",
       "symbol": "NVDA",
       "condition_type": "price_below",
-      "threshold": "116.49",
+      "threshold": "116.62",
       "enabled": true
     },
     "NVDA:buy:3": {
       "alert_id": "b29bffee-e9cb-4225-9935-afda8c2bb5e5",
       "symbol": "NVDA",
       "condition_type": "price_below",
-      "threshold": "109.43",
+      "threshold": "110.11",
       "enabled": true
     },
     "TEM:buy:1": {
@@ -48,21 +48,21 @@
       "alert_id": "57abeeaf-fedb-4e73-a453-396fcaa05b1d",
       "symbol": "PLTR",
       "condition_type": "price_below",
-      "threshold": "178.63",
+      "threshold": "178.79",
       "enabled": true
     },
     "PLTR:buy:2": {
       "alert_id": "ddeb4334-e3d2-45e0-9df2-edab22342d03",
       "symbol": "PLTR",
       "condition_type": "price_below",
-      "threshold": "171.16",
+      "threshold": "171.19",
       "enabled": true
     },
     "PLTR:buy:3": {
       "alert_id": "2a648cbc-82b6-452d-91b6-f547c1c5d8c4",
       "symbol": "PLTR",
       "condition_type": "price_below",
-      "threshold": "162.60",
+      "threshold": "162.63",
       "enabled": true
     }
   }
