@@ -48,119 +48,119 @@
       "alert_id": "57abeeaf-fedb-4e73-a453-396fcaa05b1d",
       "symbol": "PLTR",
       "condition_type": "price_below",
-      "threshold": "178.79",
+      "threshold": "179.70",
       "enabled": true
     },
     "PLTR:buy:2": {
       "alert_id": "ddeb4334-e3d2-45e0-9df2-edab22342d03",
       "symbol": "PLTR",
       "condition_type": "price_below",
-      "threshold": "171.19",
+      "threshold": "171.31",
       "enabled": true
     },
     "PLTR:buy:3": {
       "alert_id": "2a648cbc-82b6-452d-91b6-f547c1c5d8c4",
       "symbol": "PLTR",
       "condition_type": "price_below",
-      "threshold": "162.63",
+      "threshold": "162.75",
       "enabled": true
     },
     "SPCX:buy:1": {
       "alert_id": "7592fe3b-8f29-4f54-b8be-32c414a3c3be",
       "symbol": "SPCX",
       "condition_type": "price_below",
-      "threshold": "135.00",
+      "threshold": "141.30",
       "enabled": true
     },
     "SPCX:buy:2": {
       "alert_id": "f73fd504-bdab-4c5a-9180-3e057824199a",
       "symbol": "SPCX",
       "condition_type": "price_below",
-      "threshold": "131.00",
+      "threshold": "139.09",
       "enabled": true
     },
     "SPCX:stop:1": {
       "alert_id": "cee3fcf7-430e-4554-b3f1-a0f2cb0ddd5c",
       "symbol": "SPCX",
       "condition_type": "price_below",
-      "threshold": "125.50",
+      "threshold": "122.52",
       "enabled": true
     },
     "SPCX:sell:1": {
       "alert_id": "ebf9147e-e9d3-427a-82e4-6d6e9a42d8a2",
       "symbol": "SPCX",
       "condition_type": "price_above",
-      "threshold": "159.00",
+      "threshold": "153.43",
       "enabled": true
     },
     "SPCX:sell:2": {
       "alert_id": "a9e7f495-2a61-4172-8068-dbf096d1435b",
       "symbol": "SPCX",
       "condition_type": "price_above",
-      "threshold": "166.00",
+      "threshold": "164.61",
       "enabled": true
     },
     "SPCX:sell:3": {
       "alert_id": "18b0ad42-4b59-403c-8827-03d647929898",
       "symbol": "SPCX",
       "condition_type": "price_above",
-      "threshold": "171.00",
+      "threshold": "174.85",
       "enabled": true
     },
     "TSLA:sell:1": {
       "alert_id": "c8062fe0-7d5a-46d1-ae4f-56f835be1fb4",
       "symbol": "TSLA",
       "condition_type": "price_above",
-      "threshold": "420.00",
+      "threshold": "401.14",
       "enabled": true
     },
     "TSLA:sell:2": {
       "alert_id": "415050b4-386f-4142-bc9b-60efba4f66fb",
       "symbol": "TSLA",
       "condition_type": "price_above",
-      "threshold": "485.00",
+      "threshold": "410.97",
       "enabled": true
     },
     "TSLA:sell:3": {
       "alert_id": "0377348e-12ec-4727-99c7-427f2a09732a",
       "symbol": "TSLA",
       "condition_type": "price_above",
-      "threshold": "580.00",
+      "threshold": "427.24",
       "enabled": true
     },
     "TSLA:stop:1": {
       "alert_id": "0f06053b-0c5f-4ecc-80bb-fdb9ab62791a",
       "symbol": "TSLA",
       "condition_type": "price_below",
-      "threshold": "338.00",
+      "threshold": "321.84",
       "enabled": true
     },
     "NBIS:sell:1": {
       "alert_id": "54549bb1-f2c3-43ce-9878-30f603b7a007",
       "symbol": "NBIS",
       "condition_type": "price_above",
-      "threshold": "113.00",
+      "threshold": "104.99",
       "enabled": true
     },
     "NBIS:sell:2": {
       "alert_id": "073b6d12-13b3-44b9-8362-131fb98b1809",
       "symbol": "NBIS",
       "condition_type": "price_above",
-      "threshold": "158.00",
+      "threshold": "114.56",
       "enabled": true
     },
     "NBIS:sell:3": {
       "alert_id": "42e378b2-be14-43eb-ab70-9c59bbe0bbc2",
       "symbol": "NBIS",
       "condition_type": "price_above",
-      "threshold": "215.00",
+      "threshold": "158.42",
       "enabled": true
     },
     "NBIS:stop:1": {
       "alert_id": "a98b8977-2791-4258-8c30-934ee3e02133",
       "symbol": "NBIS",
       "condition_type": "price_below",
-      "threshold": "73.50",
+      "threshold": "57.41",
       "enabled": true
     },
     "TSLA:stop:old": {
@@ -169,6 +169,13 @@
       "condition_type": "price_below",
       "threshold": "297.00",
       "enabled": false
+    },
+    "SPCX:buy:3": {
+      "alert_id": "1a203e47-cd6a-4574-9f96-b214707a452c",
+      "symbol": "SPCX",
+      "condition_type": "price_below",
+      "threshold": "128.82",
+      "enabled": true
     }
   }
 }
