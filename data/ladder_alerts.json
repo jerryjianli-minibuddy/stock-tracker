@@ -6,43 +6,43 @@
       "alert_id": "d366e28b-6e36-433c-b24a-f845d4e8a20b",
       "symbol": "NVDA",
       "condition_type": "price_below",
-      "threshold": "122.87",
+      "threshold": "122.91",
       "enabled": true
     },
     "NVDA:buy:2": {
       "alert_id": "8727cd3c-c5d9-4b26-baa7-3f8fa90107c4",
       "symbol": "NVDA",
       "condition_type": "price_below",
-      "threshold": "116.62",
+      "threshold": "116.66",
       "enabled": true
     },
     "NVDA:buy:3": {
       "alert_id": "b29bffee-e9cb-4225-9935-afda8c2bb5e5",
       "symbol": "NVDA",
       "condition_type": "price_below",
-      "threshold": "110.11",
+      "threshold": "110.31",
       "enabled": true
     },
     "TEM:buy:1": {
       "alert_id": "2a93cfcb-32bb-4240-805d-7c103545a4e7",
       "symbol": "TEM",
       "condition_type": "price_below",
-      "threshold": "64.00",
-      "enabled": false
+      "threshold": "60.52",
+      "enabled": true
     },
     "TEM:buy:2": {
       "alert_id": "1edd59f3-6ee5-483e-9812-339ce58443ed",
       "symbol": "TEM",
       "condition_type": "price_below",
-      "threshold": "60.44",
-      "enabled": false
+      "threshold": "56.73",
+      "enabled": true
     },
     "TEM:buy:3": {
       "alert_id": "e06fc07e-d261-4508-a601-c39fb2a1c24f",
       "symbol": "TEM",
       "condition_type": "price_below",
-      "threshold": "56.65",
-      "enabled": false
+      "threshold": "52.02",
+      "enabled": true
     },
     "PLTR:buy:1": {
       "alert_id": "57abeeaf-fedb-4e73-a453-396fcaa05b1d",
@@ -163,18 +163,361 @@
       "threshold": "57.41",
       "enabled": true
     },
-    "TSLA:stop:old": {
-      "alert_id": "6454e1a9-90a5-4425-937f-604f66f5d049",
-      "symbol": "TSLA",
-      "condition_type": "price_below",
-      "threshold": "297.00",
-      "enabled": false
-    },
     "SPCX:buy:3": {
       "alert_id": "1a203e47-cd6a-4574-9f96-b214707a452c",
       "symbol": "SPCX",
       "condition_type": "price_below",
       "threshold": "128.82",
+      "enabled": true
+    },
+    "NVDA:sell:1": {
+      "alert_id": "3f844107-a71c-471c-bbf1-70cad97b6891",
+      "symbol": "NVDA",
+      "condition_type": "price_above",
+      "threshold": "144.34",
+      "enabled": true
+    },
+    "NVDA:sell:2": {
+      "alert_id": "8f61724b-03e3-45af-bc32-8270f97bf7f6",
+      "symbol": "NVDA",
+      "condition_type": "price_above",
+      "threshold": "161.03",
+      "enabled": true
+    },
+    "NVDA:sell:3": {
+      "alert_id": "92373bc7-0d3f-46dd-9a02-d05cc8c9403e",
+      "symbol": "NVDA",
+      "condition_type": "price_above",
+      "threshold": "169.91",
+      "enabled": true
+    },
+    "PLTR:sell:1": {
+      "alert_id": "51d2632f-0332-4d3c-b669-34483746fd05",
+      "symbol": "PLTR",
+      "condition_type": "price_above",
+      "threshold": "214.38",
+      "enabled": true
+    },
+    "PLTR:sell:2": {
+      "alert_id": "2da400e9-bb4d-4ac1-a951-3db29706d2b4",
+      "symbol": "PLTR",
+      "condition_type": "price_above",
+      "threshold": "225.20",
+      "enabled": true
+    },
+    "PLTR:sell:3": {
+      "alert_id": "e83c549e-39d5-4db1-aae4-3be67e6cd269",
+      "symbol": "PLTR",
+      "condition_type": "price_above",
+      "threshold": "236.02",
+      "enabled": true
+    },
+    "MRVL:buy:1": {
+      "alert_id": "ceef0c94-381b-4d19-a37b-92fcc4144031",
+      "symbol": "MRVL",
+      "condition_type": "price_below",
+      "threshold": "136.69",
+      "enabled": true
+    },
+    "MRVL:buy:2": {
+      "alert_id": "10cd28a7-9c1b-4674-b83c-5c5d86a1dcaf",
+      "symbol": "MRVL",
+      "condition_type": "price_below",
+      "threshold": "130.26",
+      "enabled": true
+    },
+    "MRVL:buy:3": {
+      "alert_id": "35f03d56-e701-4d8c-b2ae-cd2efa746dd9",
+      "symbol": "MRVL",
+      "condition_type": "price_below",
+      "threshold": "115.52",
+      "enabled": true
+    },
+    "MRVL:sell:1": {
+      "alert_id": "c27721ef-16a1-4d0e-bb6a-98eb11be3c5c",
+      "symbol": "MRVL",
+      "condition_type": "price_above",
+      "threshold": "163.48",
+      "enabled": true
+    },
+    "MRVL:sell:2": {
+      "alert_id": "ed9d5bf6-1f8d-4579-bf5f-3b0b9a61604b",
+      "symbol": "MRVL",
+      "condition_type": "price_above",
+      "threshold": "172.25",
+      "enabled": true
+    },
+    "MRVL:sell:3": {
+      "alert_id": "dc1ee423-1820-44c3-9a34-cb06b9e49107",
+      "symbol": "MRVL",
+      "condition_type": "price_above",
+      "threshold": "195.62",
+      "enabled": true
+    },
+    "AAOI:buy:1": {
+      "alert_id": "f4a86462-8774-4839-99cc-52c2f1b85233",
+      "symbol": "AAOI",
+      "condition_type": "price_below",
+      "threshold": "26.98",
+      "enabled": true
+    },
+    "AAOI:buy:2": {
+      "alert_id": "f8064b72-0aca-4b84-bca1-9047a8c0e268",
+      "symbol": "AAOI",
+      "condition_type": "price_below",
+      "threshold": "24.24",
+      "enabled": true
+    },
+    "AAOI:buy:3": {
+      "alert_id": "9af41d8e-6982-4ec1-b650-6b1d9bda6543",
+      "symbol": "AAOI",
+      "condition_type": "price_below",
+      "threshold": "21.50",
+      "enabled": true
+    },
+    "AAOI:sell:1": {
+      "alert_id": "53571e98-1a2f-4b49-b6e1-87b29c9a2f76",
+      "symbol": "AAOI",
+      "condition_type": "price_above",
+      "threshold": "37.35",
+      "enabled": true
+    },
+    "AAOI:sell:2": {
+      "alert_id": "959e2127-374f-4cb6-9d34-2e59573b369e",
+      "symbol": "AAOI",
+      "condition_type": "price_above",
+      "threshold": "45.27",
+      "enabled": true
+    },
+    "AAOI:sell:3": {
+      "alert_id": "f046a95e-bea8-4a9e-b278-afdb82a8b277",
+      "symbol": "AAOI",
+      "condition_type": "price_above",
+      "threshold": "82.62",
+      "enabled": true
+    },
+    "INTC:buy:1": {
+      "alert_id": "d7b0a811-c8df-47f8-a99d-2b73b7a61160",
+      "symbol": "INTC",
+      "condition_type": "price_below",
+      "threshold": "50.55",
+      "enabled": true
+    },
+    "INTC:buy:2": {
+      "alert_id": "0759e8de-3423-4db8-b2ed-58b6c4468a92",
+      "symbol": "INTC",
+      "condition_type": "price_below",
+      "threshold": "48.43",
+      "enabled": true
+    },
+    "INTC:buy:3": {
+      "alert_id": "ea378e0f-05c9-41cc-bc56-66030c4e68f3",
+      "symbol": "INTC",
+      "condition_type": "price_below",
+      "threshold": "42.72",
+      "enabled": true
+    },
+    "INTC:sell:1": {
+      "alert_id": "9ba69333-5a4d-4fd8-9970-444b739efb5d",
+      "symbol": "INTC",
+      "condition_type": "price_above",
+      "threshold": "58.59",
+      "enabled": true
+    },
+    "INTC:sell:2": {
+      "alert_id": "5ae5785d-618c-4386-9244-17c5b55cfb31",
+      "symbol": "INTC",
+      "condition_type": "price_above",
+      "threshold": "62.07",
+      "enabled": true
+    },
+    "INTC:sell:3": {
+      "alert_id": "f1d87baa-63ad-4a2a-bec0-e5b3e70cfca8",
+      "symbol": "INTC",
+      "condition_type": "price_above",
+      "threshold": "88.26",
+      "enabled": true
+    },
+    "TEM:sell:1": {
+      "alert_id": "171e8a56-3843-408f-ac88-d64e8d840949",
+      "symbol": "TEM",
+      "condition_type": "price_above",
+      "threshold": "66.01",
+      "enabled": true
+    },
+    "TEM:sell:2": {
+      "alert_id": "8db935e1-a6d2-4c0f-8689-098874890418",
+      "symbol": "TEM",
+      "condition_type": "price_above",
+      "threshold": "71.97",
+      "enabled": true
+    },
+    "TEM:sell:3": {
+      "alert_id": "c308e7ce-237a-442c-ad18-a2475465b59f",
+      "symbol": "TEM",
+      "condition_type": "price_above",
+      "threshold": "84.76",
+      "enabled": true
+    },
+    "TSLA:buy:1": {
+      "alert_id": "e1aa4de4-4dc0-4830-9f2c-44e14726bb26",
+      "symbol": "TSLA",
+      "condition_type": "price_below",
+      "threshold": "346.07",
+      "enabled": true
+    },
+    "TSLA:buy:2": {
+      "alert_id": "6454e1a9-90a5-4425-937f-604f66f5d049",
+      "symbol": "TSLA",
+      "condition_type": "price_below",
+      "threshold": "340.34",
+      "enabled": true
+    },
+    "MU:buy:1": {
+      "alert_id": "6b399b5f-162a-434a-997e-4a32f13b5911",
+      "symbol": "MU",
+      "condition_type": "price_below",
+      "threshold": "637.61",
+      "enabled": true
+    },
+    "MU:buy:2": {
+      "alert_id": "bd207789-dabd-483f-bcea-dd1b29c96746",
+      "symbol": "MU",
+      "condition_type": "price_below",
+      "threshold": "535.74",
+      "enabled": true
+    },
+    "MU:buy:3": {
+      "alert_id": "bcac383a-2b74-4115-9c21-ba9e55f9e825",
+      "symbol": "MU",
+      "condition_type": "price_below",
+      "threshold": "256.38",
+      "enabled": true
+    },
+    "MU:sell:1": {
+      "alert_id": "cf344578-00d6-4a1b-a815-7494f81aeacb",
+      "symbol": "MU",
+      "condition_type": "price_above",
+      "threshold": "752.73",
+      "enabled": true
+    },
+    "MU:sell:2": {
+      "alert_id": "8c362004-5a24-492a-98a3-3ca1626d0d49",
+      "symbol": "MU",
+      "condition_type": "price_above",
+      "threshold": "802.08",
+      "enabled": true
+    },
+    "MU:sell:3": {
+      "alert_id": "c163171c-ee33-420f-a9c8-2ad7ebed6ac7",
+      "symbol": "MU",
+      "condition_type": "price_above",
+      "threshold": "864.61",
+      "enabled": true
+    },
+    "NOK:buy:1": {
+      "alert_id": "a31b86d7-f417-488a-baf8-d1566e888f36",
+      "symbol": "NOK",
+      "condition_type": "price_below",
+      "threshold": "8.00",
+      "enabled": true
+    },
+    "NOK:buy:2": {
+      "alert_id": "fe8f75d3-bfc8-409a-aaa0-ddb494bca050",
+      "symbol": "NOK",
+      "condition_type": "price_below",
+      "threshold": "7.72",
+      "enabled": true
+    },
+    "NOK:buy:3": {
+      "alert_id": "8b33b47e-7fbc-4f42-9054-e4908e2428a6",
+      "symbol": "NOK",
+      "condition_type": "price_below",
+      "threshold": "7.30",
+      "enabled": true
+    },
+    "NOK:sell:1": {
+      "alert_id": "f67339e1-bbd7-44d5-aa09-4fa4fbbaf0db",
+      "symbol": "NOK",
+      "condition_type": "price_above",
+      "threshold": "8.33",
+      "enabled": true
+    },
+    "NOK:sell:2": {
+      "alert_id": "06ab621a-5bee-43f5-8a89-d0626a6ffc62",
+      "symbol": "NOK",
+      "condition_type": "price_above",
+      "threshold": "9.33",
+      "enabled": true
+    },
+    "NOK:sell:3": {
+      "alert_id": "906ea342-9d1c-402d-bbde-55fec5ca8e9e",
+      "symbol": "NOK",
+      "condition_type": "price_above",
+      "threshold": "10.11",
+      "enabled": true
+    },
+    "GOOGL:buy:1": {
+      "alert_id": "eb34d3f9-5646-4394-b2c7-792869fdb40b",
+      "symbol": "GOOGL",
+      "condition_type": "price_below",
+      "threshold": "274.96",
+      "enabled": true
+    },
+    "GOOGL:buy:2": {
+      "alert_id": "98941a9c-1385-4a78-8ffe-b6260a07ac50",
+      "symbol": "GOOGL",
+      "condition_type": "price_below",
+      "threshold": "257.04",
+      "enabled": true
+    },
+    "GOOGL:buy:3": {
+      "alert_id": "5345f471-bed7-4bf8-a23e-ebb15bfc175f",
+      "symbol": "GOOGL",
+      "condition_type": "price_below",
+      "threshold": "209.09",
+      "enabled": true
+    },
+    "GOOGL:sell:1": {
+      "alert_id": "5d0f42e2-58aa-4af0-bec3-1bfe28c8a532",
+      "symbol": "GOOGL",
+      "condition_type": "price_above",
+      "threshold": "287.13",
+      "enabled": true
+    },
+    "GOOGL:sell:2": {
+      "alert_id": "2182d753-cf20-4439-bae2-255014447ed0",
+      "symbol": "GOOGL",
+      "condition_type": "price_above",
+      "threshold": "294.73",
+      "enabled": true
+    },
+    "GOOGL:sell:3": {
+      "alert_id": "37d9a779-cab5-4948-8d1f-fa421c0e46f6",
+      "symbol": "GOOGL",
+      "condition_type": "price_above",
+      "threshold": "299.72",
+      "enabled": true
+    },
+    "NBIS:buy:1": {
+      "alert_id": "1d534b84-438a-4173-804b-89897177ef19",
+      "symbol": "NBIS",
+      "condition_type": "price_below",
+      "threshold": "80.99",
+      "enabled": true
+    },
+    "NBIS:buy:2": {
+      "alert_id": "a033fac4-7c01-4ba3-b71a-5402e04805b2",
+      "symbol": "NBIS",
+      "condition_type": "price_below",
+      "threshold": "71.73",
+      "enabled": true
+    },
+    "NBIS:buy:3": {
+      "alert_id": "0afcdc6b-1856-41c7-ac68-59693f3f7a13",
+      "symbol": "NBIS",
+      "condition_type": "price_below",
+      "threshold": "64.57",
       "enabled": true
     }
   }

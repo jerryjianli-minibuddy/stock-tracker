@@ -473,11 +473,11 @@ Rule of thumb: **plain stock metrics → sort only; framework concepts and macro
 
 ### Swing ladder + Robinhood alerts
 
-`_compute_limits()` also writes `buy_ladder` / `sell_ladder` (3 tiers each, `{price, basis}`), `ladder_stop`, `ladder_avg_buy`, `ladder_rr`. Levels within ½ ATR merge into one zone; each tier sits ¼ ATR under the zone's lowest level. Stop = buy tier 3 − 1 ATR; R:R = (sell 1 − avg buy) ÷ (avg buy − stop); gate 2.5R. `buy_limit`/`sell_limit` = tier 1. Dashboard: **Ladder R:R** column after Sell Limit (🔔 = buy alerts on), full ladder table in the expanded row. Glossary `swing-ladder`.
+`_compute_limits()` also writes `buy_ladder` / `sell_ladder` (3 tiers each, `{price, basis}`), `ladder_stop`, `ladder_avg_buy`, `ladder_rr`. Levels within ½ ATR merge into one zone; each tier sits ¼ ATR under the zone's lowest level. Stop = buy tier 3 − 1 ATR; R:R = (sell 1 − avg buy) ÷ (avg buy − stop); gate 2.5R. `buy_limit`/`sell_limit` = tier 1. Dashboard: **Ladder R:R** column after Sell Limit (🔔 = passes 2.5R and 4+ pillars), full ladder table in the expanded row. Glossary `swing-ladder`.
 
 **Alerts:** `scripts/alert_plan.py` (step 4 of both refresh workflows) writes `data/alert_plan.json`: `buy_alerts` for names with `pillars_passed` ≥ 4 AND `ladder_rr` ≥ 2.5, and `sell_candidates` for every name. A weekday scheduled Claude task ("Swing ladder alert sync") reconciles Robinhood price alerts with the plan — creates or moves alerts, pauses ones no longer in the plan (never deletes), turns sell alerts on only for tickers held in the Robinhood MCP account ••••5014 — and records alert ids in `data/ladder_alerts.json` (keyed `SYMBOL:side:tier`). Never touch alerts that aren't in that registry: the user has many manual Robinhood alerts.
 
-**Always-on alerts:** `data/always_on_alerts.json` (mirrored to `docs/data/`) lists symbols and sides (SPCX buy/sell/stop; TSLA and NBIS sell/stop, held at E*Trade) that skip the pillar, R:R and holdings checks. `alert_plan.py` appends their current dashboard ladder levels to `buy_alerts`, so they move with every refresh. The user wants every level to come from the dashboard: never store fixed prices.
+**All tickers get alerts (Dec 30, 2026):** `data/always_on_alerts.json` (mirrored to `docs/data/`) sets `default: [buy, sell]` for every ticker on the tracker, including new ones, plus `extra` stop alerts for SPCX, TSLA and NBIS. This overrides the pillar, R:R and holdings gates above. `alert_plan.py` puts them all in `buy_alerts` so the sync keeps them on and moves them with every refresh. The user wants every level to come from the dashboard: never store fixed prices. Robinhood allows 15 alerts per symbol, paused ones included.
 
 ### 200-week moving average (vs 200WMA column)
 

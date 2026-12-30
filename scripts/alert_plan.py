@@ -4,13 +4,12 @@ Runs after refresh.py + synthesize_pillars.py. A scheduled Claude task reads
 this file each weekday afternoon and reconciles Robinhood price alerts with it
 (create / move / pause), tracking the alert ids in data/ladder_alerts.json.
 
-Buy alerts  — every tier of a ticker whose ladder passes BOTH gates:
-              pillars_passed >= MIN_PILLARS and ladder_rr >= MIN_RR.
-Sell alerts — listed for every ticker as `sell_candidates`; the sync task only
-              turns them on for tickers actually held in the Robinhood account.
-Always on   — symbols in data/always_on_alerts.json skip both gates and the
-              holdings check. Their dashboard buy / sell / stop levels are
-              appended to `buy_alerts`, the list the sync keeps enabled.
+data/always_on_alerts.json decides who gets alerts. Its `default` sides (buy and
+sell) apply to every ticker on the tracker; `extra` adds sides per symbol. All of
+them go into `buy_alerts`, the list the sync keeps enabled, whatever the side.
+Each entry carries pillars and rr so a failing ladder can still be spotted.
+If that file is missing, the old gated rules below apply (buy alerts need
+pillars_passed >= MIN_PILLARS and ladder_rr >= MIN_RR; sells need a holding).
 """
 from __future__ import annotations
 
@@ -29,7 +28,7 @@ def build_plan() -> dict:
     snaps = json.loads((ROOT / "data/snapshots.json").read_text())["data"]
 
     cfg = ROOT / "data/always_on_alerts.json"
-    always_on = json.loads(cfg.read_text())["symbols"] if cfg.exists() else {}
+    rules = json.loads(cfg.read_text()) if cfg.exists() else {}
 
     buys, sells, skipped = [], [], []
     for t in tickers:
@@ -54,13 +53,14 @@ def build_plan() -> dict:
             "avg_buy": s.get("ladder_avg_buy"),
             "stop": s.get("ladder_stop"),
         }
-        if sym in always_on:
+        sides = rules.get("default", []) + rules.get("extra", {}).get(sym, [])
+        if sides:
             stop = s.get("ladder_stop")
             stops = [{"price": stop, "basis": "1 ATR under the last buy tier"}] if stop else []
             for side, tiers, cond in (("buy", buy_ladder, "price_below"),
                                       ("sell", sell_ladder, "price_above"),
                                       ("stop", stops, "price_below")):
-                if side not in always_on[sym]:
+                if side not in sides:
                     continue
                 for i, tier in enumerate(tiers, 1):
                     buys.append({"key": f"{sym}:{side}:{i}", "symbol": sym, "condition_type": cond,

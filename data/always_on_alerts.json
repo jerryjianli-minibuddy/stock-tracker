@@ -1,17 +1,17 @@
 {
-  "note": "Symbols whose Robinhood alerts stay on whatever the pillars, ladder R:R or Robinhood holdings. Levels always come from the dashboard ladder in snapshots.json; never put prices here. Sides: buy, sell, stop. TSLA and NBIS are held at E*Trade, so the sync cannot see them as holdings.",
-  "symbols": {
+  "note": "Which dashboard ladder levels get Robinhood alerts. 'default' applies to every ticker on the tracker, including new ones; 'extra' adds sides for a symbol. No pillar, R:R or holdings check. Prices always come from snapshots.json; never put prices here.",
+  "default": [
+    "buy",
+    "sell"
+  ],
+  "extra": {
     "SPCX": [
-      "buy",
-      "sell",
       "stop"
     ],
     "TSLA": [
-      "sell",
       "stop"
     ],
     "NBIS": [
-      "sell",
       "stop"
     ]
   }

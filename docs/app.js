@@ -635,7 +635,8 @@ function wmaCell(r) {
 // Swing ladder (glossary "swing-ladder"): 3 buy tiers under support zones,
 // 3 sell tiers under resistance zones, stop 1 ATR under the last buy tier.
 // R:R = (sell tier 1 − avg buy) ÷ (avg buy − stop). ≥ 2.5 passes the gate;
-// a pass on a 4/5+ pillar name gets Robinhood buy alerts (data/alert_plan.json).
+// 🔔 = passes that gate with 4/5+ pillars. Every ticker gets Robinhood alerts
+// regardless (data/always_on_alerts.json).
 const LADDER_MIN_RR = 2.5;
 function ladderAlertOn(r) {
   return (r.ladder_rr ?? 0) >= LADDER_MIN_RR && (r.pillars_passed ?? 0) >= 4;
@@ -643,7 +644,7 @@ function ladderAlertOn(r) {
 function rrCell(r) {
   if (r.ladder_rr == null) return `<td class="num rr-cell">—</td>`;
   const pass = r.ladder_rr >= LADDER_MIN_RR;
-  const bell = ladderAlertOn(r) ? `<span class="rr-bell" title="Buy alerts on in Robinhood">🔔</span>` : "";
+  const bell = ladderAlertOn(r) ? `<span class="rr-bell" title="Passes your buy rules: 2.5R and 4+ pillars">🔔</span>` : "";
   const tip = `Avg buy ${fmtPrice(r.ladder_avg_buy)} · stop ${fmtPrice(r.ladder_stop)} · first sell ${fmtPrice(r.sell_limit)} — ${pass ? "passes" : "fails"} the 2.5R gate`;
   return `<td class="num rr-cell ${pass ? "rr-pass" : "rr-fail"}" title="${escapeAttr(tip)}">${bell}${r.ladder_rr.toFixed(1)}R</td>`;
 }
@@ -663,7 +664,7 @@ function renderLadderSection(r) {
         ${buys.map((t, i) => row("buy", i, t)).join("")}
         <tr class="ladder-stop"><td>Stop</td><td class="num">${fmtPrice(r.ladder_stop)}</td><td class="num muted">${r.ladder_stop ? pct(r.ladder_stop) : ""}</td><td class="muted">1 ATR under the last buy tier</td></tr>
       </tbody></table>
-      <div class="small ${pass ? "rr-pass" : "rr-fail"}">Equal shares at each buy tier → avg ${fmtPrice(r.ladder_avg_buy)}. Reward to sell 1 vs risk to stop: <b>${r.ladder_rr != null ? r.ladder_rr.toFixed(2) + "R" : "—"}</b> — ${pass ? "passes" : "fails"} the 2.5R gate${ladderAlertOn(r) ? " · 🔔 buy alerts on" : ""}.</div>
+      <div class="small ${pass ? "rr-pass" : "rr-fail"}">Equal shares at each buy tier → avg ${fmtPrice(r.ladder_avg_buy)}. Reward to sell 1 vs risk to stop: <b>${r.ladder_rr != null ? r.ladder_rr.toFixed(2) + "R" : "—"}</b> — ${pass ? "passes" : "fails"} the 2.5R gate${ladderAlertOn(r) ? " · 🔔 passes your buy rules" : ""}.</div>
     </div>`;
 }
 

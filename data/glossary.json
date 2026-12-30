@@ -1288,7 +1288,7 @@
           "range": "2.5R \u2013 3.0R",
           "label": "Passes the gate",
           "color": "lime",
-          "meaning": "Meets the 2.5R minimum. With 4/5+ pillars this name gets Robinhood buy alerts (\ud83d\udd14)."
+          "meaning": "Meets the 2.5R minimum. With 4/5+ pillars it is marked \ud83d\udd14."
         },
         {
           "range": "1.5R \u2013 2.5R",
@@ -1303,7 +1303,7 @@
           "meaning": "Resistance is too close or support too far. Skip."
         }
       ],
-      "how_to_use": "\ud83d\udd14 in the Ladder R:R column = buy alerts are live in Robinhood at each buy tier. When one fires, open the dashboard, confirm the ladder still passes, and buy that tier. Once you hold the stock, sell alerts at the three sell tiers are added by the daily sync. Exit everything on a close below the stop.",
+      "how_to_use": "Every ticker has Robinhood alerts at its buy and sell tiers, moved by the daily sync. An alert only means the price got there. \ud83d\udd14 in the Ladder R:R column = the ladder passes 2.5R with 4/5+ pillars, so check for it before buying a tier. Exit everything on a close below the stop.",
       "common_pitfalls": "Levels recompute every day: after tier 1 fills, a broken support becomes resistance and today's numbers shift \u2014 judge the position against the plan you entered with, not just today's row. Earnings gaps jump straight through tiers and stops."
     },
     {
