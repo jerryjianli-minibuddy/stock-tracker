@@ -94,7 +94,7 @@
       "capital_efficiency": {
         "pass": true,
         "evidence": "Rule of 40 = 138.3 (rev growth +103.2% + FCF margin 35.1%); passes \u226540 software",
-        "metric_value": 138.31684368706297,
+        "metric_value": 138.31428350209893,
         "metric_label": "Rule of 40",
         "metric_threshold": "\u226540 software"
       },
@@ -179,7 +179,7 @@
       "capital_efficiency": {
         "pass": true,
         "evidence": "Rule of 40 = 151.5 (rev growth +95.9% + FCF margin 55.6%); passes \u226540 software",
-        "metric_value": 151.49361216109384,
+        "metric_value": 151.49361295613863,
         "metric_label": "Rule of 40",
         "metric_threshold": "\u226540 software"
       },
@@ -273,7 +273,7 @@
       "capital_efficiency": {
         "pass": true,
         "evidence": "Rule of 40 = 68.5 (rev growth +52.1% + FCF margin 16.4%); passes \u226540 software",
-        "metric_value": 68.45379978194336,
+        "metric_value": 68.45380015520769,
         "metric_label": "Rule of 40",
         "metric_threshold": "\u226540 software"
       },
@@ -366,7 +366,7 @@
       "capital_efficiency": {
         "pass": false,
         "evidence": "Rule of 40 = 9.2 (rev growth +127.5% + FCF margin -118.3%); below threshold \u226540 software",
-        "metric_value": 9.191643200413438,
+        "metric_value": 9.191645423472721,
         "metric_label": "Rule of 40",
         "metric_threshold": "\u226540 software"
       },
@@ -458,7 +458,7 @@
       "capital_efficiency": {
         "pass": true,
         "evidence": "Rule of 40 = 27.2 (rev growth +20.9% + FCF margin 6.3%); passes \u226525 hardware",
-        "metric_value": 27.23910156991343,
+        "metric_value": 27.239101508169693,
         "metric_label": "Rule of 40",
         "metric_threshold": "\u226525 hardware"
       },
@@ -541,7 +541,7 @@
       "capital_efficiency": {
         "pass": false,
         "evidence": "Rule of 40 = 13.2 (rev growth +23.1% + FCF margin -10.0%); below threshold \u226540 software",
-        "metric_value": 13.159129184224149,
+        "metric_value": 13.159129322545262,
         "metric_label": "Rule of 40",
         "metric_threshold": "\u226540 software"
       },
@@ -623,7 +623,7 @@
       "capital_efficiency": {
         "pass": false,
         "evidence": "Rule of 40 = 3.0 (rev growth -0.2% + FCF margin 3.2%); below threshold \u226525 hardware",
-        "metric_value": 3.0079806225453067,
+        "metric_value": 3.0079805082094473,
         "metric_label": "Rule of 40",
         "metric_threshold": "\u226525 hardware"
       },
@@ -679,7 +679,7 @@
       "capital_efficiency": {
         "pass": true,
         "evidence": "Rule of 40 = 398.5 (rev growth +366.3% + FCF margin 32.2%); passes \u226525 hardware",
-        "metric_value": 398.46083999732224,
+        "metric_value": 398.46084202515743,
         "metric_label": "Rule of 40",
         "metric_threshold": "\u226525 hardware"
       },
@@ -734,7 +734,7 @@
       "capital_efficiency": {
         "pass": false,
         "evidence": "Rule of 40 = 9.7 (rev growth +9.7% + FCF margin 0.0%); below threshold \u226540 software",
-        "metric_value": 9.69794745285556,
+        "metric_value": 9.697947452424994,
         "metric_label": "Rule of 40",
         "metric_threshold": "\u226540 software"
       },
@@ -789,7 +789,7 @@
       "capital_efficiency": {
         "pass": true,
         "evidence": "Rule of 40 = 36.1 (rev growth +161.4% + FCF margin -125.3%); passes \u226525 hardware",
-        "metric_value": 36.06587077521151,
+        "metric_value": 36.05760310932544,
         "metric_label": "Rule of 40",
         "metric_threshold": "\u226525 hardware"
       },
@@ -844,7 +844,7 @@
       "capital_efficiency": {
         "pass": false,
         "evidence": "Rule of 40 = 28.8 (rev growth +24.7% + FCF margin 4.2%); below threshold \u226540 software",
-        "metric_value": 28.844345642782937,
+        "metric_value": 28.844345641683198,
         "metric_label": "Rule of 40",
         "metric_threshold": "\u226540 software"
       },
@@ -873,6 +873,46 @@
     "rating": "Watch",
     "notes": "",
     "date_added": "2026-12-30",
-    "binding_constraint_thesis": null
+    "binding_constraint_thesis": null,
+    "five_pillars": {
+      "moat": {
+        "pass": true,
+        "evidence": "Gross margin 77.6% passes \u226560% software",
+        "metric_value": 0.7759991843393148,
+        "metric_label": "Gross Margin",
+        "metric_threshold": "\u226560% software"
+      },
+      "tam": {
+        "pass": true,
+        "evidence": "Revenue growth YoY +571.3% passes \u226520% (TTM proxy \u2014 set forward_3yr_cagr_pct on the ticker for an explicit consensus number)",
+        "metric_value": 5.713210130047912,
+        "metric_label": "3yr Revenue CAGR (proxy: YoY)",
+        "metric_threshold": "\u226520%"
+      },
+      "founder_led": {
+        "pass": null,
+        "evidence": "No founder-led mention in ingested reports \u2014 verify manually",
+        "metric_value": null,
+        "metric_label": "Founder-led signal",
+        "metric_threshold": "Founder CEO OR insider >5% OR explicit signal"
+      },
+      "capital_efficiency": {
+        "pass": false,
+        "evidence": "Rule of 40 = 4.1 (rev growth +571.3% + FCF margin -567.2%); below threshold \u226540 software",
+        "metric_value": 4.08655002209116,
+        "metric_label": "Rule of 40",
+        "metric_threshold": "\u226540 software"
+      },
+      "valuation_discipline": {
+        "pass": true,
+        "evidence": "EV/S 16.1x \u00f7 TTM proxy growth 571% = 0.03 \u2014 passes hard gate <2.5",
+        "metric_value": 0.028262569785551694,
+        "metric_label": "EV/S NTM \u00f7 3yr CAGR (PEG-equivalent)",
+        "metric_threshold": "<2.5 hard gate"
+      }
+    },
+    "pillars_passed": 3,
+    "pillars_total": 5,
+    "pillar_eligibility": "PASS"
   }
 ]
