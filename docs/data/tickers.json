@@ -859,5 +859,20 @@
     "pillars_passed": 2,
     "pillars_total": 5,
     "pillar_eligibility": "PASS"
+  },
+  {
+    "ticker": "NBIS",
+    "company": "Nebius Group",
+    "sector": "AI Infra",
+    "thesis": "",
+    "one_line_thesis": "",
+    "bottlenecks_addressed": [],
+    "report_refs": [],
+    "catalyst": "",
+    "risks": [],
+    "rating": "Watch",
+    "notes": "",
+    "date_added": "2026-12-30",
+    "binding_constraint_thesis": null
   }
 ]

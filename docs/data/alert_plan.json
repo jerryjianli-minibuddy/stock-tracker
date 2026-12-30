@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-30T02:20:19Z",
+  "generated_at": "2026-12-30T17:43:50Z",
   "rules": {
     "min_pillars": 4,
     "min_rr": 2.5
   },
-  "ticker_count": 11,
+  "ticker_count": 12,
   "buy_alerts": [
     {
       "key": "NVDA:buy:1",
@@ -79,109 +79,136 @@
       "stop": 154.96
     },
     {
-      "key": "SPCX:pinned-buy:1",
-      "symbol": "SPCX",
-      "condition_type": "price_below",
-      "threshold": "135.00",
-      "basis": "pinned: just under half pullback $136.40 of Nov 25-Dec 23 rally"
-    },
-    {
-      "key": "SPCX:pinned-buy:2",
-      "symbol": "SPCX",
-      "condition_type": "price_below",
-      "threshold": "131.00",
-      "basis": "pinned: 0.618 pullback of the same rally"
-    },
-    {
-      "key": "SPCX:pinned-exit:1",
-      "symbol": "SPCX",
-      "condition_type": "price_below",
-      "threshold": "125.50",
-      "basis": "pinned: under Dec 7 low $126.88"
-    },
-    {
-      "key": "SPCX:pinned-sell:1",
-      "symbol": "SPCX",
-      "condition_type": "price_above",
-      "threshold": "159.00",
-      "basis": "pinned: Dec 23/29 highs"
-    },
-    {
-      "key": "SPCX:pinned-sell:2",
-      "symbol": "SPCX",
-      "condition_type": "price_above",
-      "threshold": "166.00",
-      "basis": "pinned: Oct 21 high $166.18"
-    },
-    {
-      "key": "SPCX:pinned-sell:3",
-      "symbol": "SPCX",
-      "condition_type": "price_above",
-      "threshold": "171.00",
-      "basis": "pinned: early-October highs"
-    },
-    {
-      "key": "TSLA:pinned-sell:1",
+      "key": "TSLA:sell:1",
       "symbol": "TSLA",
       "condition_type": "price_above",
-      "threshold": "420.00",
-      "basis": "pinned: below early-December high $430"
+      "threshold": "400.80",
+      "basis": "swing high $404.40 \u2212 \u00bc ATR",
+      "price": 385.8299865722656,
+      "pillars": 1,
+      "rr": 3.04,
+      "avg_buy": 340.09,
+      "stop": 320.14
     },
     {
-      "key": "TSLA:pinned-sell:2",
+      "key": "TSLA:sell:2",
       "symbol": "TSLA",
       "condition_type": "price_above",
-      "threshold": "485.00",
-      "basis": "pinned: under record high $498.83"
+      "threshold": "410.63",
+      "basis": "swing high $414.23 \u2212 \u00bc ATR",
+      "price": 385.8299865722656,
+      "pillars": 1,
+      "rr": 3.04,
+      "avg_buy": 340.09,
+      "stop": 320.14
     },
     {
-      "key": "TSLA:pinned-sell:3",
+      "key": "TSLA:sell:3",
       "symbol": "TSLA",
       "condition_type": "price_above",
-      "threshold": "580.00",
-      "basis": "pinned: repeat of 2025 rally from July 2026 low"
+      "threshold": "426.90",
+      "basis": "swing high $430.50 \u2212 \u00bc ATR",
+      "price": 385.8299865722656,
+      "pillars": 1,
+      "rr": 3.04,
+      "avg_buy": 340.09,
+      "stop": 320.14
     },
     {
-      "key": "TSLA:pinned-exit:1",
+      "key": "TSLA:stop:1",
       "symbol": "TSLA",
       "condition_type": "price_below",
-      "threshold": "338.00",
-      "basis": "pinned: sell a third on a weekly close below; November low"
+      "threshold": "320.14",
+      "basis": "1 ATR under the last buy tier",
+      "price": 385.8299865722656,
+      "pillars": 1,
+      "rr": 3.04,
+      "avg_buy": 340.09,
+      "stop": 320.14
     },
     {
-      "key": "TSLA:pinned-exit:2",
-      "symbol": "TSLA",
+      "key": "SPCX:buy:1",
+      "symbol": "SPCX",
       "condition_type": "price_below",
-      "threshold": "297.00",
-      "basis": "pinned: sell the rest on a weekly close below; July low"
+      "threshold": "141.23",
+      "basis": "swing low $142.87 \u2212 \u00bc ATR",
+      "price": 154.47000122070312,
+      "pillars": 4,
+      "rr": 1.42,
+      "avg_buy": 136.33,
+      "stop": 122.18
     },
     {
-      "key": "NBIS:pinned-sell:1",
-      "symbol": "NBIS",
-      "condition_type": "price_above",
-      "threshold": "113.00",
-      "basis": "pinned: November/December rally highs"
-    },
-    {
-      "key": "NBIS:pinned-sell:2",
-      "symbol": "NBIS",
-      "condition_type": "price_above",
-      "threshold": "158.00",
-      "basis": "pinned: November high / 50-week average"
-    },
-    {
-      "key": "NBIS:pinned-sell:3",
-      "symbol": "NBIS",
-      "condition_type": "price_above",
-      "threshold": "215.00",
-      "basis": "pinned: 0.618 rebound of the drop"
-    },
-    {
-      "key": "NBIS:pinned-exit:1",
-      "symbol": "NBIS",
+      "key": "SPCX:buy:2",
+      "symbol": "SPCX",
       "condition_type": "price_below",
-      "threshold": "73.50",
-      "basis": "pinned: weekly close below; February and November lows"
+      "threshold": "139.02",
+      "basis": "50-day avg + swing low $140.66 (2 levels) \u2212 \u00bc ATR",
+      "price": 154.47000122070312,
+      "pillars": 4,
+      "rr": 1.42,
+      "avg_buy": 136.33,
+      "stop": 122.18
+    },
+    {
+      "key": "SPCX:buy:3",
+      "symbol": "SPCX",
+      "condition_type": "price_below",
+      "threshold": "128.75",
+      "basis": "swing low $130.39 \u2212 \u00bc ATR",
+      "price": 154.47000122070312,
+      "pillars": 4,
+      "rr": 1.42,
+      "avg_buy": 136.33,
+      "stop": 122.18
+    },
+    {
+      "key": "SPCX:sell:1",
+      "symbol": "SPCX",
+      "condition_type": "price_above",
+      "threshold": "156.49",
+      "basis": "swing high $158.13 \u2212 \u00bc ATR",
+      "price": 154.47000122070312,
+      "pillars": 4,
+      "rr": 1.42,
+      "avg_buy": 136.33,
+      "stop": 122.18
+    },
+    {
+      "key": "SPCX:sell:2",
+      "symbol": "SPCX",
+      "condition_type": "price_above",
+      "threshold": "164.54",
+      "basis": "swing high $166.18 \u2212 \u00bc ATR",
+      "price": 154.47000122070312,
+      "pillars": 4,
+      "rr": 1.42,
+      "avg_buy": 136.33,
+      "stop": 122.18
+    },
+    {
+      "key": "SPCX:sell:3",
+      "symbol": "SPCX",
+      "condition_type": "price_above",
+      "threshold": "174.78",
+      "basis": "swing high $176.42 \u2212 \u00bc ATR",
+      "price": 154.47000122070312,
+      "pillars": 4,
+      "rr": 1.42,
+      "avg_buy": 136.33,
+      "stop": 122.18
+    },
+    {
+      "key": "SPCX:stop:1",
+      "symbol": "SPCX",
+      "condition_type": "price_below",
+      "threshold": "122.18",
+      "basis": "1 ATR under the last buy tier",
+      "price": 154.47000122070312,
+      "pillars": 4,
+      "rr": 1.42,
+      "avg_buy": 136.33,
+      "stop": 122.18
     }
   ],
   "sell_candidates": [
@@ -528,10 +555,6 @@
       "reason": "R:R 1.85 < 2.5"
     },
     {
-      "ticker": "TSLA",
-      "reason": "pinned levels used instead"
-    },
-    {
       "ticker": "MU",
       "reason": "pillars 3/5 < 4"
     },
@@ -540,12 +563,12 @@
       "reason": "pillars 1/5 < 4"
     },
     {
-      "ticker": "SPCX",
-      "reason": "pinned levels used instead"
-    },
-    {
       "ticker": "GOOGL",
       "reason": "pillars 2/5 < 4"
+    },
+    {
+      "ticker": "NBIS",
+      "reason": "no ladder data"
     }
   ],
   "data_ok": true

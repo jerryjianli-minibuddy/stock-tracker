@@ -8,9 +8,9 @@ Buy alerts  — every tier of a ticker whose ladder passes BOTH gates:
               pillars_passed >= MIN_PILLARS and ladder_rr >= MIN_RR.
 Sell alerts — listed for every ticker as `sell_candidates`; the sync task only
               turns them on for tickers actually held in the Robinhood account.
-Pinned      — fixed alerts from data/pinned_alerts.json (buy, sell or exit).
-              Always on: they are appended to `buy_alerts`, the list the sync
-              keeps enabled, and replace the automatic ladder for that symbol.
+Always on   — symbols in data/always_on_alerts.json skip both gates and the
+              holdings check. Their dashboard buy / sell / stop levels are
+              appended to `buy_alerts`, the list the sync keeps enabled.
 """
 from __future__ import annotations
 
@@ -28,16 +28,12 @@ def build_plan() -> dict:
     tickers = json.loads((ROOT / "data/tickers.json").read_text())
     snaps = json.loads((ROOT / "data/snapshots.json").read_text())["data"]
 
-    pin_file = ROOT / "data/pinned_alerts.json"
-    pinned = json.loads(pin_file.read_text())["alerts"] if pin_file.exists() else []
-    pinned_symbols = {p["symbol"] for p in pinned}
+    cfg = ROOT / "data/always_on_alerts.json"
+    always_on = json.loads(cfg.read_text())["symbols"] if cfg.exists() else {}
 
     buys, sells, skipped = [], [], []
     for t in tickers:
         sym = t["ticker"]
-        if sym in pinned_symbols:
-            skipped.append({"ticker": sym, "reason": "pinned levels used instead"})
-            continue
         s = snaps.get(sym) or {}
         buy_ladder, sell_ladder = s.get("buy_ladder"), s.get("sell_ladder")
         if not buy_ladder or not sell_ladder:
@@ -58,6 +54,18 @@ def build_plan() -> dict:
             "avg_buy": s.get("ladder_avg_buy"),
             "stop": s.get("ladder_stop"),
         }
+        if sym in always_on:
+            stop = s.get("ladder_stop")
+            stops = [{"price": stop, "basis": "1 ATR under the last buy tier"}] if stop else []
+            for side, tiers, cond in (("buy", buy_ladder, "price_below"),
+                                      ("sell", sell_ladder, "price_above"),
+                                      ("stop", stops, "price_below")):
+                if side not in always_on[sym]:
+                    continue
+                for i, tier in enumerate(tiers, 1):
+                    buys.append({"key": f"{sym}:{side}:{i}", "symbol": sym, "condition_type": cond,
+                                 "threshold": f"{tier['price']:.2f}", "basis": tier["basis"], **ctx})
+            continue
         for i, tier in enumerate(sell_ladder, 1):
             sells.append({"key": f"{sym}:sell:{i}", "symbol": sym, "condition_type": "price_above",
                           "threshold": f"{tier['price']:.2f}", "basis": tier["basis"], **ctx})
@@ -75,7 +83,7 @@ def build_plan() -> dict:
         "generated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "rules": {"min_pillars": MIN_PILLARS, "min_rr": MIN_RR},
         "ticker_count": len(tickers),
-        "buy_alerts": buys + pinned,
+        "buy_alerts": buys,
         "sell_candidates": sells,
         "skipped_for_buy": skipped,
     }
