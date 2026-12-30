@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-29T04:04:20Z",
+  "last_updated": "2026-12-30T02:20:05Z",
   "sectors": [
     {
       "ratio_vs_spy": 0.22657,
-      "ratio_sma_52w": 0.229568,
-      "mansfield_rs": -1.31,
+      "ratio_sma_52w": 0.229638,
+      "mansfield_rs": -1.34,
       "ratio_above_sma": false,
       "ratio_slope_30d": 0.37,
       "etf": "XLK",
@@ -13,8 +13,8 @@
     },
     {
       "ratio_vs_spy": 0.075794,
-      "ratio_sma_52w": 0.074603,
-      "mansfield_rs": 1.6,
+      "ratio_sma_52w": 0.07458,
+      "mansfield_rs": 1.63,
       "ratio_above_sma": true,
       "ratio_slope_30d": -2.56,
       "etf": "XLF",
@@ -23,8 +23,8 @@
     },
     {
       "ratio_vs_spy": 0.084351,
-      "ratio_sma_52w": 0.080613,
-      "mansfield_rs": 4.64,
+      "ratio_sma_52w": 0.080676,
+      "mansfield_rs": 4.55,
       "ratio_above_sma": true,
       "ratio_slope_30d": -2.04,
       "etf": "XLE",
@@ -33,8 +33,8 @@
     },
     {
       "ratio_vs_spy": 0.229711,
-      "ratio_sma_52w": 0.236303,
-      "mansfield_rs": -2.79,
+      "ratio_sma_52w": 0.236336,
+      "mansfield_rs": -2.8,
       "ratio_above_sma": false,
       "ratio_slope_30d": 2.67,
       "etf": "XLI",
@@ -43,8 +43,8 @@
     },
     {
       "ratio_vs_spy": 0.245539,
-      "ratio_sma_52w": 0.223354,
-      "mansfield_rs": 9.93,
+      "ratio_sma_52w": 0.223341,
+      "mansfield_rs": 9.94,
       "ratio_above_sma": true,
       "ratio_slope_30d": -1.92,
       "etf": "XLV",
@@ -53,8 +53,8 @@
     },
     {
       "ratio_vs_spy": 0.120894,
-      "ratio_sma_52w": 0.117327,
-      "mansfield_rs": 3.04,
+      "ratio_sma_52w": 0.117341,
+      "mansfield_rs": 3.03,
       "ratio_above_sma": true,
       "ratio_slope_30d": -1.25,
       "etf": "XLP",
@@ -63,8 +63,8 @@
     },
     {
       "ratio_vs_spy": 0.160457,
-      "ratio_sma_52w": 0.160235,
-      "mansfield_rs": 0.14,
+      "ratio_sma_52w": 0.160174,
+      "mansfield_rs": 0.18,
       "ratio_above_sma": true,
       "ratio_slope_30d": 0.89,
       "etf": "XLY",
@@ -73,8 +73,8 @@
     },
     {
       "ratio_vs_spy": 0.059073,
-      "ratio_sma_52w": 0.060851,
-      "mansfield_rs": -2.92,
+      "ratio_sma_52w": 0.060845,
+      "mansfield_rs": -2.91,
       "ratio_above_sma": false,
       "ratio_slope_30d": 1.19,
       "etf": "XLU",
@@ -83,8 +83,8 @@
     },
     {
       "ratio_vs_spy": 0.067521,
-      "ratio_sma_52w": 0.070084,
-      "mansfield_rs": -3.66,
+      "ratio_sma_52w": 0.070098,
+      "mansfield_rs": -3.68,
       "ratio_above_sma": false,
       "ratio_slope_30d": -2.48,
       "etf": "XLB",
@@ -93,7 +93,7 @@
     },
     {
       "ratio_vs_spy": 0.061171,
-      "ratio_sma_52w": 0.059667,
+      "ratio_sma_52w": 0.059669,
       "mansfield_rs": 2.52,
       "ratio_above_sma": true,
       "ratio_slope_30d": 4.0,
@@ -103,8 +103,8 @@
     },
     {
       "ratio_vs_spy": 0.158412,
-      "ratio_sma_52w": 0.155143,
-      "mansfield_rs": 2.11,
+      "ratio_sma_52w": 0.155078,
+      "mansfield_rs": 2.15,
       "ratio_above_sma": true,
       "ratio_slope_30d": 9.95,
       "etf": "XLC",
@@ -113,8 +113,8 @@
     },
     {
       "ratio_vs_spy": 0.611823,
-      "ratio_sma_52w": 0.688018,
-      "mansfield_rs": -11.07,
+      "ratio_sma_52w": 0.688652,
+      "mansfield_rs": -11.16,
       "ratio_above_sma": false,
       "ratio_slope_30d": -5.18,
       "etf": "SMH",
@@ -123,8 +123,8 @@
     },
     {
       "ratio_vs_spy": 0.210268,
-      "ratio_sma_52w": 0.19619,
-      "mansfield_rs": 7.18,
+      "ratio_sma_52w": 0.196258,
+      "mansfield_rs": 7.14,
       "ratio_above_sma": true,
       "ratio_slope_30d": 5.36,
       "etf": "XBI",

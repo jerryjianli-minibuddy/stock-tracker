@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T04:04:38Z",
+  "generated_at": "2026-12-30T02:20:19Z",
   "rules": {
     "min_pillars": 4,
     "min_rr": 2.5
@@ -192,11 +192,11 @@
       "key": "AAOI:sell:1",
       "symbol": "AAOI",
       "condition_type": "price_above",
-      "threshold": "37.34",
+      "threshold": "37.33",
       "basis": "200-week avg $38.04 \u2212 \u00bc ATR",
       "price": 31.850000381469727,
       "pillars": 4,
-      "rr": 1.92,
+      "rr": 1.91,
       "avg_buy": 26.53,
       "stop": 20.89
     },
@@ -208,7 +208,7 @@
       "basis": "swing high $45.96 \u2212 \u00bc ATR",
       "price": 31.850000381469727,
       "pillars": 4,
-      "rr": 1.92,
+      "rr": 1.91,
       "avg_buy": 26.53,
       "stop": 20.89
     },
@@ -220,7 +220,7 @@
       "basis": "50-day avg $48.90 \u2212 \u00bc ATR",
       "price": 31.850000381469727,
       "pillars": 4,
-      "rr": 1.92,
+      "rr": 1.91,
       "avg_buy": 26.53,
       "stop": 20.89
     },
@@ -233,8 +233,8 @@
       "price": 58.439998626708984,
       "pillars": 4,
       "rr": 2.1,
-      "avg_buy": 47.19,
-      "stop": 39.58
+      "avg_buy": 47.18,
+      "stop": 39.57
     },
     {
       "key": "INTC:sell:2",
@@ -245,8 +245,8 @@
       "price": 58.439998626708984,
       "pillars": 4,
       "rr": 2.1,
-      "avg_buy": 47.19,
-      "stop": 39.58
+      "avg_buy": 47.18,
+      "stop": 39.57
     },
     {
       "key": "INTC:sell:3",
@@ -257,8 +257,8 @@
       "price": 58.439998626708984,
       "pillars": 4,
       "rr": 2.1,
-      "avg_buy": 47.19,
-      "stop": 39.58
+      "avg_buy": 47.18,
+      "stop": 39.57
     },
     {
       "key": "TEM:sell:1",
@@ -341,8 +341,8 @@
       "price": 746.260009765625,
       "pillars": 3,
       "rr": 1.18,
-      "avg_buy": 475.82,
-      "stop": 202.91
+      "avg_buy": 475.77,
+      "stop": 202.74
     },
     {
       "key": "MU:sell:2",
@@ -353,8 +353,8 @@
       "price": 746.260009765625,
       "pillars": 3,
       "rr": 1.18,
-      "avg_buy": 475.82,
-      "stop": 202.91
+      "avg_buy": 475.77,
+      "stop": 202.74
     },
     {
       "key": "MU:sell:3",
@@ -365,8 +365,8 @@
       "price": 746.260009765625,
       "pillars": 3,
       "rr": 1.18,
-      "avg_buy": 475.82,
-      "stop": 202.91
+      "avg_buy": 475.77,
+      "stop": 202.74
     },
     {
       "key": "NOK:sell:1",
@@ -449,8 +449,8 @@
       "price": 290.1600036621094,
       "pillars": 2,
       "rr": 1.15,
-      "avg_buy": 246.99,
-      "stop": 201.03
+      "avg_buy": 246.98,
+      "stop": 201.0
     },
     {
       "key": "GOOGL:sell:2",
@@ -461,8 +461,8 @@
       "price": 290.1600036621094,
       "pillars": 2,
       "rr": 1.15,
-      "avg_buy": 246.99,
-      "stop": 201.03
+      "avg_buy": 246.98,
+      "stop": 201.0
     },
     {
       "key": "GOOGL:sell:3",
@@ -473,8 +473,8 @@
       "price": 290.1600036621094,
       "pillars": 2,
       "rr": 1.15,
-      "avg_buy": 246.99,
-      "stop": 201.03
+      "avg_buy": 246.98,
+      "stop": 201.0
     }
   ],
   "skipped_for_buy": [
@@ -484,7 +484,7 @@
     },
     {
       "ticker": "AAOI",
-      "reason": "R:R 1.92 < 2.5"
+      "reason": "R:R 1.91 < 2.5"
     },
     {
       "ticker": "INTC",
