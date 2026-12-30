@@ -8,6 +8,9 @@ Buy alerts  — every tier of a ticker whose ladder passes BOTH gates:
               pillars_passed >= MIN_PILLARS and ladder_rr >= MIN_RR.
 Sell alerts — listed for every ticker as `sell_candidates`; the sync task only
               turns them on for tickers actually held in the Robinhood account.
+Pinned      — fixed alerts from data/pinned_alerts.json (buy, sell or exit).
+              Always on: they are appended to `buy_alerts`, the list the sync
+              keeps enabled, and replace the automatic ladder for that symbol.
 """
 from __future__ import annotations
 
@@ -25,9 +28,16 @@ def build_plan() -> dict:
     tickers = json.loads((ROOT / "data/tickers.json").read_text())
     snaps = json.loads((ROOT / "data/snapshots.json").read_text())["data"]
 
+    pin_file = ROOT / "data/pinned_alerts.json"
+    pinned = json.loads(pin_file.read_text())["alerts"] if pin_file.exists() else []
+    pinned_symbols = {p["symbol"] for p in pinned}
+
     buys, sells, skipped = [], [], []
     for t in tickers:
         sym = t["ticker"]
+        if sym in pinned_symbols:
+            skipped.append({"ticker": sym, "reason": "pinned levels used instead"})
+            continue
         s = snaps.get(sym) or {}
         buy_ladder, sell_ladder = s.get("buy_ladder"), s.get("sell_ladder")
         if not buy_ladder or not sell_ladder:
@@ -65,7 +75,7 @@ def build_plan() -> dict:
         "generated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "rules": {"min_pillars": MIN_PILLARS, "min_rr": MIN_RR},
         "ticker_count": len(tickers),
-        "buy_alerts": buys,
+        "buy_alerts": buys + pinned,
         "sell_candidates": sells,
         "skipped_for_buy": skipped,
     }
@@ -83,7 +93,7 @@ def main() -> None:
     for p in ("data/alert_plan.json", "docs/data/alert_plan.json"):
         (ROOT / p).write_text(text)
     names = sorted({b["symbol"] for b in plan["buy_alerts"]})
-    print(f"Alert plan: {len(plan['buy_alerts'])} buy alerts ({', '.join(names) or 'none'}), "
+    print(f"Alert plan: {len(plan['buy_alerts'])} always-on alerts ({', '.join(names) or 'none'}), "
           f"{len(plan['sell_candidates'])} sell candidates")
 
 

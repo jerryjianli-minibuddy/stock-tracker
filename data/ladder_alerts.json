@@ -1,5 +1,5 @@
 {
-  "note": "Robinhood alert ids for the swing ladder, keyed SYMBOL:side:tier. Maintained by the scheduled 'Swing ladder alert sync' task — do not hand-edit. Only alerts listed here are ever changed by the sync.",
+  "note": "Robinhood alert ids for the swing ladder, keyed SYMBOL:side:tier. Maintained by the scheduled 'Swing ladder alert sync' task \u2014 do not hand-edit. Only alerts listed here are ever changed by the sync.",
   "last_sync": "2026-12-29T22:40:57Z",
   "alerts": {
     "NVDA:buy:1": {
@@ -63,6 +63,111 @@
       "symbol": "PLTR",
       "condition_type": "price_below",
       "threshold": "162.63",
+      "enabled": true
+    },
+    "SPCX:pinned-buy:1": {
+      "alert_id": "7592fe3b-8f29-4f54-b8be-32c414a3c3be",
+      "symbol": "SPCX",
+      "condition_type": "price_below",
+      "threshold": "135.00",
+      "enabled": true
+    },
+    "SPCX:pinned-buy:2": {
+      "alert_id": "f73fd504-bdab-4c5a-9180-3e057824199a",
+      "symbol": "SPCX",
+      "condition_type": "price_below",
+      "threshold": "131.00",
+      "enabled": true
+    },
+    "SPCX:pinned-exit:1": {
+      "alert_id": "cee3fcf7-430e-4554-b3f1-a0f2cb0ddd5c",
+      "symbol": "SPCX",
+      "condition_type": "price_below",
+      "threshold": "125.50",
+      "enabled": true
+    },
+    "SPCX:pinned-sell:1": {
+      "alert_id": "ebf9147e-e9d3-427a-82e4-6d6e9a42d8a2",
+      "symbol": "SPCX",
+      "condition_type": "price_above",
+      "threshold": "159.00",
+      "enabled": true
+    },
+    "SPCX:pinned-sell:2": {
+      "alert_id": "a9e7f495-2a61-4172-8068-dbf096d1435b",
+      "symbol": "SPCX",
+      "condition_type": "price_above",
+      "threshold": "166.00",
+      "enabled": true
+    },
+    "SPCX:pinned-sell:3": {
+      "alert_id": "18b0ad42-4b59-403c-8827-03d647929898",
+      "symbol": "SPCX",
+      "condition_type": "price_above",
+      "threshold": "171.00",
+      "enabled": true
+    },
+    "TSLA:pinned-sell:1": {
+      "alert_id": "c8062fe0-7d5a-46d1-ae4f-56f835be1fb4",
+      "symbol": "TSLA",
+      "condition_type": "price_above",
+      "threshold": "420.00",
+      "enabled": true
+    },
+    "TSLA:pinned-sell:2": {
+      "alert_id": "415050b4-386f-4142-bc9b-60efba4f66fb",
+      "symbol": "TSLA",
+      "condition_type": "price_above",
+      "threshold": "485.00",
+      "enabled": true
+    },
+    "TSLA:pinned-sell:3": {
+      "alert_id": "0377348e-12ec-4727-99c7-427f2a09732a",
+      "symbol": "TSLA",
+      "condition_type": "price_above",
+      "threshold": "580.00",
+      "enabled": true
+    },
+    "TSLA:pinned-exit:1": {
+      "alert_id": "0f06053b-0c5f-4ecc-80bb-fdb9ab62791a",
+      "symbol": "TSLA",
+      "condition_type": "price_below",
+      "threshold": "338.00",
+      "enabled": true
+    },
+    "TSLA:pinned-exit:2": {
+      "alert_id": "6454e1a9-90a5-4425-937f-604f66f5d049",
+      "symbol": "TSLA",
+      "condition_type": "price_below",
+      "threshold": "297.00",
+      "enabled": true
+    },
+    "NBIS:pinned-sell:1": {
+      "alert_id": "54549bb1-f2c3-43ce-9878-30f603b7a007",
+      "symbol": "NBIS",
+      "condition_type": "price_above",
+      "threshold": "113.00",
+      "enabled": true
+    },
+    "NBIS:pinned-sell:2": {
+      "alert_id": "073b6d12-13b3-44b9-8362-131fb98b1809",
+      "symbol": "NBIS",
+      "condition_type": "price_above",
+      "threshold": "158.00",
+      "enabled": true
+    },
+    "NBIS:pinned-sell:3": {
+      "alert_id": "42e378b2-be14-43eb-ab70-9c59bbe0bbc2",
+      "symbol": "NBIS",
+      "condition_type": "price_above",
+      "threshold": "215.00",
+      "enabled": true
+    },
+    "NBIS:pinned-exit:1": {
+      "alert_id": "a98b8977-2791-4258-8c30-934ee3e02133",
+      "symbol": "NBIS",
+      "condition_type": "price_below",
+      "threshold": "73.50",
       "enabled": true
     }
   }

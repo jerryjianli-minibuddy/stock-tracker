@@ -477,6 +477,8 @@ Rule of thumb: **plain stock metrics → sort only; framework concepts and macro
 
 **Alerts:** `scripts/alert_plan.py` (step 4 of both refresh workflows) writes `data/alert_plan.json`: `buy_alerts` for names with `pillars_passed` ≥ 4 AND `ladder_rr` ≥ 2.5, and `sell_candidates` for every name. A weekday scheduled Claude task ("Swing ladder alert sync") reconciles Robinhood price alerts with the plan — creates or moves alerts, pauses ones no longer in the plan (never deletes), turns sell alerts on only for tickers held in the Robinhood MCP account ••••5014 — and records alert ids in `data/ladder_alerts.json` (keyed `SYMBOL:side:tier`). Never touch alerts that aren't in that registry: the user has many manual Robinhood alerts.
 
+**Pinned alerts:** `data/pinned_alerts.json` (mirrored to `docs/data/`) holds fixed buy/sell/exit levels for SPCX, TSLA and NBIS. `alert_plan.py` appends them to `buy_alerts` so the sync always keeps them on, and skips the automatic ladder for those symbols. Keys are `SYMBOL:pinned-buy|sell|exit:n`. Pinned levels do not move with the daily refresh; change them in the file.
+
 ### 200-week moving average (vs 200WMA column)
 
 `refresh.py` fetches 5y of weekly bars and writes `wma_200` (null if < 200 weekly closes) and `pct_vs_200wma`. The 200WMA is also a support/resistance candidate in `_compute_limits`. Dashboard column **vs 200WMA** sits right after Above 200DMA, with a ⓘ glossary link (`wma-200`). Zones in `wmaZone()` (`docs/app.js`): below < −5%, at −5%…+10%, above +10%…+30%, extended > +30%. **★ = at zone AND `pillars_passed` ≥ 4** (`isWmaBuy`); the Eligibility filter option `wma_buy` shows only those. Change zones in `wmaZone`, the glossary entry and this section together.
