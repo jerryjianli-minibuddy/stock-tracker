@@ -519,6 +519,13 @@
       "condition_type": "price_below",
       "threshold": "64.57",
       "enabled": true
+    },
+    "TSLA:buy:3": {
+      "alert_id": "1cfbca45-85da-4930-a44f-9b7336c389a0",
+      "symbol": "TSLA",
+      "condition_type": "price_below",
+      "threshold": "334.89",
+      "enabled": true
     }
   }
 }
