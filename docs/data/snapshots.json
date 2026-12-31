@@ -1,14 +1,14 @@
 {
-  "last_updated": "2026-12-30T17:44:36Z",
+  "last_updated": "2026-12-31T02:03:13Z",
   "data": {
     "NVDA": {
-      "price": 136.9199981689453,
-      "market_cap": 3286319759360.0,
-      "pe_forward": 8.228654,
-      "pe_trailing": 14.70784,
-      "ps_ratio": 9.082386,
-      "ev_to_sales": 9.189,
-      "ev_to_ebitda": 13.666,
+      "price": 140.11000061035156,
+      "market_cap": 3280079945728.0,
+      "pe_forward": 8.21303,
+      "pe_trailing": 14.6799135,
+      "ps_ratio": 9.065803,
+      "ev_to_sales": 8.961,
+      "ev_to_ebitda": 13.326,
       "peg_ratio": 0.16,
       "rev_growth_yoy": 1.032136968038452,
       "eps_growth_yoy": 1.076923076923077,
@@ -24,57 +24,58 @@
       "current_ratio": 4.084,
       "interest_coverage": 401.91293532338307,
       "cash_runway_quarters": null,
-      "dma_50": 162.61880157470702,
-      "dma_150": 197.2106671142578,
-      "dma_200": 197.4299003601074,
-      "wma_200": 127.66767539978028,
-      "pct_vs_200wma": 0.07247192948561322,
+      "dma_50": 164.22220153808593,
+      "dma_150": 197.7152005004883,
+      "dma_200": 197.6614003753662,
+      "wma_200": 127.66642539978028,
+      "pct_vs_200wma": 0.09746944172365539,
       "high_52w": 243.3699951171875,
       "low_52w": 118.25,
-      "volume_avg_30d": 295564225.5,
-      "rs_proxy": -0.29709834423243875,
-      "atr_14": 6.3493,
-      "buy_limit": 122.91,
+      "volume_avg_30d": 304147666.6666667,
+      "rs_proxy": -0.287039829551181,
+      "atr_14": 6.4814,
+      "buy_limit": 122.88,
       "buy_limit_basis": "200-week avg + swing low $124.50 (2 levels) \u2212 \u00bc ATR",
-      "sell_limit": 144.34,
+      "sell_limit": 144.31,
       "sell_limit_basis": "swing high $145.93 \u2212 \u00bc ATR",
       "buy_ladder": [
         {
-          "price": 122.91,
+          "price": 122.88,
           "basis": "200-week avg + swing low $124.50 (2 levels) \u2212 \u00bc ATR"
         },
         {
-          "price": 116.66,
+          "price": 116.63,
           "basis": "52w low + swing low $118.25 (2 levels) \u2212 \u00bc ATR"
         },
         {
-          "price": 110.31,
+          "price": 110.15,
           "basis": "1 ATR step"
         }
       ],
       "sell_ladder": [
         {
-          "price": 144.34,
+          "price": 144.31,
           "basis": "swing high $145.93 \u2212 \u00bc ATR"
         },
         {
-          "price": 161.03,
-          "basis": "50-day avg $162.62 \u2212 \u00bc ATR"
+          "price": 162.6,
+          "basis": "50-day avg $164.22 \u2212 \u00bc ATR"
         },
         {
-          "price": 169.91,
+          "price": 169.88,
           "basis": "swing high $171.50 \u2212 \u00bc ATR"
         }
       ],
-      "ladder_stop": 103.96,
-      "ladder_avg_buy": 116.63,
-      "ladder_rr": 2.19,
-      "ratio_vs_spy": 0.187326,
-      "ratio_sma_52w": 0.267703,
-      "mansfield_rs": -30.02,
+      "ladder_stop": 103.67,
+      "ladder_avg_buy": 116.55,
+      "ladder_rr": 2.15,
+      "ratio_vs_spy": 0.190297,
+      "ratio_sma_52w": 0.268004,
+      "mansfield_rs": -28.99,
       "ratio_above_sma": false,
-      "ratio_slope_30d": -11.74,
+      "ratio_slope_30d": -9.82,
       "ratio_history_90d": [
+        0.280416,
         0.273069,
         0.278166,
         0.273679,
@@ -163,19 +164,18 @@
         0.191724,
         0.191603,
         0.192058,
-        0.190297,
-        0.187326
+        0.190297
       ],
-      "fetched_at": "2026-12-30T17:44:19Z"
+      "fetched_at": "2026-12-31T02:03:01Z"
     },
     "PLTR": {
-      "price": 211.5500030517578,
-      "market_cap": 509656956928.0,
-      "pe_forward": 82.386856,
-      "pe_trailing": 148.95775,
-      "ps_ratio": 69.92848,
-      "ev_to_sales": 67.538,
-      "ev_to_ebitda": 146.704,
+      "price": 208.52999877929688,
+      "market_cap": 513030225920.0,
+      "pe_forward": 82.97255,
+      "pe_trailing": 140.07895,
+      "ps_ratio": 70.39132,
+      "ev_to_sales": 68.989,
+      "ev_to_ebitda": 149.856,
       "peg_ratio": 1.41,
       "rev_growth_yoy": 0.9587051643733088,
       "eps_growth_yoy": 1.4445067918553294,
@@ -191,24 +191,24 @@
       "current_ratio": 7.102,
       "interest_coverage": null,
       "cash_runway_quarters": null,
-      "dma_50": 181.5033999633789,
-      "dma_150": 165.70513280232748,
-      "dma_200": 159.76702449798583,
-      "wma_200": 89.43515040636062,
-      "pct_vs_200wma": 1.36540109890297,
-      "high_52w": 216.17999267578125,
+      "dma_50": 181.15539978027343,
+      "dma_150": 165.178199412028,
+      "dma_200": 159.47287448883057,
+      "wma_200": 89.44215037584304,
+      "pct_vs_200wma": 1.3314510876922927,
+      "high_52w": 212.94000244140625,
       "low_52w": 106.37000274658203,
-      "volume_avg_30d": 19397942.033333335,
-      "rs_proxy": 0.8315864209911333,
-      "atr_14": 7.2146,
-      "buy_limit": 179.7,
-      "buy_limit_basis": "50-day avg + swing low $181.50 (2 levels) \u2212 \u00bc ATR",
-      "sell_limit": 214.38,
-      "sell_limit_basis": "52w high $216.18 \u2212 \u00bc ATR",
+      "volume_avg_30d": 19618226.666666668,
+      "rs_proxy": 0.8000742107609133,
+      "atr_14": 7.2154,
+      "buy_limit": 179.35,
+      "buy_limit_basis": "50-day avg + swing low $181.16 (2 levels) \u2212 \u00bc ATR",
+      "sell_limit": 211.14,
+      "sell_limit_basis": "52w high + swing high $212.94 (2 levels) \u2212 \u00bc ATR",
       "buy_ladder": [
         {
-          "price": 179.7,
-          "basis": "50-day avg + swing low $181.50 (2 levels) \u2212 \u00bc ATR"
+          "price": 179.35,
+          "basis": "50-day avg + swing low $181.16 (2 levels) \u2212 \u00bc ATR"
         },
         {
           "price": 171.31,
@@ -221,27 +221,28 @@
       ],
       "sell_ladder": [
         {
-          "price": 214.38,
-          "basis": "52w high $216.18 \u2212 \u00bc ATR"
+          "price": 211.14,
+          "basis": "52w high + swing high $212.94 (2 levels) \u2212 \u00bc ATR"
         },
         {
-          "price": 225.2,
+          "price": 221.96,
           "basis": "1.5 ATR step"
         },
         {
-          "price": 236.02,
+          "price": 232.78,
           "basis": "1.5 ATR step"
         }
       ],
-      "ladder_stop": 155.54,
-      "ladder_avg_buy": 171.25,
-      "ladder_rr": 2.74,
-      "ratio_vs_spy": 0.28943,
-      "ratio_sma_52w": 0.21814,
-      "mansfield_rs": 32.68,
+      "ladder_stop": 155.53,
+      "ladder_avg_buy": 171.14,
+      "ladder_rr": 2.56,
+      "ratio_vs_spy": 0.283225,
+      "ratio_sma_52w": 0.217674,
+      "mansfield_rs": 30.11,
       "ratio_above_sma": true,
-      "ratio_slope_30d": 35.4,
+      "ratio_slope_30d": 30.66,
       "ratio_history_90d": [
+        0.234995,
         0.230382,
         0.225523,
         0.231699,
@@ -330,19 +331,18 @@
         0.282978,
         0.28121,
         0.280024,
-        0.283225,
-        0.28943
+        0.283225
       ],
-      "fetched_at": "2026-12-30T17:44:21Z"
+      "fetched_at": "2026-12-31T02:03:02Z"
     },
     "MRVL": {
-      "price": 158.3917999267578,
-      "market_cap": 142439972864.0,
-      "pe_forward": 18.304123,
-      "pe_trailing": 98.99487,
-      "ps_ratio": 13.525778,
-      "ev_to_sales": 13.442,
-      "ev_to_ebitda": 44.879,
+      "price": 159.6199951171875,
+      "market_cap": 142051655680.0,
+      "pe_forward": 18.227789,
+      "pe_trailing": 98.725006,
+      "ps_ratio": 13.488904,
+      "ev_to_sales": 13.303,
+      "ev_to_ebitda": 44.417,
       "peg_ratio": 18.37,
       "rev_growth_yoy": 0.5209448059773439,
       "eps_growth_yoy": -0.6590909090909092,
@@ -358,57 +358,58 @@
       "current_ratio": 3.02,
       "interest_coverage": 3.1442183878444503,
       "cash_runway_quarters": null,
-      "dma_50": 167.25083526611328,
-      "dma_150": 216.51721171061197,
-      "dma_200": 197.90040878295898,
-      "wma_200": 97.5213088798523,
-      "pct_vs_200wma": 0.6241763133214184,
+      "dma_50": 168.82479919433592,
+      "dma_150": 216.78593302408854,
+      "dma_200": 197.56634979248048,
+      "wma_200": 97.51914991378784,
+      "pct_vs_200wma": 0.6368066708774649,
       "high_52w": 329.8800048828125,
       "low_52w": 70.69000244140625,
-      "volume_avg_30d": 25118499.566666666,
-      "rs_proxy": -0.44967806551490497,
-      "atr_14": 9.1311,
-      "buy_limit": 136.69,
+      "volume_avg_30d": 25750556.666666668,
+      "rs_proxy": -0.4514394069813653,
+      "atr_14": 9.4443,
+      "buy_limit": 136.61,
       "buy_limit_basis": "swing low $138.97 \u2212 \u00bc ATR",
-      "sell_limit": 163.48,
+      "sell_limit": 163.4,
       "sell_limit_basis": "50-day avg + swing high $165.76 (2 levels) \u2212 \u00bc ATR",
       "buy_ladder": [
         {
-          "price": 136.69,
+          "price": 136.61,
           "basis": "swing low $138.97 \u2212 \u00bc ATR"
         },
         {
-          "price": 130.26,
+          "price": 130.18,
           "basis": "swing low $132.54 \u2212 \u00bc ATR"
         },
         {
-          "price": 115.52,
+          "price": 115.44,
           "basis": "swing low $117.80 \u2212 \u00bc ATR"
         }
       ],
       "sell_ladder": [
         {
-          "price": 163.48,
+          "price": 163.4,
           "basis": "50-day avg + swing high $165.76 (2 levels) \u2212 \u00bc ATR"
         },
         {
-          "price": 172.25,
+          "price": 172.17,
           "basis": "swing high $174.53 \u2212 \u00bc ATR"
         },
         {
-          "price": 195.62,
-          "basis": "200-day avg $197.90 \u2212 \u00bc ATR"
+          "price": 195.21,
+          "basis": "200-day avg $197.57 \u2212 \u00bc ATR"
         }
       ],
-      "ladder_stop": 106.39,
-      "ladder_avg_buy": 127.49,
-      "ladder_rr": 1.71,
-      "ratio_vs_spy": 0.216702,
-      "ratio_sma_52w": 0.235844,
-      "mansfield_rs": -8.12,
+      "ladder_stop": 106.0,
+      "ladder_avg_buy": 127.41,
+      "ladder_rr": 1.68,
+      "ratio_vs_spy": 0.216795,
+      "ratio_sma_52w": 0.236359,
+      "mansfield_rs": -8.28,
       "ratio_above_sma": false,
-      "ratio_slope_30d": 6.71,
+      "ratio_slope_30d": 10.36,
       "ratio_history_90d": [
+        0.309565,
         0.300326,
         0.313849,
         0.319954,
@@ -497,19 +498,18 @@
         0.224089,
         0.216973,
         0.219218,
-        0.216795,
-        0.216702
+        0.216795
       ],
-      "fetched_at": "2026-12-30T17:44:22Z"
+      "fetched_at": "2026-12-31T02:03:03Z"
     },
     "AAOI": {
-      "price": 29.719999313354492,
-      "market_cap": 2697729024.0,
-      "pe_forward": 8.499515,
+      "price": 30.81999969482422,
+      "market_cap": 2732222208.0,
+      "pe_forward": 8.608191,
       "pe_trailing": null,
-      "ps_ratio": 3.6103737,
-      "ev_to_sales": 3.402,
-      "ev_to_ebitda": -317.555,
+      "ps_ratio": 3.656536,
+      "ev_to_sales": 3.315,
+      "ev_to_ebitda": -309.392,
       "peg_ratio": null,
       "rev_growth_yoy": 1.2749304560397876,
       "eps_growth_yoy": 1.25,
@@ -525,57 +525,58 @@
       "current_ratio": 2.338,
       "interest_coverage": -10.7284046692607,
       "cash_runway_quarters": 2.739527570599355,
-      "dma_50": 47.03810028076172,
-      "dma_150": 98.36736694335937,
-      "dma_200": 110.02657524108886,
-      "wma_200": 38.032350252270696,
-      "pct_vs_200wma": -0.21856001229952704,
+      "dma_50": 48.007700233459474,
+      "dma_150": 99.36810029347738,
+      "dma_200": 110.34832524299621,
+      "wma_200": 38.034300258755685,
+      "pct_vs_200wma": -0.18967880347084073,
       "high_52w": 233.6699981689453,
-      "low_52w": 29.6299991607666,
-      "volume_avg_30d": 10378784.433333334,
-      "rs_proxy": -0.7808639694269639,
-      "atr_14": 2.7411,
-      "buy_limit": 26.98,
+      "low_52w": 30.059999465942383,
+      "volume_avg_30d": 10578686.666666666,
+      "rs_proxy": -0.7792563883851473,
+      "atr_14": 2.8047,
+      "buy_limit": 28.02,
       "buy_limit_basis": "no support below \u2014 1 ATR step",
-      "sell_limit": 37.35,
+      "sell_limit": 37.33,
       "sell_limit_basis": "200-week avg $38.03 \u2212 \u00bc ATR",
       "buy_ladder": [
         {
-          "price": 26.98,
+          "price": 28.02,
           "basis": "no support below \u2014 1 ATR step"
         },
         {
-          "price": 24.24,
+          "price": 25.22,
           "basis": "1 ATR step"
         },
         {
-          "price": 21.5,
+          "price": 22.42,
           "basis": "1 ATR step"
         }
       ],
       "sell_ladder": [
         {
-          "price": 37.35,
+          "price": 37.33,
           "basis": "200-week avg $38.03 \u2212 \u00bc ATR"
         },
         {
-          "price": 45.27,
-          "basis": "50-day avg + swing high $45.96 (2 levels) \u2212 \u00bc ATR"
+          "price": 45.26,
+          "basis": "swing high $45.96 \u2212 \u00bc ATR"
         },
         {
-          "price": 82.62,
-          "basis": "swing high $83.31 \u2212 \u00bc ATR"
+          "price": 47.31,
+          "basis": "50-day avg $48.01 \u2212 \u00bc ATR"
         }
       ],
-      "ladder_stop": 18.76,
-      "ladder_avg_buy": 24.24,
-      "ladder_rr": 2.39,
-      "ratio_vs_spy": 0.040661,
-      "ratio_sma_52w": 0.135222,
-      "mansfield_rs": -69.93,
+      "ladder_stop": 19.62,
+      "ladder_avg_buy": 25.22,
+      "ladder_rr": 2.16,
+      "ratio_vs_spy": 0.04186,
+      "ratio_sma_52w": 0.135931,
+      "mansfield_rs": -69.21,
       "ratio_above_sma": false,
-      "ratio_slope_30d": -34.14,
+      "ratio_slope_30d": -31.41,
       "ratio_history_90d": [
+        0.16301,
         0.140975,
         0.147733,
         0.148496,
@@ -664,19 +665,18 @@
         0.044034,
         0.043486,
         0.043123,
-        0.04186,
-        0.040661
+        0.04186
       ],
-      "fetched_at": "2026-12-30T17:44:24Z"
+      "fetched_at": "2026-12-31T02:03:04Z"
     },
     "INTC": {
-      "price": 56.68000030517578,
-      "market_cap": 301254180864.0,
-      "pe_forward": 31.594027,
+      "price": 57.5,
+      "market_cap": 300669534208.0,
+      "pe_forward": 31.532711,
       "pe_trailing": null,
-      "ps_ratio": 5.029957,
-      "ev_to_sales": 5.316,
-      "ev_to_ebitda": 16.639,
+      "ps_ratio": 5.0201955,
+      "ev_to_sales": 5.233,
+      "ev_to_ebitda": 16.38,
       "peg_ratio": null,
       "rev_growth_yoy": 0.2094777704533802,
       "eps_growth_yoy": -0.33333333333333337,
@@ -692,57 +692,58 @@
       "current_ratio": 2.208,
       "interest_coverage": 5.055369127516778,
       "cash_runway_quarters": null,
-      "dma_50": 62.79499992370606,
-      "dma_150": 92.14066663106283,
-      "dma_200": 88.9855499458313,
-      "wma_200": 43.44500001907349,
-      "pct_vs_200wma": 0.30463805455844817,
+      "dma_50": 63.501999893188476,
+      "dma_150": 92.5745999399821,
+      "dma_200": 88.93094993591309,
+      "wma_200": 43.444450016021726,
+      "pct_vs_200wma": 0.32352924202734246,
       "high_52w": 142.35000610351562,
-      "low_52w": 36.81999969482422,
-      "volume_avg_30d": 98595631.76666667,
-      "rs_proxy": -0.575460470438709,
-      "atr_14": 2.9183,
-      "buy_limit": 50.55,
+      "low_52w": 36.869998931884766,
+      "volume_avg_30d": 101297643.33333333,
+      "rs_proxy": -0.5754721329024367,
+      "atr_14": 3.0229,
+      "buy_limit": 50.52,
       "buy_limit_basis": "swing low $51.28 \u2212 \u00bc ATR",
-      "sell_limit": 58.59,
+      "sell_limit": 58.56,
       "sell_limit_basis": "swing high $59.32 \u2212 \u00bc ATR",
       "buy_ladder": [
         {
-          "price": 50.55,
+          "price": 50.52,
           "basis": "swing low $51.28 \u2212 \u00bc ATR"
         },
         {
-          "price": 48.43,
+          "price": 48.4,
           "basis": "swing low $49.16 \u2212 \u00bc ATR"
         },
         {
-          "price": 42.72,
-          "basis": "200-week avg $43.45 \u2212 \u00bc ATR"
+          "price": 42.69,
+          "basis": "200-week avg $43.44 \u2212 \u00bc ATR"
         }
       ],
       "sell_ladder": [
         {
-          "price": 58.59,
+          "price": 58.56,
           "basis": "swing high $59.32 \u2212 \u00bc ATR"
         },
         {
-          "price": 62.07,
-          "basis": "50-day avg + swing high $62.79 (2 levels) \u2212 \u00bc ATR"
+          "price": 62.75,
+          "basis": "50-day avg + swing high $63.50 (2 levels) \u2212 \u00bc ATR"
         },
         {
-          "price": 88.26,
-          "basis": "200-day avg $88.99 \u2212 \u00bc ATR"
+          "price": 88.18,
+          "basis": "200-day avg $88.93 \u2212 \u00bc ATR"
         }
       ],
-      "ladder_stop": 39.8,
-      "ladder_avg_buy": 47.23,
-      "ladder_rr": 1.53,
-      "ratio_vs_spy": 0.077546,
-      "ratio_sma_52w": 0.108809,
-      "mansfield_rs": -28.73,
+      "ladder_stop": 39.67,
+      "ladder_avg_buy": 47.2,
+      "ladder_rr": 1.51,
+      "ratio_vs_spy": 0.078096,
+      "ratio_sma_52w": 0.109152,
+      "mansfield_rs": -28.45,
       "ratio_above_sma": false,
-      "ratio_slope_30d": 2.95,
+      "ratio_slope_30d": 4.18,
       "ratio_history_90d": [
+        0.117628,
         0.114294,
         0.114217,
         0.115184,
@@ -831,19 +832,18 @@
         0.078972,
         0.077098,
         0.079125,
-        0.078096,
-        0.077546
+        0.078096
       ],
-      "fetched_at": "2026-12-30T17:44:26Z"
+      "fetched_at": "2026-12-31T02:03:05Z"
     },
     "TEM": {
-      "price": 64.98999786376953,
-      "market_cap": 12995466240.0,
-      "pe_forward": 6988.172,
+      "price": 64.83999633789062,
+      "market_cap": 12947476480.0,
+      "pe_forward": 6962.3657,
       "pe_trailing": null,
-      "ps_ratio": 8.609975,
-      "ev_to_sales": 8.362,
-      "ev_to_ebitda": -63.087,
+      "ps_ratio": 8.57818,
+      "ev_to_sales": 8.351,
+      "ev_to_ebitda": -63.005,
       "peg_ratio": null,
       "rev_growth_yoy": 0.2313872282364769,
       "eps_growth_yoy": 0.8260869565217391,
@@ -859,57 +859,58 @@
       "current_ratio": 2.605,
       "interest_coverage": -5.983587565167021,
       "cash_runway_quarters": 16.925332749108726,
-      "dma_50": 66.16210021972657,
-      "dma_150": 61.78770006815592,
-      "dma_200": 58.59719997406006,
+      "dma_50": 66.14910018920898,
+      "dma_150": 61.66890007019043,
+      "dma_200": 58.526649990081786,
       "wma_200": null,
       "pct_vs_200wma": null,
       "high_52w": 89.08999633789062,
       "low_52w": 40.77000045776367,
-      "volume_avg_30d": 4735180.6,
-      "rs_proxy": 0.14048076493025613,
-      "atr_14": 3.9516,
-      "buy_limit": 60.52,
+      "volume_avg_30d": 4864553.333333333,
+      "rs_proxy": 0.13200708311099807,
+      "atr_14": 3.9809,
+      "buy_limit": 60.51,
       "buy_limit_basis": "swing low $61.51 \u2212 \u00bc ATR",
-      "sell_limit": 66.01,
+      "sell_limit": 66.0,
       "sell_limit_basis": "swing high $67.00 \u2212 \u00bc ATR",
       "buy_ladder": [
         {
-          "price": 60.52,
+          "price": 60.51,
           "basis": "swing low $61.51 \u2212 \u00bc ATR"
         },
         {
-          "price": 56.73,
+          "price": 56.72,
           "basis": "200-day avg + swing low $57.72 (2 levels) \u2212 \u00bc ATR"
         },
         {
-          "price": 52.02,
+          "price": 52.01,
           "basis": "swing low $53.01 \u2212 \u00bc ATR"
         }
       ],
       "sell_ladder": [
         {
-          "price": 66.01,
+          "price": 66.0,
           "basis": "swing high $67.00 \u2212 \u00bc ATR"
         },
         {
-          "price": 71.97,
+          "price": 71.96,
           "basis": "swing high $72.96 \u2212 \u00bc ATR"
         },
         {
-          "price": 84.76,
+          "price": 84.75,
           "basis": "swing high $85.75 \u2212 \u00bc ATR"
         }
       ],
-      "ladder_stop": 48.07,
-      "ladder_avg_buy": 56.42,
-      "ladder_rr": 1.15,
-      "ratio_vs_spy": 0.088915,
-      "ratio_sma_52w": 0.080611,
-      "mansfield_rs": 10.3,
+      "ladder_stop": 48.03,
+      "ladder_avg_buy": 56.41,
+      "ladder_rr": 1.14,
+      "ratio_vs_spy": 0.088066,
+      "ratio_sma_52w": 0.080549,
+      "mansfield_rs": 9.33,
       "ratio_above_sma": true,
-      "ratio_slope_30d": 2.67,
+      "ratio_slope_30d": 0.62,
       "ratio_history_90d": [
+        0.09493,
         0.08667,
         0.089736,
         0.08939,
@@ -998,19 +999,18 @@
         0.091471,
         0.089932,
         0.089076,
-        0.088066,
-        0.088915
+        0.088066
       ],
-      "fetched_at": "2026-12-30T17:44:27Z"
+      "fetched_at": "2026-12-31T02:03:06Z"
     },
     "TSLA": {
-      "price": 384.0400085449219,
-      "market_cap": 1518017183744.0,
-      "pe_forward": 177.77078,
-      "pe_trailing": 422.02197,
-      "ps_ratio": 14.65692,
-      "ev_to_sales": 14.39,
-      "ev_to_ebitda": 145.718,
+      "price": 384.239990234375,
+      "market_cap": 1531851833344.0,
+      "pe_forward": 179.00314,
+      "pe_trailing": 430.6,
+      "ps_ratio": 14.790498,
+      "ev_to_sales": 14.516,
+      "ev_to_ebitda": 146.994,
       "peg_ratio": 37.88,
       "rev_growth_yoy": -0.0017440825769709913,
       "eps_growth_yoy": -0.4358974358974359,
@@ -1026,57 +1026,58 @@
       "current_ratio": 1.739,
       "interest_coverage": 10.425287356321839,
       "cash_runway_quarters": null,
-      "dma_50": 384.34639831542967,
-      "dma_150": 375.01306518554685,
-      "dma_200": 378.7793489074707,
-      "wma_200": 303.78374977111815,
-      "pct_vs_200wma": 0.26418878177082133,
-      "high_52w": 463.1199951171875,
+      "dma_50": 384.0267980957031,
+      "dma_150": 375.38853169759113,
+      "dma_200": 378.8369488525391,
+      "wma_200": 303.80124977111814,
+      "pct_vs_200wma": 0.26477422500354714,
+      "high_52w": 458.3399963378906,
       "low_52w": 297.3800048828125,
-      "volume_avg_30d": 31850587.833333332,
-      "rs_proxy": -0.0683138518094921,
-      "atr_14": 13.0536,
-      "buy_limit": 346.07,
+      "volume_avg_30d": 32534496.666666668,
+      "rs_proxy": -0.07372270771672328,
+      "atr_14": 13.7229,
+      "buy_limit": 345.9,
       "buy_limit_basis": "swing low $349.33 \u2212 \u00bc ATR",
-      "sell_limit": 401.14,
+      "sell_limit": 400.97,
       "sell_limit_basis": "swing high $404.40 \u2212 \u00bc ATR",
       "buy_ladder": [
         {
-          "price": 346.07,
+          "price": 345.9,
           "basis": "swing low $349.33 \u2212 \u00bc ATR"
         },
         {
-          "price": 340.34,
+          "price": 340.17,
           "basis": "swing low $343.60 \u2212 \u00bc ATR"
         },
         {
-          "price": 334.89,
+          "price": 334.72,
           "basis": "swing low $338.15 \u2212 \u00bc ATR"
         }
       ],
       "sell_ladder": [
         {
-          "price": 401.14,
+          "price": 400.97,
           "basis": "swing high $404.40 \u2212 \u00bc ATR"
         },
         {
-          "price": 410.97,
+          "price": 410.8,
           "basis": "swing high $414.23 \u2212 \u00bc ATR"
         },
         {
-          "price": 427.24,
+          "price": 427.07,
           "basis": "swing high $430.50 \u2212 \u00bc ATR"
         }
       ],
-      "ladder_stop": 321.84,
-      "ladder_avg_buy": 340.43,
-      "ladder_rr": 3.26,
-      "ratio_vs_spy": 0.52542,
-      "ratio_sma_52w": 0.534683,
-      "mansfield_rs": -1.73,
+      "ladder_stop": 321.0,
+      "ladder_avg_buy": 340.26,
+      "ladder_rr": 3.15,
+      "ratio_vs_spy": 0.521874,
+      "ratio_sma_52w": 0.534213,
+      "mansfield_rs": -2.31,
       "ratio_above_sma": false,
-      "ratio_slope_30d": 1.24,
+      "ratio_slope_30d": 1.69,
       "ratio_history_90d": [
+        0.473881,
         0.457058,
         0.457299,
         0.451415,
@@ -1165,19 +1166,18 @@
         0.53649,
         0.531619,
         0.522394,
-        0.521874,
-        0.52542
+        0.521874
       ],
-      "fetched_at": "2026-12-30T17:44:28Z"
+      "fetched_at": "2026-12-31T02:03:07Z"
     },
     "MU": {
-      "price": 700.2409057617188,
-      "market_cap": 791673372672.0,
-      "pe_forward": 3.373168,
-      "pe_trailing": 6.3159842,
-      "ps_ratio": 4.3223524,
-      "ev_to_sales": 4.014,
-      "ev_to_ebitda": 4.718,
+      "price": 712.3499755859375,
+      "market_cap": 789446000640.0,
+      "pe_forward": 3.3636773,
+      "pe_trailing": 6.2982135,
+      "ps_ratio": 4.310191,
+      "ev_to_sales": 3.927,
+      "ev_to_ebitda": 4.615,
       "peg_ratio": 0.08,
       "rev_growth_yoy": 3.662684160375284,
       "eps_growth_yoy": 7.9543478260869565,
@@ -1193,57 +1193,58 @@
       "current_ratio": 4.108,
       "interest_coverage": 2912.625,
       "cash_runway_quarters": null,
-      "dma_50": 765.1184204101562,
-      "dma_150": 906.5761413574219,
-      "dma_200": 814.4663063049317,
-      "wma_200": 268.7648006057739,
-      "pct_vs_200wma": 1.605404071453676,
+      "dma_50": 769.2116027832031,
+      "dma_150": 908.0972684733073,
+      "dma_200": 813.1741017150879,
+      "wma_200": 268.75495044708254,
+      "pct_vs_200wma": 1.650555736372187,
       "high_52w": 1255.0,
       "low_52w": 284.17999267578125,
-      "volume_avg_30d": 37367299.36666667,
-      "rs_proxy": -0.37474834003704666,
-      "atr_14": 49.5429,
-      "buy_limit": 637.61,
+      "volume_avg_30d": 37806636.666666664,
+      "rs_proxy": -0.3701421720940904,
+      "atr_14": 53.4271,
+      "buy_limit": 636.64,
       "buy_limit_basis": "swing low $650.00 \u2212 \u00bc ATR",
-      "sell_limit": 752.73,
-      "sell_limit_basis": "50-day avg $765.12 \u2212 \u00bc ATR",
+      "sell_limit": 755.85,
+      "sell_limit_basis": "50-day avg $769.21 \u2212 \u00bc ATR",
       "buy_ladder": [
         {
-          "price": 637.61,
+          "price": 636.64,
           "basis": "swing low $650.00 \u2212 \u00bc ATR"
         },
         {
-          "price": 535.74,
+          "price": 534.77,
           "basis": "swing low $548.13 \u2212 \u00bc ATR"
         },
         {
-          "price": 256.38,
-          "basis": "200-week avg + 52w low $268.76 (2 levels) \u2212 \u00bc ATR"
+          "price": 255.4,
+          "basis": "200-week avg + 52w low $268.75 (2 levels) \u2212 \u00bc ATR"
         }
       ],
       "sell_ladder": [
         {
-          "price": 752.73,
-          "basis": "50-day avg $765.12 \u2212 \u00bc ATR"
+          "price": 755.85,
+          "basis": "50-day avg $769.21 \u2212 \u00bc ATR"
         },
         {
-          "price": 802.08,
-          "basis": "200-day avg $814.47 \u2212 \u00bc ATR"
+          "price": 799.82,
+          "basis": "200-day avg $813.17 \u2212 \u00bc ATR"
         },
         {
-          "price": 864.61,
+          "price": 863.64,
           "basis": "swing high $877.00 \u2212 \u00bc ATR"
         }
       ],
-      "ladder_stop": 206.84,
-      "ladder_avg_buy": 476.58,
+      "ladder_stop": 201.97,
+      "ladder_avg_buy": 475.6,
       "ladder_rr": 1.02,
-      "ratio_vs_spy": 0.958027,
-      "ratio_sma_52w": 0.98499,
-      "mansfield_rs": -2.74,
+      "ratio_vs_spy": 0.967512,
+      "ratio_sma_52w": 0.987334,
+      "mansfield_rs": -2.01,
       "ratio_above_sma": false,
-      "ratio_slope_30d": -1.51,
+      "ratio_slope_30d": -0.43,
       "ratio_history_90d": [
+        1.262576,
         1.19249,
         1.21812,
         1.224937,
@@ -1332,19 +1333,18 @@
         1.04982,
         1.026965,
         1.010398,
-        0.967512,
-        0.958027
+        0.967512
       ],
-      "fetched_at": "2026-12-30T17:44:30Z"
+      "fetched_at": "2026-12-31T02:03:08Z"
     },
     "NOK": {
-      "price": 8.25,
-      "market_cap": 46686220288.0,
-      "pe_forward": 17.16497,
-      "pe_trailing": 51.5625,
-      "ps_ratio": 2.239362,
-      "ev_to_sales": 2.163,
-      "ev_to_ebitda": 16.368,
+      "price": 8.239999771118164,
+      "market_cap": 46742810624.0,
+      "pe_forward": 17.185778,
+      "pe_trailing": 51.625004,
+      "ps_ratio": 2.2420764,
+      "ev_to_sales": 2.168,
+      "ev_to_ebitda": 16.409,
       "peg_ratio": 11.95,
       "rev_growth_yoy": 0.09659574468085107,
       "eps_growth_yoy": 1.9999999999999996,
@@ -1360,24 +1360,24 @@
       "current_ratio": 1.461,
       "interest_coverage": null,
       "cash_runway_quarters": null,
-      "dma_50": 8.06060001373291,
-      "dma_150": 10.209133332570394,
-      "dma_200": 10.432300004959107,
-      "wma_200": 5.776000012159347,
-      "pct_vs_200wma": 0.42832409671615507,
+      "dma_50": 8.077200012207031,
+      "dma_150": 10.258666667938233,
+      "dma_200": 10.434300003051758,
+      "wma_200": 5.776050013303757,
+      "pct_vs_200wma": 0.42658040566464717,
       "high_52w": 17.450000762939453,
       "low_52w": 6.059999942779541,
-      "volume_avg_30d": 51667174.93333333,
-      "rs_proxy": -0.36015546392397896,
-      "atr_14": 0.2443,
-      "buy_limit": 8.0,
-      "buy_limit_basis": "50-day avg $8.06 \u2212 \u00bc ATR",
+      "volume_avg_30d": 53291206.666666664,
+      "rs_proxy": -0.36679281676288716,
+      "atr_14": 0.2586,
+      "buy_limit": 8.01,
+      "buy_limit_basis": "50-day avg $8.08 \u2212 \u00bc ATR",
       "sell_limit": 8.33,
       "sell_limit_basis": "swing high $8.39 \u2212 \u00bc ATR",
       "buy_ladder": [
         {
-          "price": 8.0,
-          "basis": "50-day avg $8.06 \u2212 \u00bc ATR"
+          "price": 8.01,
+          "basis": "50-day avg $8.08 \u2212 \u00bc ATR"
         },
         {
           "price": 7.72,
@@ -1402,15 +1402,16 @@
           "basis": "swing high $10.17 \u2212 \u00bc ATR"
         }
       ],
-      "ladder_stop": 7.06,
-      "ladder_avg_buy": 7.67,
-      "ladder_rr": 1.07,
-      "ratio_vs_spy": 0.011287,
-      "ratio_sma_52w": 0.013355,
-      "mansfield_rs": -15.48,
+      "ladder_stop": 7.04,
+      "ladder_avg_buy": 7.68,
+      "ladder_rr": 1.03,
+      "ratio_vs_spy": 0.011192,
+      "ratio_sma_52w": 0.013379,
+      "mansfield_rs": -16.35,
       "ratio_above_sma": false,
-      "ratio_slope_30d": 8.92,
+      "ratio_slope_30d": 7.69,
       "ratio_history_90d": [
+        0.013334,
         0.013046,
         0.013513,
         0.013589,
@@ -1499,19 +1500,18 @@
         0.011288,
         0.011186,
         0.011143,
-        0.011192,
-        0.011287
+        0.011192
       ],
-      "fetched_at": "2026-12-30T17:44:32Z"
+      "fetched_at": "2026-12-31T02:03:10Z"
     },
     "SPCX": {
-      "price": 150.13999938964844,
-      "market_cap": 2038926540800.0,
-      "pe_forward": 45.102535,
-      "pe_trailing": 652.73956,
-      "ps_ratio": 63.635147,
-      "ev_to_sales": 63.903,
-      "ev_to_ebitda": 174.475,
+      "price": 154.5,
+      "market_cap": 2050740715520.0,
+      "pe_forward": 55.062664,
+      "pe_trailing": 629.1667,
+      "ps_ratio": 63.99965,
+      "ev_to_sales": 62.419,
+      "ev_to_ebitda": 170.425,
       "peg_ratio": null,
       "rev_growth_yoy": 1.6138809182209468,
       "eps_growth_yoy": 1.9636616941723246,
@@ -1527,57 +1527,58 @@
       "current_ratio": 3.084,
       "interest_coverage": -0.25580480125934674,
       "cash_runway_quarters": 8.95036985591553,
-      "dma_50": 141.91039978027345,
+      "dma_50": 141.8667999267578,
       "dma_150": null,
       "dma_200": null,
       "wma_200": null,
       "pct_vs_200wma": null,
       "high_52w": 225.63999938964844,
       "low_52w": 104.83000183105469,
-      "volume_avg_30d": 105528852.4,
-      "rs_proxy": -0.10271725745251585,
-      "atr_14": 6.2982,
-      "buy_limit": 141.3,
+      "volume_avg_30d": 107513793.33333333,
+      "rs_proxy": -0.08302565012070208,
+      "atr_14": 6.4571,
+      "buy_limit": 141.26,
       "buy_limit_basis": "swing low $142.87 \u2212 \u00bc ATR",
-      "sell_limit": 153.43,
-      "sell_limit_basis": "swing high $155.00 \u2212 \u00bc ATR",
+      "sell_limit": 156.52,
+      "sell_limit_basis": "swing high $158.13 \u2212 \u00bc ATR",
       "buy_ladder": [
         {
-          "price": 141.3,
+          "price": 141.26,
           "basis": "swing low $142.87 \u2212 \u00bc ATR"
         },
         {
-          "price": 139.09,
+          "price": 139.05,
           "basis": "50-day avg + swing low $140.66 (2 levels) \u2212 \u00bc ATR"
         },
         {
-          "price": 128.82,
+          "price": 128.78,
           "basis": "swing low $130.39 \u2212 \u00bc ATR"
         }
       ],
       "sell_ladder": [
         {
-          "price": 153.43,
-          "basis": "swing high $155.00 \u2212 \u00bc ATR"
+          "price": 156.52,
+          "basis": "swing high $158.13 \u2212 \u00bc ATR"
         },
         {
-          "price": 164.61,
+          "price": 164.57,
           "basis": "swing high $166.18 \u2212 \u00bc ATR"
         },
         {
-          "price": 174.85,
+          "price": 174.81,
           "basis": "swing high $176.42 \u2212 \u00bc ATR"
         }
       ],
-      "ladder_stop": 122.52,
-      "ladder_avg_buy": 136.4,
-      "ladder_rr": 1.23,
-      "ratio_vs_spy": 0.205412,
-      "ratio_sma_52w": 0.192181,
-      "mansfield_rs": 6.88,
+      "ladder_stop": 122.32,
+      "ladder_avg_buy": 136.36,
+      "ladder_rr": 1.44,
+      "ratio_vs_spy": 0.209841,
+      "ratio_sma_52w": 0.192085,
+      "mansfield_rs": 9.24,
       "ratio_above_sma": true,
-      "ratio_slope_30d": 6.18,
+      "ratio_slope_30d": 13.04,
       "ratio_history_90d": [
+        0.178877,
         0.176824,
         0.180113,
         0.182266,
@@ -1666,19 +1667,18 @@
         0.210923,
         0.209597,
         0.209145,
-        0.209841,
-        0.205412
+        0.209841
       ],
-      "fetched_at": "2026-12-30T17:44:33Z"
+      "fetched_at": "2026-12-31T02:03:11Z"
     },
     "GOOGL": {
-      "price": 281.85009765625,
-      "market_cap": 3465186639872.0,
-      "pe_forward": 18.224031,
-      "pe_trailing": 14.718537,
-      "ps_ratio": 7.3555536,
-      "ev_to_sales": 7.246,
-      "ev_to_ebitda": 18.402,
+      "price": 285.54998779296875,
+      "market_cap": 3467522342912.0,
+      "pe_forward": 18.236317,
+      "pe_trailing": 14.743857,
+      "ps_ratio": 7.360512,
+      "ev_to_sales": 7.155,
+      "ev_to_ebitda": 18.17,
       "peg_ratio": 0.5,
       "rev_growth_yoy": 0.24652648857796103,
       "eps_growth_yoy": -0.2613240418118467,
@@ -1694,57 +1694,58 @@
       "current_ratio": 2.786,
       "interest_coverage": 51.032509752925876,
       "cash_runway_quarters": null,
-      "dma_50": 289.0950036621094,
-      "dma_150": 329.9928674316406,
-      "dma_200": 333.62905059814454,
-      "wma_200": 211.0485000228882,
-      "pct_vs_200wma": 0.3354754837190664,
+      "dma_50": 290.3416015625,
+      "dma_150": 330.7060666910807,
+      "dma_200": 333.74760009765623,
+      "wma_200": 211.04945003509522,
+      "pct_vs_200wma": 0.35300038803931927,
       "high_52w": 408.6099853515625,
       "low_52w": 259.0,
-      "volume_avg_30d": 34004460.1,
-      "rs_proxy": -0.1926840636472911,
-      "atr_14": 7.8471,
-      "buy_limit": 274.96,
+      "volume_avg_30d": 34874326.666666664,
+      "rs_proxy": -0.18824294719051954,
+      "atr_14": 8.0043,
+      "buy_limit": 274.92,
       "buy_limit_basis": "swing low $276.92 \u2212 \u00bc ATR",
-      "sell_limit": 287.13,
-      "sell_limit_basis": "50-day avg $289.10 \u2212 \u00bc ATR",
+      "sell_limit": 288.34,
+      "sell_limit_basis": "50-day avg $290.34 \u2212 \u00bc ATR",
       "buy_ladder": [
         {
-          "price": 274.96,
+          "price": 274.92,
           "basis": "swing low $276.92 \u2212 \u00bc ATR"
         },
         {
-          "price": 257.04,
+          "price": 257.0,
           "basis": "52w low + swing low $259.00 (2 levels) \u2212 \u00bc ATR"
         },
         {
-          "price": 209.09,
+          "price": 209.05,
           "basis": "200-week avg $211.05 \u2212 \u00bc ATR"
         }
       ],
       "sell_ladder": [
         {
-          "price": 287.13,
-          "basis": "50-day avg $289.10 \u2212 \u00bc ATR"
+          "price": 288.34,
+          "basis": "50-day avg $290.34 \u2212 \u00bc ATR"
         },
         {
-          "price": 294.73,
+          "price": 294.69,
           "basis": "swing high $296.69 \u2212 \u00bc ATR"
         },
         {
-          "price": 299.72,
+          "price": 299.68,
           "basis": "swing high $301.68 \u2212 \u00bc ATR"
         }
       ],
-      "ladder_stop": 201.24,
-      "ladder_avg_buy": 247.03,
-      "ladder_rr": 0.88,
-      "ratio_vs_spy": 0.38561,
-      "ratio_sma_52w": 0.454539,
-      "mansfield_rs": -15.16,
+      "ladder_stop": 201.05,
+      "ladder_avg_buy": 246.99,
+      "ladder_rr": 0.9,
+      "ratio_vs_spy": 0.387833,
+      "ratio_sma_52w": 0.454806,
+      "mansfield_rs": -14.73,
       "ratio_above_sma": false,
-      "ratio_slope_30d": 0.8,
+      "ratio_slope_30d": 1.15,
       "ratio_history_90d": [
+        0.450321,
         0.455892,
         0.453004,
         0.446429,
@@ -1833,19 +1834,18 @@
         0.394069,
         0.395701,
         0.392862,
-        0.387833,
-        0.38561
+        0.387833
       ],
-      "fetched_at": "2026-12-30T17:44:35Z"
+      "fetched_at": "2026-12-31T02:03:12Z"
     },
     "NBIS": {
-      "price": 89.0199966430664,
-      "market_cap": 26074171392.0,
-      "pe_forward": -30.62959,
+      "price": 91.11000061035156,
+      "market_cap": 25833990144.0,
+      "pe_forward": -30.224628,
       "pe_trailing": null,
-      "ps_ratio": 11.907102,
-      "ev_to_sales": 16.147,
-      "ev_to_ebitda": 57.756,
+      "ps_ratio": 11.7974205,
+      "ev_to_sales": 15.758,
+      "ev_to_ebitda": 56.364,
       "peg_ratio": null,
       "rev_growth_yoy": 5.713210130047912,
       "eps_growth_yoy": 0.74,
@@ -1861,57 +1861,58 @@
       "current_ratio": 5.306,
       "interest_coverage": -1.4927364364067595,
       "cash_runway_quarters": 2.3912472929564537,
-      "dma_50": 116.35080032348633,
-      "dma_150": 187.44510025024414,
-      "dma_200": 179.2217253112793,
+      "dma_50": 117.97520050048828,
+      "dma_150": 188.2407669067383,
+      "dma_200": 179.42587535858155,
       "wma_200": null,
       "pct_vs_200wma": null,
       "high_52w": 299.8599853515625,
       "low_52w": 73.5199966430664,
-      "volume_avg_30d": 24312496.266666666,
-      "rs_proxy": -0.6590527534494135,
-      "atr_14": 7.1603,
-      "buy_limit": 80.99,
+      "volume_avg_30d": 25108460.0,
+      "rs_proxy": -0.657369260551967,
+      "atr_14": 7.4521,
+      "buy_limit": 80.92,
       "buy_limit_basis": "swing low $82.78 \u2212 \u00bc ATR",
-      "sell_limit": 104.99,
+      "sell_limit": 104.92,
       "sell_limit_basis": "swing high $106.78 \u2212 \u00bc ATR",
       "buy_ladder": [
         {
-          "price": 80.99,
+          "price": 80.92,
           "basis": "swing low $82.78 \u2212 \u00bc ATR"
         },
         {
-          "price": 71.73,
+          "price": 71.66,
           "basis": "52w low + swing low $73.52 (2 levels) \u2212 \u00bc ATR"
         },
         {
-          "price": 64.57,
+          "price": 64.21,
           "basis": "1 ATR step"
         }
       ],
       "sell_ladder": [
         {
-          "price": 104.99,
+          "price": 104.92,
           "basis": "swing high $106.78 \u2212 \u00bc ATR"
         },
         {
-          "price": 114.56,
-          "basis": "50-day avg + swing high $116.35 (2 levels) \u2212 \u00bc ATR"
+          "price": 115.07,
+          "basis": "50-day avg + swing high $116.93 (2 levels) \u2212 \u00bc ATR"
         },
         {
-          "price": 158.42,
+          "price": 158.35,
           "basis": "swing high $160.21 \u2212 \u00bc ATR"
         }
       ],
-      "ladder_stop": 57.41,
-      "ladder_avg_buy": 72.43,
-      "ladder_rr": 2.17,
-      "ratio_vs_spy": 0.121792,
-      "ratio_sma_52w": 0.220519,
-      "mansfield_rs": -44.77,
+      "ladder_stop": 56.76,
+      "ladder_avg_buy": 72.26,
+      "ladder_rr": 2.11,
+      "ratio_vs_spy": 0.123745,
+      "ratio_sma_52w": 0.2213,
+      "mansfield_rs": -44.08,
       "ratio_above_sma": false,
-      "ratio_slope_30d": -15.87,
+      "ratio_slope_30d": -14.53,
       "ratio_history_90d": [
+        0.286175,
         0.276252,
         0.289812,
         0.279253,
@@ -2000,10 +2001,9 @@
         0.129772,
         0.128568,
         0.127082,
-        0.123745,
-        0.121792
+        0.123745
       ],
-      "fetched_at": "2026-12-30T17:44:36Z"
+      "fetched_at": "2026-12-31T02:03:13Z"
     }
   }
 }
