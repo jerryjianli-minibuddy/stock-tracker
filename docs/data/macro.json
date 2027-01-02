@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T02:19:35Z",
+  "last_updated": "2027-01-02T02:20:13Z",
   "regime": "MIXED",
   "regime_reasoning": "3 bullish vs 2 bearish \u2014 no clear regime; watch for confirmation.",
   "signals_bullish": [
@@ -8,8 +8,8 @@
     "HY OAS 356bps (Normal)"
   ],
   "signals_bearish": [
-    "DXY 107.5 (Things break)",
-    "SPY < 200DMA (-1.1%)"
+    "DXY 107.4 (Things break)",
+    "SPY < 200DMA (-2.0%)"
   ],
   "indicators": {
     "vix": {
@@ -19,12 +19,12 @@
       "description": "VIX measures 30-day implied volatility on S&P 500 options. Low VIX = complacency, high VIX = stress."
     },
     "fear_greed": {
-      "value": 40.8,
+      "value": 40.7,
       "regime": "Fear",
       "rating_raw": "fear",
-      "prev_close": 44.4,
+      "prev_close": 40.8,
       "prev_week": 52.4,
-      "prev_month": 30.0,
+      "prev_month": 32.5,
       "prev_year": 43.3,
       "components": {
         "market_momentum": {
@@ -52,16 +52,11 @@
           "rating": "fear"
         },
         "junk_bond_demand": {
-          "score": 16.8,
+          "score": 16.2,
           "rating": "extreme fear"
         }
       },
       "history_30d": [
-        {
-          "date": "2026-11-24",
-          "score": 17.0,
-          "rating": "Extreme Fear"
-        },
         {
           "date": "2026-11-25",
           "score": 17.4,
@@ -206,10 +201,15 @@
           "date": "2027-01-01",
           "score": 40.8,
           "rating": "Fear"
+        },
+        {
+          "date": "2027-01-02",
+          "score": 40.7,
+          "rating": "Fear"
         }
       ],
-      "data_timestamp": "2026-12-31T23:59:57+00:00",
-      "last_updated": "2027-01-01T02:19:33Z",
+      "data_timestamp": "2027-01-01T01:00:00+00:00",
+      "last_updated": "2027-01-02T02:20:12Z",
       "source": "CNN production.dataviz.cnn.io",
       "description": "CNN Fear & Greed Index \u2014 composite of 7 sub-indicators (market momentum, price strength, breadth, put/call options, VIX, safe-haven demand, junk bond demand). 0=Extreme Fear, 100=Extreme Greed."
     },
@@ -219,11 +219,6 @@
       "zone": "Neutral",
       "interpretation": "Neutral \u2014 balanced put/call positioning.",
       "history_30d": [
-        {
-          "date": "2026-11-24",
-          "score": 6.6,
-          "rating": "Extreme Fear"
-        },
         {
           "date": "2026-11-25",
           "score": 8.8,
@@ -368,10 +363,15 @@
           "date": "2027-01-01",
           "score": 47.8,
           "rating": "Neutral"
+        },
+        {
+          "date": "2027-01-02",
+          "score": 47.8,
+          "rating": "Neutral"
         }
       ],
       "data_timestamp": 1798754118000.0,
-      "last_updated": "2027-01-01T02:19:33Z",
+      "last_updated": "2027-01-02T02:20:12Z",
       "source": "CNN F&G sub-component (production.dataviz.cnn.io)",
       "note": "Higher score = more greedy/bullish positioning. CNN's normalized 0-100 version of the put/call ratio \u2014 INVERTED vs the raw CBOE ratio (where high = fear). For raw equity-only vs index breakdown, separate CBOE feed integration would be needed (not implemented).",
       "description": "Put/Call options positioning, CNN-normalized. <25 Extreme Fear / heavy put-buying (contrarian buy zone); >75 Extreme Greed / heavy call-buying (contrarian sell zone)."
@@ -385,7 +385,7 @@
       "description": "Net liquidity = Fed balance sheet \u2212 Treasury General Account \u2212 Reverse Repo. Risk assets follow the trend."
     },
     "dxy": {
-      "current": 107.45,
+      "current": 107.44,
       "sma_50d": 104.09,
       "regime": "Things break",
       "description": "DXY = US Dollar Index. Rising DXY tightens global liquidity; rule of thumb: >105 things break, >110 historical crisis."
@@ -441,14 +441,14 @@
           "source": "computed: FRED BCNSDODNS / GDP"
         }
       },
-      "last_updated": "2027-01-01T02:19:34Z",
+      "last_updated": "2027-01-02T02:20:12Z",
       "description": "Credit cycle composite \u2014 synthesized from HY OAS, IG OAS, HY-IG spread differential, SLOOS bank lending standards, C&I loan growth, and corporate-debt/GDP."
     },
     "spy_200dma": {
-      "price": 729.61,
-      "dma_200": 738.07,
+      "price": 723.41,
+      "dma_200": 738.34,
       "above_200dma": false,
-      "pct_from_200dma": -1.15,
+      "pct_from_200dma": -2.02,
       "description": "SPY 200-day moving average \u2014 the primary trend filter. Above = uptrend, below = downtrend."
     }
   }
